@@ -1,0 +1,28 @@
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+
+# Virtual environments
+.venv
+.env
+
+# Training runs, weights & Ultralytics artifacts (outputs/cv_runs is ~2.0 GB)
+outputs/
+runs/
+*.pt
+*.cache
+
+# Generated pipeline & preview outputs
+data/ocr_outputs/
+data/linked_outputs/
+data/annotations/preview/
+
+# YOLO split dataset (22 MB) and raw Label Studio zip (7.2 MB)
+data/yolo_dataset/
+
+# Optional: ignore raw images too if you download them via download.sh
+# data/raw_images/

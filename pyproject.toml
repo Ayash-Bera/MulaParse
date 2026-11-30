@@ -1,0 +1,31 @@
+[project]
+name = "fy-project"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [
+    { name = "Barnak", email = "189536390+BarnakG-51@users.noreply.github.com" }
+]
+requires-python = ">=3.11"
+dependencies = [
+    "accelerate>=1.16.0",
+    "beautifulsoup4>=4.15.0",
+    "doclayout-yolo>=0.0.4",
+    "indic-transliteration>=2.3.82",
+    "opencv-python>=5.1.0.95",
+    "pillow>=13.0.0",
+    "requests>=2.34.2",
+    "sarvamai>=0.1.46",
+    "sentencepiece>=0.2.3",
+    "torch>=2.15.0",
+    "torchvision>=0.29.2",
+    "transformers>=5.23.0",
+    "ultralytics>=8.4.223",
+]
+
+[project.scripts]
+fy-project = "fy_project:main"
+
+[build-system]
+requires = ["uv_build>=0.13.9,<0.14.0"]
+build-backend = "uv_build"

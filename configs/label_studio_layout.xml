@@ -1,0 +1,41 @@
+<!--
+  Label Studio XML template for Sanskrit Commentary Layout Analysis.
+  5 classes: mula, tika, header, page_number, footnote.
+
+  To use:
+    1. Create a new Label Studio project.
+    2. Go to Settings → Labeling Interface → Code.
+    3. Paste this entire file and save.
+    4. Import images from data/raw_images/.
+
+  Colour palette chosen for maximum contrast on yellowed paper backgrounds.
+-->
+<View>
+  <Header value="Sanskrit Commentary — Document Layout Analysis" />
+  <Text name="instructions" value="Draw tight bounding boxes around every text region. Classify each box using the labels below. See docs/annotation_protocol.md for tie-breaker rules." />
+
+  <Image name="image" value="$image" zoom="true" zoomControl="true" rotateControl="false" />
+
+  <RectangleLabels name="label" toName="image" strokeWidth="2" opacity="0.25">
+    <Label value="mula"        background="#FF0000" />
+    <Label value="tika"        background="#2196F3" />
+    <Label value="header"      background="#4CAF50" />
+    <Label value="page_number" background="#FFC107" />
+    <Label value="footnote"    background="#9C27B0" />
+  </RectangleLabels>
+
+  <!-- Optional per-box metadata flags (see annotation_protocol.md §4) -->
+  <Choices name="metadata" toName="image" perRegion="true" required="false"
+           visibleWhen="region-selected" whenTagName="label">
+    <Header value="Metadata Flags (optional)" />
+    <Choice value="tie_breaker_left_start" />
+    <Choice value="mixed_block" />
+    <Choice value="multi_verse" />
+  </Choices>
+
+  <!-- Optional free-text note per box -->
+  <TextArea name="notes" toName="image" perRegion="true" required="false"
+            visibleWhen="region-selected" whenTagName="label"
+            placeholder="Annotator note (e.g. verse number, edge-case description)…"
+            maxSubmissions="1" editable="true" />
+</View>
