@@ -33,10 +33,6 @@ frontend/dist/
 frontend/.vite/
 frontend/.cache/
 
-# Lock files (keep package-lock.json, ignore others)
-*.lock
-!package-lock.json
-
 # Editor and OS files
 .DS_Store
 .vscode/
