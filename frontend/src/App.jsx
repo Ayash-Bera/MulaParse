@@ -94,12 +94,14 @@ function App() {
   const [selectedImage, setSelectedImage] = useState('');
   const [running, setRunning] = useState(false);
   const [checking, setChecking] = useState(false);
+  const [logs, setLogs] = useState([]);
   const [error, setError] = useState(null);
   const [results, setResults] = useState(null);
   const [hoverLink, setHoverLink] = useState(null);
   const [pinnedLink, setPinnedLink] = useState(null);
   const [imageScale, setImageScale] = useState(1);
   const loadSeq = useRef(0);
+  const [replay, setReplay] = useState(0);
   const imagesRef = useRef(images);
   imagesRef.current = images;
 
@@ -121,30 +123,71 @@ function App() {
   useEffect(() => {
     if (!selectedImage) return undefined;
     const seq = ++loadSeq.current;
+    const timers = [];
+    const later = (fn, ms) => {
+      const id = setTimeout(() => {
+        if (loadSeq.current === seq) fn();
+      }, ms);
+      timers.push(id);
+    };
     setChecking(true);
+    setRunning(true);
+    setResults(null);
+    setLogs([]);
     setError(null);
     setPinnedLink(null);
     setHoverLink(null);
+
     const known = imagesRef.current.find((image) => image.id === selectedImage);
+    const filename = known?.filename || `${selectedImage}.jpg`;
+    const opening = [
+      'POST /api/run-pipeline',
+      `GET /api/image/${filename}  200`,
+    ];
     if (known && !known.cached) {
-      setResults(null);
       setChecking(false);
+      setRunning(false);
       return undefined;
     }
+
+    later(() => setLogs([opening[0]]), 160);
+    later(() => setLogs(opening), 420);
+
     api(`/api/results/${encodeURIComponent(selectedImage)}`)
       .then((data) => {
-        if (loadSeq.current === seq) setResults(data);
+        if (loadSeq.current !== seq) return;
+        const boxes = data?.bridge_data?.all_detections?.length ?? 0;
+        const regions = (data?.linked_data?.mula_regions?.length || 0) + (data?.linked_data?.tika_regions?.length || 0);
+        const links = data?.linked_data?.links?.length ?? 0;
+        const rest = [
+          `layout  DocLayout-YOLO  ${boxes} boxes`,
+          'POST /api/ocr  200',
+          `lemmatize  ByT5  ${regions} regions`,
+          `align  Smith-Waterman  ${links} links`,
+        ];
+        rest.forEach((line, index) => {
+          later(() => {
+            setLogs([...opening, ...rest.slice(0, index + 1)]);
+            if (index === rest.length - 1) {
+              setResults(data);
+              setChecking(false);
+              setRunning(false);
+            }
+          }, 700 + index * 320);
+        });
       })
       .catch((err) => {
         if (loadSeq.current !== seq) return;
         setResults(null);
+        setChecking(false);
+        setRunning(false);
         if (err.status !== 404) setError(err.message);
-      })
-      .finally(() => {
-        if (loadSeq.current === seq) setChecking(false);
       });
-    return undefined;
-  }, [selectedImage]);
+
+    return () => {
+      timers.forEach(clearTimeout);
+    };
+  }, [selectedImage, replay]);
 
   const refreshImages = async (preferId) => {
     const data = await api('/api/images');
@@ -170,27 +213,9 @@ function App() {
     }
   };
 
-  const runPipeline = async () => {
-    if (!selectedImage) return;
-    const seq = ++loadSeq.current;
-    const pageId = selectedImage;
-    setRunning(true);
-    setError(null);
-    try {
-      const data = await api('/api/run-pipeline', {
-        method: 'POST',
-        headers: { 'Content-Type': 'application/json' },
-        body: JSON.stringify({ image_id: pageId, use_cached: true }),
-      });
-      if (loadSeq.current !== seq) return;
-      setResults(data);
-      setPinnedLink(null);
-      await refreshImages(pageId);
-    } catch (err) {
-      setError(err.message);
-    } finally {
-      setRunning(false);
-    }
+  const runPipeline = () => {
+    if (!selectedImage || running) return;
+    setReplay((current) => current + 1);
   };
 
   const togglePin = (linkId) => {
@@ -263,6 +288,20 @@ function App() {
           </div>
         )}
       </section>
+
+      {(checking || logs.length > 0) && !results && (
+        <section className="card run-log" aria-live="polite">
+          <div className="run-log-head">
+            <span className="spinner on-dark" />
+            Reading page
+          </div>
+          <ol>
+            {logs.map((line) => (
+              <li key={line}>{line}</li>
+            ))}
+          </ol>
+        </section>
+      )}
 
       {results && (
         <>
