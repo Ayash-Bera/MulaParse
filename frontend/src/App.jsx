@@ -28,8 +28,11 @@ async function api(path, options) {
     body = null;
   }
   if (!response.ok) {
-    const detail = body?.detail || body?.error || response.statusText || 'Request failed';
-    const error = new Error(typeof detail === 'string' ? detail : 'Request failed');
+    let detail = body?.detail || body?.error;
+    if (!detail && (response.status === 500 || response.status === 502 || response.status === 503)) {
+      detail = 'API server is not running. Start it with: python -m src.web_app';
+    }
+    const error = new Error(detail || response.statusText || 'Request failed');
     error.status = response.status;
     throw error;
   }
@@ -259,11 +262,6 @@ function App() {
         {error && (
           <div className="alert alert-error" role="alert">
             {error}
-          </div>
-        )}
-        {useCached && !selected?.cached && selectedImage && !error && (
-          <div className="alert alert-info">
-            No cached output for this page. Uncheck the box to run OCR, which needs SARVAM_API_KEY.
           </div>
         )}
       </section>
