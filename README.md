@@ -22,7 +22,7 @@ uv run python -m src.web_app
 
 Open http://localhost:8000. That process serves both the API and the production bundle in `frontend/dist`.
 
-Run uses `outputs/bridge/<page>_bridge_output.json` when that file already exists. Otherwise it runs OCR, which needs `SARVAM_API_KEY` in `.env` and the layout weights. For UI work, leave the server running and use `npm run dev` in `frontend/` (it proxies `/api` to port 8000).
+`bhatti_001.jpg` opens saved results with no weights and no API key. Other pages use `outputs/bridge/<page>_bridge_output.json` when that file exists, and otherwise need `SARVAM_API_KEY` in `.env` plus the layout weights. For UI work, leave the server running and use `npm run dev` in `frontend/` (it proxies `/api` to port 8000).
 
 ## Command-Line Usage
 

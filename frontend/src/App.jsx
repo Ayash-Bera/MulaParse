@@ -110,9 +110,11 @@ function App() {
   useEffect(() => {
     api('/api/images')
       .then((data) => {
-        setImages(data.images || []);
-        if (data.images?.length) {
-          setSelectedImage((current) => current || data.images[0].id);
+        const found = data.images || [];
+        setImages(found);
+        if (found.length) {
+          const ready = found.find((image) => image.cached) || found[0];
+          setSelectedImage((current) => current || ready.id);
         }
       })
       .catch((err) => setError(err.message));
