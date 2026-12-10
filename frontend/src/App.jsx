@@ -97,6 +97,8 @@ function App() {
   const [pinnedLink, setPinnedLink] = useState(null);
   const [imageScale, setImageScale] = useState(1);
   const loadSeq = useRef(0);
+  const imagesRef = useRef(images);
+  imagesRef.current = images;
 
   const activeLink = hoverLink ?? pinnedLink;
 
@@ -118,6 +120,12 @@ function App() {
     setError(null);
     setPinnedLink(null);
     setHoverLink(null);
+    const known = imagesRef.current.find((image) => image.id === selectedImage);
+    if (known && !known.cached) {
+      setResults(null);
+      setChecking(false);
+      return undefined;
+    }
     api(`/api/results/${encodeURIComponent(selectedImage)}`)
       .then((data) => {
         if (loadSeq.current === seq) setResults(data);
