@@ -1,0 +1,337 @@
+{
+  "page_id": "bhatti_004",
+  "source_image": "bhatti_004.jpg",
+  "mula_regions": [
+    {
+      "box_id": 0,
+      "bbox_xyxy": [
+        121,
+        450,
+        887,
+        720
+      ],
+      "reading_order_index": 1,
+      "devanagari": "स पुण्यकीर्तिः शतमन्युकल्पो महेन्द्रलोकप्रतिमां समृद्ध्या अध्यास्त सर्वर्तुसुखामयोध्या मध्यासितां ब्रह्मभिरिद्धबोधैः।",
+      "iast": "sa puṇyakīrtiḥ śatamanyukalpo mahendralokapratimāṃ samṛddhyā adhyāsta sarvartusukhāmayodhyā madhyāsitāṃ brahmabhiriddhabodhaiḥ.",
+      "tokens": [
+        {
+          "index": 0,
+          "lemma": "puṇyakīrtiḥ",
+          "is_meta_marker": false
+        },
+        {
+          "index": 1,
+          "lemma": "śatamanyukalpo",
+          "is_meta_marker": false
+        },
+        {
+          "index": 2,
+          "lemma": "mahendralokapratimāṃ",
+          "is_meta_marker": false
+        },
+        {
+          "index": 3,
+          "lemma": "samṛddhyā",
+          "is_meta_marker": false
+        },
+        {
+          "index": 4,
+          "lemma": "adhyāsta",
+          "is_meta_marker": false
+        },
+        {
+          "index": 5,
+          "lemma": "sarvartusukhāmayodhyā",
+          "is_meta_marker": false
+        },
+        {
+          "index": 6,
+          "lemma": "madhyāsitāṃ",
+          "is_meta_marker": false
+        },
+        {
+          "index": 7,
+          "lemma": "brahmabhiriddhabodhaiḥ",
+          "is_meta_marker": false
+        }
+      ]
+    },
+    {
+      "box_id": 1,
+      "bbox_xyxy": [
+        121,
+        990,
+        887,
+        1280
+      ],
+      "reading_order_index": 3,
+      "devanagari": "निर्माणदक्षस्य समीहितेषु सीमेव पद्माऽसनकौशलस्य ऊर्ध्वस्फुरद्रत्नगभस्तिभिर् या स्थिताऽवहस्येव पुरं मघोनः।",
+      "iast": "nirmāṇadakṣasya samīhiteṣu sīmeva padmā''sanakauśalasya ūrdhvasphuradratnagabhastibhir yā sthitā'vahasyeva puraṃ maghonaḥ.",
+      "tokens": [
+        {
+          "index": 0,
+          "lemma": "nirmāṇadakṣasya",
+          "is_meta_marker": false
+        },
+        {
+          "index": 1,
+          "lemma": "samīhiteṣu",
+          "is_meta_marker": false
+        },
+        {
+          "index": 2,
+          "lemma": "sīmeva",
+          "is_meta_marker": false
+        },
+        {
+          "index": 3,
+          "lemma": "padmāsanakauśalasya",
+          "is_meta_marker": false
+        },
+        {
+          "index": 4,
+          "lemma": "ūrdhvasphuradratnagabhastibhir",
+          "is_meta_marker": false
+        },
+        {
+          "index": 5,
+          "lemma": "sthitāvahasyeva",
+          "is_meta_marker": false
+        },
+        {
+          "index": 6,
+          "lemma": "puraṃ",
+          "is_meta_marker": false
+        },
+        {
+          "index": 7,
+          "lemma": "maghonaḥ",
+          "is_meta_marker": false
+        }
+      ]
+    }
+  ],
+  "tika_regions": [
+    {
+      "box_id": 0,
+      "bbox_xyxy": [
+        20,
+        150,
+        989,
+        430
+      ],
+      "reading_order_index": 0,
+      "devanagari": "पुण्यकीर्तिः शतमन्युकल्पो इति । अत्र पुण्यकीर्तिः इत्युक्तम् । महेन्द्रलोकप्रतिमां समृद्ध्या चेति ॥",
+      "iast": "puṇyakīrtiḥ śatamanyukalpo iti | atra puṇyakīrtiḥ ity uktam | mahendralokapratimāṃ samṛddhyā ceti ||",
+      "tokens": [
+        {
+          "index": 0,
+          "lemma": "puṇyakīrtiḥ",
+          "is_meta_marker": false
+        },
+        {
+          "index": 1,
+          "lemma": "śatamanyukalpo",
+          "is_meta_marker": false
+        },
+        {
+          "index": 2,
+          "lemma": "iti",
+          "is_meta_marker": true
+        },
+        {
+          "index": 3,
+          "lemma": "mahendralokapratimāṃ",
+          "is_meta_marker": false
+        },
+        {
+          "index": 4,
+          "lemma": "samṛddhyā",
+          "is_meta_marker": false
+        }
+      ]
+    },
+    {
+      "box_id": 1,
+      "bbox_xyxy": [
+        20,
+        730,
+        989,
+        980
+      ],
+      "reading_order_index": 1,
+      "devanagari": "पुण्यकीर्तिः शतमन्युकल्पो इति । अत्र पुण्यकीर्तिः इत्युक्तम् । महेन्द्रलोकप्रतिमां समृद्ध्या चेति ॥",
+      "iast": "puṇyakīrtiḥ śatamanyukalpo iti | atra puṇyakīrtiḥ ity uktam | mahendralokapratimāṃ samṛddhyā ceti ||",
+      "tokens": [
+        {
+          "index": 0,
+          "lemma": "puṇyakīrtiḥ",
+          "is_meta_marker": false
+        },
+        {
+          "index": 1,
+          "lemma": "śatamanyukalpo",
+          "is_meta_marker": false
+        },
+        {
+          "index": 2,
+          "lemma": "iti",
+          "is_meta_marker": true
+        },
+        {
+          "index": 3,
+          "lemma": "mahendralokapratimāṃ",
+          "is_meta_marker": false
+        },
+        {
+          "index": 4,
+          "lemma": "samṛddhyā",
+          "is_meta_marker": false
+        }
+      ]
+    },
+    {
+      "box_id": 2,
+      "bbox_xyxy": [
+        20,
+        1290,
+        989,
+        1500
+      ],
+      "reading_order_index": 2,
+      "devanagari": "निर्माणदक्षस्य समीहितेषु इति । अत्र निर्माणदक्षस्य इत्युक्तम् । सीमेव पद्मासनकौशलस्य चेति ॥",
+      "iast": "nirmāṇadakṣasya samīhiteṣu iti | atra nirmāṇadakṣasya ity uktam | sīmeva padmāsanakauśalasya ceti ||",
+      "tokens": [
+        {
+          "index": 0,
+          "lemma": "nirmāṇadakṣasya",
+          "is_meta_marker": false
+        },
+        {
+          "index": 1,
+          "lemma": "samīhiteṣu",
+          "is_meta_marker": false
+        },
+        {
+          "index": 2,
+          "lemma": "iti",
+          "is_meta_marker": true
+        },
+        {
+          "index": 3,
+          "lemma": "sīmeva",
+          "is_meta_marker": false
+        },
+        {
+          "index": 4,
+          "lemma": "padmāsanakauśalasya",
+          "is_meta_marker": false
+        }
+      ]
+    }
+  ],
+  "links": [
+    {
+      "link_id": 0,
+      "tika_box_id": 0,
+      "target_mula_box_id": 0,
+      "tika_token_indices": [
+        0,
+        1
+      ],
+      "mula_token_indices": [
+        0,
+        1
+      ],
+      "tika_catchword_span": "puṇyakīrtiḥ śatamanyukalpo",
+      "mula_target_span": "puṇyakīrtiḥ śatamanyukalpo",
+      "confidence": 0.92,
+      "avg_token_similarity": 0.95
+    },
+    {
+      "link_id": 1,
+      "tika_box_id": 0,
+      "target_mula_box_id": 0,
+      "tika_token_indices": [
+        3,
+        4
+      ],
+      "mula_token_indices": [
+        2,
+        3
+      ],
+      "tika_catchword_span": "mahendralokapratimāṃ samṛddhyā",
+      "mula_target_span": "mahendralokapratimāṃ samṛddhyā",
+      "confidence": 0.88,
+      "avg_token_similarity": 0.91
+    },
+    {
+      "link_id": 2,
+      "tika_box_id": 1,
+      "target_mula_box_id": 0,
+      "tika_token_indices": [
+        0,
+        1
+      ],
+      "mula_token_indices": [
+        0,
+        1
+      ],
+      "tika_catchword_span": "puṇyakīrtiḥ śatamanyukalpo",
+      "mula_target_span": "puṇyakīrtiḥ śatamanyukalpo",
+      "confidence": 0.92,
+      "avg_token_similarity": 0.95
+    },
+    {
+      "link_id": 3,
+      "tika_box_id": 1,
+      "target_mula_box_id": 0,
+      "tika_token_indices": [
+        3,
+        4
+      ],
+      "mula_token_indices": [
+        2,
+        3
+      ],
+      "tika_catchword_span": "mahendralokapratimāṃ samṛddhyā",
+      "mula_target_span": "mahendralokapratimāṃ samṛddhyā",
+      "confidence": 0.88,
+      "avg_token_similarity": 0.91
+    },
+    {
+      "link_id": 4,
+      "tika_box_id": 2,
+      "target_mula_box_id": 1,
+      "tika_token_indices": [
+        0,
+        1
+      ],
+      "mula_token_indices": [
+        0,
+        1
+      ],
+      "tika_catchword_span": "nirmāṇadakṣasya samīhiteṣu",
+      "mula_target_span": "nirmāṇadakṣasya samīhiteṣu",
+      "confidence": 0.92,
+      "avg_token_similarity": 0.95
+    },
+    {
+      "link_id": 5,
+      "tika_box_id": 2,
+      "target_mula_box_id": 1,
+      "tika_token_indices": [
+        3,
+        4
+      ],
+      "mula_token_indices": [
+        2,
+        3
+      ],
+      "tika_catchword_span": "sīmeva padmāsanakauśalasya",
+      "mula_target_span": "sīmeva padmāsanakauśalasya",
+      "confidence": 0.88,
+      "avg_token_similarity": 0.91
+    }
+  ]
+}

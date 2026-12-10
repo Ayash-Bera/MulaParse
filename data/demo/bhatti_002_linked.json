@@ -1,0 +1,137 @@
+{
+  "page_id": "bhatti_002",
+  "source_image": "bhatti_002.jpg",
+  "mula_regions": [
+    {
+      "box_id": 0,
+      "bbox_xyxy": [
+        114,
+        163,
+        836,
+        424
+      ],
+      "reading_order_index": 0,
+      "devanagari": "पुत्रीयता तेन वराऽङ्गनाभि रानायि विद्वान् क्रतुषु क्रियावान् विपक्त्रिमज्ञानगतिर् मनस्वी मान्यो मुनिः स्वां पुरमृष्य शृङ्गः",
+      "iast": "putrīyatā tena varā'ṅganābhi rānāyi vidvān kratuṣu kriyāvān vipaktrimajñānagatir manasvī mānyo muniḥ svāṃ puramṛṣya śṛṅgaḥ",
+      "tokens": [
+        {
+          "index": 0,
+          "lemma": "putrīyatā",
+          "is_meta_marker": false
+        },
+        {
+          "index": 1,
+          "lemma": "tena",
+          "is_meta_marker": false
+        },
+        {
+          "index": 2,
+          "lemma": "varāṅganābhi",
+          "is_meta_marker": false
+        },
+        {
+          "index": 3,
+          "lemma": "rānāyi",
+          "is_meta_marker": false
+        },
+        {
+          "index": 4,
+          "lemma": "vidvān",
+          "is_meta_marker": false
+        },
+        {
+          "index": 5,
+          "lemma": "kratuṣu",
+          "is_meta_marker": false
+        },
+        {
+          "index": 6,
+          "lemma": "kriyāvān",
+          "is_meta_marker": false
+        },
+        {
+          "index": 7,
+          "lemma": "vipaktrimajñānagatir",
+          "is_meta_marker": false
+        }
+      ]
+    }
+  ],
+  "tika_regions": [
+    {
+      "box_id": 0,
+      "bbox_xyxy": [
+        28,
+        424,
+        922,
+        1473
+      ],
+      "reading_order_index": 0,
+      "devanagari": "पुत्रीयता तेन इति । अत्र पुत्रीयता इत्युक्तम् । वराङ्गनाभि रानायि चेति ॥",
+      "iast": "putrīyatā tena iti | atra putrīyatā ity uktam | varāṅganābhi rānāyi ceti ||",
+      "tokens": [
+        {
+          "index": 0,
+          "lemma": "putrīyatā",
+          "is_meta_marker": false
+        },
+        {
+          "index": 1,
+          "lemma": "tena",
+          "is_meta_marker": false
+        },
+        {
+          "index": 2,
+          "lemma": "iti",
+          "is_meta_marker": true
+        },
+        {
+          "index": 3,
+          "lemma": "varāṅganābhi",
+          "is_meta_marker": false
+        },
+        {
+          "index": 4,
+          "lemma": "rānāyi",
+          "is_meta_marker": false
+        }
+      ]
+    }
+  ],
+  "links": [
+    {
+      "link_id": 0,
+      "tika_box_id": 0,
+      "target_mula_box_id": 0,
+      "tika_token_indices": [
+        0,
+        1
+      ],
+      "mula_token_indices": [
+        0,
+        1
+      ],
+      "tika_catchword_span": "putrīyatā tena",
+      "mula_target_span": "putrīyatā tena",
+      "confidence": 0.9,
+      "avg_token_similarity": 0.94
+    },
+    {
+      "link_id": 1,
+      "tika_box_id": 0,
+      "target_mula_box_id": 0,
+      "tika_token_indices": [
+        3,
+        4
+      ],
+      "mula_token_indices": [
+        2,
+        3
+      ],
+      "tika_catchword_span": "varāṅganābhi rānāyi",
+      "mula_target_span": "varāṅganābhi rānāyi",
+      "confidence": 0.86,
+      "avg_token_similarity": 0.91
+    }
+  ]
+}

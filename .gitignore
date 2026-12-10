@@ -26,3 +26,23 @@ data/yolo_dataset/
 
 # Optional: ignore raw images too if you download them via download.sh
 # data/raw_images/
+
+# Frontend build artifacts and dependencies
+frontend/node_modules/
+frontend/dist/
+frontend/.vite/
+frontend/.cache/
+
+# Editor and OS files
+.DS_Store
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Test and debug artifacts
+*.log
+.pytest_cache/
+.coverage
+htmlcov/

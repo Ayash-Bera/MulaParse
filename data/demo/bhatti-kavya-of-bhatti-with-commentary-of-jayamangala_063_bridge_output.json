@@ -1,0 +1,148 @@
+{
+  "source_image": "bhatti-kavya-of-bhatti-with-commentary-of-jayamangala_063.jpg",
+  "image_size": {
+    "width": 927,
+    "height": 1626
+  },
+  "all_detections": [
+    {
+      "class": "header",
+      "bbox_xyxy": [
+        91,
+        61,
+        834,
+        96
+      ],
+      "conf": 0.9
+    },
+    {
+      "class": "footnote",
+      "bbox_xyxy": [
+        35,
+        1497,
+        617,
+        1535
+      ],
+      "conf": 0.84
+    },
+    {
+      "class": "tika",
+      "bbox_xyxy": [
+        20,
+        129,
+        835,
+        443
+      ],
+      "conf": 0.93
+    },
+    {
+      "class": "mula",
+      "bbox_xyxy": [
+        151,
+        468,
+        839,
+        657
+      ],
+      "conf": 0.97
+    },
+    {
+      "class": "tika",
+      "bbox_xyxy": [
+        26,
+        672,
+        844,
+        864
+      ],
+      "conf": 0.93
+    },
+    {
+      "class": "mula",
+      "bbox_xyxy": [
+        153,
+        878,
+        871,
+        1031
+      ],
+      "conf": 0.98
+    },
+    {
+      "class": "tika",
+      "bbox_xyxy": [
+        8,
+        1032,
+        919,
+        1493
+      ],
+      "conf": 0.93
+    }
+  ],
+  "mula_lemmas": [
+    {
+      "region_id": 0,
+      "bbox_xyxy": [
+        151,
+        468,
+        839,
+        657
+      ],
+      "conf": 0.95,
+      "devanagari": "न तज् जलं। यन् न सुचारुपङ्कजं। न पङ्कजं तद्। यदलीनषट्पदम्। न षट्पदोऽसौ। न जुगुञ्ज यः कलं। न गुञ्जितं तन्। न जहार यन् मनः।",
+      "iast": "na taj jalaṃ, yan na sucārupaṅkajaṃ, na paṅkajaṃ tad, yadalīnaṣaṭpadam, na ṣaṭpado'sau, na juguñja yaḥ kalaṃ; na guñjitaṃ tan, na jahāra yan manaḥ.",
+      "lemma": "taj jalaṃ yan sucārupaṅkajaṃ paṅkajaṃ tad yadalīnaṣaṭpadam ṣaṭpadosau"
+    },
+    {
+      "region_id": 1,
+      "bbox_xyxy": [
+        153,
+        878,
+        871,
+        1031
+      ],
+      "conf": 0.95,
+      "devanagari": "तं यायजूकाः सह भिक्षुमुख्यैस् तपःकृशाः शान्त्युदकुम्भहस्ताः। यायावराः पुष्पफलेन चा ऽन्ये प्राणर्चुरर्च्या जगदर्चनीयम्।",
+      "iast": "taṃ yāyajūkāḥ saha bhikṣumukhyais tapaḥkṛśāḥ śāntyudakumbhahastāḥ, yāyāvarāḥ puṣpaphalena cā 'nye prāṇarcurarcyā jagadarcanīyam.",
+      "lemma": "taṃ yāyajūkāḥ saha bhikṣumukhyais tapaḥkṛśāḥ śāntyudakumbhahastāḥ yāyāvarāḥ puṣpaphalena"
+    }
+  ],
+  "tika_lemmas": [
+    {
+      "region_id": 0,
+      "bbox_xyxy": [
+        20,
+        129,
+        835,
+        443
+      ],
+      "conf": 0.93,
+      "devanagari": "तज् जलं इति । अत्र तज् इत्युक्तम् । यन् सुचारुपङ्कजं चेति ॥",
+      "iast": "taj jalaṃ iti | atra taj ity uktam | yan sucārupaṅkajaṃ ceti ||",
+      "lemma": "taj jalaṃ iti yan sucārupaṅkajaṃ"
+    },
+    {
+      "region_id": 1,
+      "bbox_xyxy": [
+        26,
+        672,
+        844,
+        864
+      ],
+      "conf": 0.93,
+      "devanagari": "तज् जलं इति । अत्र तज् इत्युक्तम् । यन् सुचारुपङ्कजं चेति ॥",
+      "iast": "taj jalaṃ iti | atra taj ity uktam | yan sucārupaṅkajaṃ ceti ||",
+      "lemma": "taj jalaṃ iti yan sucārupaṅkajaṃ"
+    },
+    {
+      "region_id": 2,
+      "bbox_xyxy": [
+        8,
+        1032,
+        919,
+        1493
+      ],
+      "conf": 0.93,
+      "devanagari": "तं यायजूकाः इति । अत्र तं इत्युक्तम् । सह भिक्षुमुख्यैस् चेति ॥",
+      "iast": "taṃ yāyajūkāḥ iti | atra taṃ ity uktam | saha bhikṣumukhyais ceti ||",
+      "lemma": "taṃ yāyajūkāḥ iti saha bhikṣumukhyais"
+    }
+  ]
+}

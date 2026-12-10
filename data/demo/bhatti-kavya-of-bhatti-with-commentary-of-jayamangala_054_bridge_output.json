@@ -1,0 +1,92 @@
+{
+  "source_image": "bhatti-kavya-of-bhatti-with-commentary-of-jayamangala_054.jpg",
+  "image_size": {
+    "width": 1003,
+    "height": 1622
+  },
+  "all_detections": [
+    {
+      "class": "header",
+      "bbox_xyxy": [
+        4,
+        74,
+        859,
+        111
+      ],
+      "conf": 0.9
+    },
+    {
+      "class": "tika",
+      "bbox_xyxy": [
+        28,
+        194,
+        975,
+        486
+      ],
+      "conf": 0.93
+    },
+    {
+      "class": "mula",
+      "bbox_xyxy": [
+        120,
+        486,
+        882,
+        745
+      ],
+      "conf": 0.98
+    },
+    {
+      "class": "tika",
+      "bbox_xyxy": [
+        28,
+        745,
+        975,
+        1459
+      ],
+      "conf": 0.93
+    }
+  ],
+  "mula_lemmas": [
+    {
+      "region_id": 0,
+      "bbox_xyxy": [
+        120,
+        486,
+        882,
+        745
+      ],
+      "conf": 0.95,
+      "devanagari": "इषुमति रघुसिंहे दन्दशूकाञ् जिघांसौ धनुररिभिरसह्यं मुष्टिपीडं दधाने व्रजति। पुरतरुण्यो बद्धचित्राऽङ्गुलित्रे कथमपि गुरुशोकान् मा रुदन् माङ्गलिक्यः",
+      "iast": "iṣumati raghusiṃhe dandaśūkāñ jighāṃsau dhanuraribhirasahyaṃ muṣṭipīḍaṃ dadhāne vrajati, purataruṇyo baddhacitrā'ṅgulitre kathamapi guruśokān mā rudan māṅgalikyaḥ",
+      "lemma": "iṣumati raghusiṃhe dandaśūkāñ jighāṃsau dhanuraribhirasahyaṃ muṣṭipīḍaṃ dadhāne vrajati"
+    }
+  ],
+  "tika_lemmas": [
+    {
+      "region_id": 0,
+      "bbox_xyxy": [
+        28,
+        194,
+        975,
+        486
+      ],
+      "conf": 0.93,
+      "devanagari": "इषुमति रघुसिंहे इति । अत्र इषुमति इत्युक्तम् । दन्दशूकाञ् जिघांसौ चेति ॥",
+      "iast": "iṣumati raghusiṃhe iti | atra iṣumati ity uktam | dandaśūkāñ jighāṃsau ceti ||",
+      "lemma": "iṣumati raghusiṃhe iti dandaśūkāñ jighāṃsau"
+    },
+    {
+      "region_id": 1,
+      "bbox_xyxy": [
+        28,
+        745,
+        975,
+        1459
+      ],
+      "conf": 0.93,
+      "devanagari": "इषुमति रघुसिंहे इति । अत्र इषुमति इत्युक्तम् । दन्दशूकाञ् जिघांसौ चेति ॥",
+      "iast": "iṣumati raghusiṃhe iti | atra iṣumati ity uktam | dandaśūkāñ jighāṃsau ceti ||",
+      "lemma": "iṣumati raghusiṃhe iti dandaśūkāñ jighāṃsau"
+    }
+  ]
+}

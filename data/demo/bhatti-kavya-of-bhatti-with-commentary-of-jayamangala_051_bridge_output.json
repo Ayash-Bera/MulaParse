@@ -1,0 +1,102 @@
+{
+  "source_image": "bhatti-kavya-of-bhatti-with-commentary-of-jayamangala_051.jpg",
+  "image_size": {
+    "width": 960,
+    "height": 1637
+  },
+  "all_detections": [
+    {
+      "class": "header",
+      "bbox_xyxy": [
+        134,
+        63,
+        872,
+        100
+      ],
+      "conf": 0.9
+    },
+    {
+      "class": "footnote",
+      "bbox_xyxy": [
+        69,
+        1511,
+        268,
+        1533
+      ],
+      "conf": 0.84
+    },
+    {
+      "class": "tika",
+      "bbox_xyxy": [
+        39,
+        131,
+        926,
+        697
+      ],
+      "conf": 0.93
+    },
+    {
+      "class": "mula",
+      "bbox_xyxy": [
+        188,
+        731,
+        922,
+        932
+      ],
+      "conf": 0.97
+    },
+    {
+      "class": "tika",
+      "bbox_xyxy": [
+        65,
+        964,
+        959,
+        1502
+      ],
+      "conf": 0.93
+    }
+  ],
+  "mula_lemmas": [
+    {
+      "region_id": 0,
+      "bbox_xyxy": [
+        188,
+        731,
+        922,
+        932
+      ],
+      "conf": 0.95,
+      "devanagari": "मया त्वमाप्थाः शरणं भयेषु। वयं त्वयाऽप्याप्स्महि धर्मवृद्ध्यै। क्षत्रं द्विजत्वं च परस्पराऽर्थं। शङ्कां कृथा मा। प्रहिणुस्वसूनुम्।",
+      "iast": "mayā tvamāpthāḥ śaraṇaṃ bhayeṣu, vayaṃ tvayā'pyāpsmahi dharmavṛddhyai, kṣatraṃ dvijatvaṃ ca parasparā'rthaṃ, śaṅkāṃ kṛthā mā, prahiṇusvasūnum.",
+      "lemma": "mayā tvamāpthāḥ śaraṇaṃ bhayeṣu vayaṃ tvayāpyāpsmahi dharmavṛddhyai kṣatraṃ"
+    }
+  ],
+  "tika_lemmas": [
+    {
+      "region_id": 0,
+      "bbox_xyxy": [
+        39,
+        131,
+        926,
+        697
+      ],
+      "conf": 0.93,
+      "devanagari": "मया त्वमाप्थाः इति । अत्र मया इत्युक्तम् । शरणं भयेषु चेति ॥",
+      "iast": "mayā tvamāpthāḥ iti | atra mayā ity uktam | śaraṇaṃ bhayeṣu ceti ||",
+      "lemma": "mayā tvamāpthāḥ iti śaraṇaṃ bhayeṣu"
+    },
+    {
+      "region_id": 1,
+      "bbox_xyxy": [
+        65,
+        964,
+        959,
+        1502
+      ],
+      "conf": 0.93,
+      "devanagari": "मया त्वमाप्थाः इति । अत्र मया इत्युक्तम् । शरणं भयेषु चेति ॥",
+      "iast": "mayā tvamāpthāḥ iti | atra mayā ity uktam | śaraṇaṃ bhayeṣu ceti ||",
+      "lemma": "mayā tvamāpthāḥ iti śaraṇaṃ bhayeṣu"
+    }
+  ]
+}

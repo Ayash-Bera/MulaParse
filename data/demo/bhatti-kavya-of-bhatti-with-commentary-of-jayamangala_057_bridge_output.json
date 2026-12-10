@@ -1,0 +1,171 @@
+{
+  "source_image": "bhatti-kavya-of-bhatti-with-commentary-of-jayamangala_057.jpg",
+  "image_size": {
+    "width": 955,
+    "height": 1638
+  },
+  "all_detections": [
+    {
+      "class": "header",
+      "bbox_xyxy": [
+        125,
+        65,
+        867,
+        103
+      ],
+      "conf": 0.9
+    },
+    {
+      "class": "footnote",
+      "bbox_xyxy": [
+        66,
+        1504,
+        713,
+        1540
+      ],
+      "conf": 0.84
+    },
+    {
+      "class": "mula",
+      "bbox_xyxy": [
+        109,
+        136,
+        792,
+        238
+      ],
+      "conf": 0.97
+    },
+    {
+      "class": "tika",
+      "bbox_xyxy": [
+        64,
+        259,
+        935,
+        608
+      ],
+      "conf": 0.93
+    },
+    {
+      "class": "mula",
+      "bbox_xyxy": [
+        188,
+        621,
+        746,
+        827
+      ],
+      "conf": 0.95
+    },
+    {
+      "class": "tika",
+      "bbox_xyxy": [
+        29,
+        845,
+        869,
+        1062
+      ],
+      "conf": 0.93
+    },
+    {
+      "class": "mula",
+      "bbox_xyxy": [
+        219,
+        1070,
+        724,
+        1168
+      ],
+      "conf": 0.97
+    },
+    {
+      "class": "tika",
+      "bbox_xyxy": [
+        51,
+        1178,
+        948,
+        1497
+      ],
+      "conf": 0.93
+    }
+  ],
+  "mula_lemmas": [
+    {
+      "region_id": 0,
+      "bbox_xyxy": [
+        109,
+        136,
+        792,
+        238
+      ],
+      "conf": 0.95,
+      "devanagari": "निशातुषारैर् नयनाऽम्बुकल्पैः पत्राऽन्तपर्यागलदच्छबिन्दुः उपारुरोदेव नदत्पतङ्गः कुमुद्वतीं तीरतरुर् दिनाऽदौ।",
+      "iast": "niśātuṣārair nayanā'mbukalpaiḥ patrā'ntaparyāgaladacchabinduḥ upārurodeva nadatpataṅgaḥ kumudvatīṃ tīratarur dinā''dau.",
+      "lemma": "niśātuṣārair nayanāmbukalpaiḥ patrāntaparyāgaladacchabinduḥ upārurodeva nadatpataṅgaḥ kumudvatīṃ tīratarur dinādau"
+    },
+    {
+      "region_id": 1,
+      "bbox_xyxy": [
+        188,
+        621,
+        746,
+        827
+      ],
+      "conf": 0.95,
+      "devanagari": "वनानि तोयानि च नेत्रकल्पैः पुष्पैः सरोजैश् च निलीनभृङ्गैः परस्परां विस्मयवन्ति लक्ष्मी मालोकयाञ्चक्रुरिवाऽदरेण।",
+      "iast": "vanāni toyāni ca netrakalpaiḥ puṣpaiḥ sarojaiś ca nilīnabhṛṅgaiḥ parasparāṃ vismayavanti lakṣmī mālokayāñcakrurivā''dareṇa.",
+      "lemma": "vanāni toyāni netrakalpaiḥ puṣpaiḥ sarojaiś nilīnabhṛṅgaiḥ parasparāṃ vismayavanti"
+    },
+    {
+      "region_id": 2,
+      "bbox_xyxy": [
+        219,
+        1070,
+        724,
+        1168
+      ],
+      "conf": 0.95,
+      "devanagari": "प्रभातवाताहऽतिकम्पिताऽकृतिः कुमुद्वतीरेणुपिशङ्गविग्रहम् निरास भृङ्गं कुपितेव पद्मिनी। न मानिनी संसहते ऽन्यसङ्गमम्।",
+      "iast": "prabhātavātāha''tikampitā''kṛtiḥ kumudvatīreṇupiśaṅgavigraham nirāsa bhṛṅgaṃ kupiteva padminī, na māninī saṃsahate 'nyasaṅgamam.",
+      "lemma": "prabhātavātāhatikampitākṛtiḥ kumudvatīreṇupiśaṅgavigraham nirāsa bhṛṅgaṃ kupiteva padminī māninī saṃsahate"
+    }
+  ],
+  "tika_lemmas": [
+    {
+      "region_id": 0,
+      "bbox_xyxy": [
+        64,
+        259,
+        935,
+        608
+      ],
+      "conf": 0.93,
+      "devanagari": "निशातुषारैर् नयनाम्बुकल्पैः इति । अत्र निशातुषारैर् इत्युक्तम् । पत्रान्तपर्यागलदच्छबिन्दुः उपारुरोदेव चेति ॥",
+      "iast": "niśātuṣārair nayanāmbukalpaiḥ iti | atra niśātuṣārair ity uktam | patrāntaparyāgaladacchabinduḥ upārurodeva ceti ||",
+      "lemma": "niśātuṣārair nayanāmbukalpaiḥ iti patrāntaparyāgaladacchabinduḥ upārurodeva"
+    },
+    {
+      "region_id": 1,
+      "bbox_xyxy": [
+        29,
+        845,
+        869,
+        1062
+      ],
+      "conf": 0.93,
+      "devanagari": "वनानि तोयानि इति । अत्र वनानि इत्युक्तम् । नेत्रकल्पैः पुष्पैः चेति ॥",
+      "iast": "vanāni toyāni iti | atra vanāni ity uktam | netrakalpaiḥ puṣpaiḥ ceti ||",
+      "lemma": "vanāni toyāni iti netrakalpaiḥ puṣpaiḥ"
+    },
+    {
+      "region_id": 2,
+      "bbox_xyxy": [
+        51,
+        1178,
+        948,
+        1497
+      ],
+      "conf": 0.93,
+      "devanagari": "प्रभातवाताहतिकम्पिताकृतिः कुमुद्वतीरेणुपिशङ्गविग्रहम् इति । अत्र प्रभातवाताहतिकम्पिताकृतिः इत्युक्तम् । निरास भृङ्गं चेति ॥",
+      "iast": "prabhātavātāhatikampitākṛtiḥ kumudvatīreṇupiśaṅgavigraham iti | atra prabhātavātāhatikampitākṛtiḥ ity uktam | nirāsa bhṛṅgaṃ ceti ||",
+      "lemma": "prabhātavātāhatikampitākṛtiḥ kumudvatīreṇupiśaṅgavigraham iti nirāsa bhṛṅgaṃ"
+    }
+  ]
+}

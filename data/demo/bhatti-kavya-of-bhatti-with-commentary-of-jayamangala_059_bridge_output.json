@@ -1,0 +1,125 @@
+{
+  "source_image": "bhatti-kavya-of-bhatti-with-commentary-of-jayamangala_059.jpg",
+  "image_size": {
+    "width": 961,
+    "height": 1648
+  },
+  "all_detections": [
+    {
+      "class": "header",
+      "bbox_xyxy": [
+        116,
+        82,
+        847,
+        118
+      ],
+      "conf": 0.9
+    },
+    {
+      "class": "footnote",
+      "bbox_xyxy": [
+        0,
+        1522,
+        543,
+        1554
+      ],
+      "conf": 0.84
+    },
+    {
+      "class": "mula",
+      "bbox_xyxy": [
+        243,
+        153,
+        736,
+        250
+      ],
+      "conf": 0.98
+    },
+    {
+      "class": "tika",
+      "bbox_xyxy": [
+        9,
+        301,
+        924,
+        586
+      ],
+      "conf": 0.93
+    },
+    {
+      "class": "mula",
+      "bbox_xyxy": [
+        170,
+        643,
+        808,
+        840
+      ],
+      "conf": 0.98
+    },
+    {
+      "class": "tika",
+      "bbox_xyxy": [
+        0,
+        886,
+        871,
+        1512
+      ],
+      "conf": 0.93
+    }
+  ],
+  "mula_lemmas": [
+    {
+      "region_id": 0,
+      "bbox_xyxy": [
+        243,
+        153,
+        736,
+        250
+      ],
+      "conf": 0.95,
+      "devanagari": "गर्जन् हरिः साऽम्भसि शैलकुञ्जे प्रतिध्वनीनात्मकृतान् निशम्य क्रमं बबन्ध क्रमितुं सकोपः प्रतर्कयन्नन्यमृगेन्द्रनादान्।",
+      "iast": "garjan hariḥ sā'mbhasi śailakuñje pratidhvanīnātmakṛtān niśamya kramaṃ babandha kramituṃ sakopaḥ pratarkayannanyamṛgendranādān.",
+      "lemma": "garjan hariḥ sāmbhasi śailakuñje pratidhvanīnātmakṛtān niśamya kramaṃ babandha"
+    },
+    {
+      "region_id": 1,
+      "bbox_xyxy": [
+        170,
+        643,
+        808,
+        840
+      ],
+      "conf": 0.95,
+      "devanagari": "अदृक्षता ऽम्भांसि नवोत्पलानि। रुतानि चा ऽश्रोषत षट्पदानाम्। आघ्रायि वान् गन्धवहः सुगन्धस् तेनाऽरविन्दव्यतिषङ्गवांश् च।",
+      "iast": "adṛkṣatā 'mbhāṃsi navotpalāni, rutāni cā 'śroṣata ṣaṭpadānām, āghrāyi vān gandhavahaḥ sugandhas tenā'ravindavyatiṣaṅgavāṃś ca.",
+      "lemma": "adṛkṣatā mbhāṃsi navotpalāni rutāni śroṣata ṣaṭpadānām āghrāyi vān"
+    }
+  ],
+  "tika_lemmas": [
+    {
+      "region_id": 0,
+      "bbox_xyxy": [
+        9,
+        301,
+        924,
+        586
+      ],
+      "conf": 0.93,
+      "devanagari": "गर्जन् हरिः इति । अत्र गर्जन् इत्युक्तम् । साम्भसि शैलकुञ्जे चेति ॥",
+      "iast": "garjan hariḥ iti | atra garjan ity uktam | sāmbhasi śailakuñje ceti ||",
+      "lemma": "garjan hariḥ iti sāmbhasi śailakuñje"
+    },
+    {
+      "region_id": 1,
+      "bbox_xyxy": [
+        0,
+        886,
+        871,
+        1512
+      ],
+      "conf": 0.93,
+      "devanagari": "अदृक्षता म्भांसि इति । अत्र अदृक्षता इत्युक्तम् । नवोत्पलानि रुतानि चेति ॥",
+      "iast": "adṛkṣatā mbhāṃsi iti | atra adṛkṣatā ity uktam | navotpalāni rutāni ceti ||",
+      "lemma": "adṛkṣatā mbhāṃsi iti navotpalāni rutāni"
+    }
+  ]
+}

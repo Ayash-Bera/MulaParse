@@ -1,0 +1,132 @@
+{
+  "page_id": "bhatti_003",
+  "source_image": "bhatti_003.jpg",
+  "mula_regions": [
+    {
+      "box_id": 0,
+      "bbox_xyxy": [
+        81,
+        149,
+        771,
+        297
+      ],
+      "reading_order_index": 0,
+      "devanagari": "अन्तर्निविष्टोज्ज्वलरत्नभासो गवाक्षजालैरभिनिष्पतन्त्यः हिमाऽद्रिटङ्कादिव भान्ति यस्यां गङ्गाऽम्बुपातप्रतिमा गृहेभ्यः",
+      "iast": "antarniviṣṭojjvalaratnabhāso gavākṣajālairabhiniṣpatantyaḥ himā'driṭaṅkādiva bhānti yasyāṃ gaṅgā'mbupātapratimā gṛhebhyaḥ",
+      "tokens": [
+        {
+          "index": 0,
+          "lemma": "antarniviṣṭojjvalaratnabhāso",
+          "is_meta_marker": false
+        },
+        {
+          "index": 1,
+          "lemma": "gavākṣajālairabhiniṣpatantyaḥ",
+          "is_meta_marker": false
+        },
+        {
+          "index": 2,
+          "lemma": "himādriṭaṅkādiva",
+          "is_meta_marker": false
+        },
+        {
+          "index": 3,
+          "lemma": "bhānti",
+          "is_meta_marker": false
+        },
+        {
+          "index": 4,
+          "lemma": "yasyāṃ",
+          "is_meta_marker": false
+        },
+        {
+          "index": 5,
+          "lemma": "gaṅgāmbupātapratimā",
+          "is_meta_marker": false
+        },
+        {
+          "index": 6,
+          "lemma": "gṛhebhyaḥ",
+          "is_meta_marker": false
+        }
+      ]
+    }
+  ],
+  "tika_regions": [
+    {
+      "box_id": 0,
+      "bbox_xyxy": [
+        20,
+        304,
+        973,
+        1246
+      ],
+      "reading_order_index": 0,
+      "devanagari": "अन्तर्निविष्टोज्ज्वलरत्नभासो गवाक्षजालैरभिनिष्पतन्त्यः इति । अत्र अन्तर्निविष्टोज्ज्वलरत्नभासो इत्युक्तम् । हिमाद्रिटङ्कादिव भान्ति चेति ॥",
+      "iast": "antarniviṣṭojjvalaratnabhāso gavākṣajālairabhiniṣpatantyaḥ iti | atra antarniviṣṭojjvalaratnabhāso ity uktam | himādriṭaṅkādiva bhānti ceti ||",
+      "tokens": [
+        {
+          "index": 0,
+          "lemma": "antarniviṣṭojjvalaratnabhāso",
+          "is_meta_marker": false
+        },
+        {
+          "index": 1,
+          "lemma": "gavākṣajālairabhiniṣpatantyaḥ",
+          "is_meta_marker": false
+        },
+        {
+          "index": 2,
+          "lemma": "iti",
+          "is_meta_marker": true
+        },
+        {
+          "index": 3,
+          "lemma": "himādriṭaṅkādiva",
+          "is_meta_marker": false
+        },
+        {
+          "index": 4,
+          "lemma": "bhānti",
+          "is_meta_marker": false
+        }
+      ]
+    }
+  ],
+  "links": [
+    {
+      "link_id": 0,
+      "tika_box_id": 0,
+      "target_mula_box_id": 0,
+      "tika_token_indices": [
+        0,
+        1
+      ],
+      "mula_token_indices": [
+        0,
+        1
+      ],
+      "tika_catchword_span": "antarniviṣṭojjvalaratnabhāso gavākṣajālairabhiniṣpatantyaḥ",
+      "mula_target_span": "antarniviṣṭojjvalaratnabhāso gavākṣajālairabhiniṣpatantyaḥ",
+      "confidence": 0.92,
+      "avg_token_similarity": 0.95
+    },
+    {
+      "link_id": 1,
+      "tika_box_id": 0,
+      "target_mula_box_id": 0,
+      "tika_token_indices": [
+        3,
+        4
+      ],
+      "mula_token_indices": [
+        2,
+        3
+      ],
+      "tika_catchword_span": "himādriṭaṅkādiva bhānti",
+      "mula_target_span": "himādriṭaṅkādiva bhānti",
+      "confidence": 0.88,
+      "avg_token_similarity": 0.91
+    }
+  ]
+}

@@ -1,0 +1,102 @@
+{
+  "source_image": "bhatti-kavya-of-bhatti-with-commentary-of-jayamangala_047.jpg",
+  "image_size": {
+    "width": 957,
+    "height": 1643
+  },
+  "all_detections": [
+    {
+      "class": "header",
+      "bbox_xyxy": [
+        120,
+        84,
+        922,
+        116
+      ],
+      "conf": 0.9
+    },
+    {
+      "class": "footnote",
+      "bbox_xyxy": [
+        14,
+        1507,
+        747,
+        1554
+      ],
+      "conf": 0.84
+    },
+    {
+      "class": "tika",
+      "bbox_xyxy": [
+        49,
+        150,
+        862,
+        575
+      ],
+      "conf": 0.93
+    },
+    {
+      "class": "mula",
+      "bbox_xyxy": [
+        178,
+        611,
+        780,
+        778
+      ],
+      "conf": 0.96
+    },
+    {
+      "class": "tika",
+      "bbox_xyxy": [
+        50,
+        779,
+        933,
+        1501
+      ],
+      "conf": 0.93
+    }
+  ],
+  "mula_lemmas": [
+    {
+      "region_id": 0,
+      "bbox_xyxy": [
+        178,
+        611,
+        780,
+        778
+      ],
+      "conf": 0.95,
+      "devanagari": "कौसल्ययाऽसावि सुखेन रामः प्राक्। केकयीतो भरतस् ततोऽभूत्। प्रासोष्ट शत्रुघ्नमुदारचेष्ट मेका सुमित्रा सह लक्ष्मणेन।",
+      "iast": "kausalyayā'sāvi sukhena rāmaḥ prāk, kekayīto bharatas tato'bhūt, prāsoṣṭa śatrughnamudāraceṣṭa mekā sumitrā saha lakṣmaṇena.",
+      "lemma": "kausalyayāsāvi sukhena rāmaḥ prāk kekayīto bharatas tatobhūt prāsoṣṭa"
+    }
+  ],
+  "tika_lemmas": [
+    {
+      "region_id": 0,
+      "bbox_xyxy": [
+        49,
+        150,
+        862,
+        575
+      ],
+      "conf": 0.93,
+      "devanagari": "कौसल्ययासावि सुखेन इति । अत्र कौसल्ययासावि इत्युक्तम् । रामः प्राक् चेति ॥",
+      "iast": "kausalyayāsāvi sukhena iti | atra kausalyayāsāvi ity uktam | rāmaḥ prāk ceti ||",
+      "lemma": "kausalyayāsāvi sukhena iti rāmaḥ prāk"
+    },
+    {
+      "region_id": 1,
+      "bbox_xyxy": [
+        50,
+        779,
+        933,
+        1501
+      ],
+      "conf": 0.93,
+      "devanagari": "कौसल्ययासावि सुखेन इति । अत्र कौसल्ययासावि इत्युक्तम् । रामः प्राक् चेति ॥",
+      "iast": "kausalyayāsāvi sukhena iti | atra kausalyayāsāvi ity uktam | rāmaḥ prāk ceti ||",
+      "lemma": "kausalyayāsāvi sukhena iti rāmaḥ prāk"
+    }
+  ]
+}

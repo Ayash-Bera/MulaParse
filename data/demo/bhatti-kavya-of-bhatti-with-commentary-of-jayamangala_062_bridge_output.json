@@ -1,0 +1,171 @@
+{
+  "source_image": "bhatti-kavya-of-bhatti-with-commentary-of-jayamangala_062.jpg",
+  "image_size": {
+    "width": 968,
+    "height": 1613
+  },
+  "all_detections": [
+    {
+      "class": "header",
+      "bbox_xyxy": [
+        94,
+        73,
+        844,
+        108
+      ],
+      "conf": 0.9
+    },
+    {
+      "class": "footnote",
+      "bbox_xyxy": [
+        92,
+        1467,
+        913,
+        1541
+      ],
+      "conf": 0.84
+    },
+    {
+      "class": "tika",
+      "bbox_xyxy": [
+        91,
+        137,
+        962,
+        415
+      ],
+      "conf": 0.93
+    },
+    {
+      "class": "mula",
+      "bbox_xyxy": [
+        286,
+        424,
+        964,
+        515
+      ],
+      "conf": 0.98
+    },
+    {
+      "class": "tika",
+      "bbox_xyxy": [
+        89,
+        528,
+        967,
+        818
+      ],
+      "conf": 0.93
+    },
+    {
+      "class": "mula",
+      "bbox_xyxy": [
+        292,
+        827,
+        962,
+        972
+      ],
+      "conf": 0.98
+    },
+    {
+      "class": "tika",
+      "bbox_xyxy": [
+        8,
+        980,
+        967,
+        1296
+      ],
+      "conf": 0.93
+    },
+    {
+      "class": "mula",
+      "bbox_xyxy": [
+        296,
+        1302,
+        967,
+        1455
+      ],
+      "conf": 0.96
+    }
+  ],
+  "mula_lemmas": [
+    {
+      "region_id": 0,
+      "bbox_xyxy": [
+        286,
+        424,
+        964,
+        515
+      ],
+      "conf": 0.95,
+      "devanagari": "विवृत्तपार्श्वं रुचिराऽङ्गहारं समुद्वहच्चारुनितम्बरम्यम् आमन्द्रमन्थध्वनिदत्ततालं गोपाऽङ्गनानृत्यमनन्दयत् तम्।",
+      "iast": "vivṛttapārśvaṃ rucirā'ṅgahāraṃ samudvahaccārunitambaramyam āmandramanthadhvanidattatālaṃ gopā'ṅganānṛtyamanandayat tam.",
+      "lemma": "vivṛttapārśvaṃ rucirāṅgahāraṃ samudvahaccārunitambaramyam āmandramanthadhvanidattatālaṃ gopāṅganānṛtyamanandayat tam"
+    },
+    {
+      "region_id": 1,
+      "bbox_xyxy": [
+        292,
+        827,
+        962,
+        972
+      ],
+      "conf": 0.95,
+      "devanagari": "विचित्रमुच्चैः प्लवमानमारात् कुतूहलं त्रस्नु ततान तस्य मेघाऽत्ययोपात्तवनोपशोभं कदम्बकं वातमजं मृगाणाम्।",
+      "iast": "vicitramuccaiḥ plavamānamārāt kutūhalaṃ trasnu tatāna tasya meghā'tyayopāttavanopaśobhaṃ kadambakaṃ vātamajaṃ mṛgāṇām.",
+      "lemma": "vicitramuccaiḥ plavamānamārāt kutūhalaṃ trasnu tatāna tasya meghātyayopāttavanopaśobhaṃ kadambakaṃ"
+    },
+    {
+      "region_id": 2,
+      "bbox_xyxy": [
+        296,
+        1302,
+        967,
+        1455
+      ],
+      "conf": 0.95,
+      "devanagari": "सिताऽरविन्दप्रचयेषु च लीनाः संसक्तपेणेषु च सैकतेषु कुन्दाऽवदाताः कलहंसमालाः प्रतीयीरे श्रोत्रसुखैर् निनादैः।",
+      "iast": "sitā'ravindapracayeṣu ca līnāḥ saṃsaktapeṇeṣu ca saikateṣu kundā'vadātāḥ kalahaṃsamālāḥ pratīyīre śrotrasukhair ninādaiḥ.",
+      "lemma": "sitāravindapracayeṣu līnāḥ saṃsaktapeṇeṣu saikateṣu kundāvadātāḥ kalahaṃsamālāḥ pratīyīre śrotrasukhair"
+    }
+  ],
+  "tika_lemmas": [
+    {
+      "region_id": 0,
+      "bbox_xyxy": [
+        91,
+        137,
+        962,
+        415
+      ],
+      "conf": 0.93,
+      "devanagari": "विवृत्तपार्श्वं रुचिराङ्गहारं इति । अत्र विवृत्तपार्श्वं इत्युक्तम् । समुद्वहच्चारुनितम्बरम्यम् आमन्द्रमन्थध्वनिदत्ततालं चेति ॥",
+      "iast": "vivṛttapārśvaṃ rucirāṅgahāraṃ iti | atra vivṛttapārśvaṃ ity uktam | samudvahaccārunitambaramyam āmandramanthadhvanidattatālaṃ ceti ||",
+      "lemma": "vivṛttapārśvaṃ rucirāṅgahāraṃ iti samudvahaccārunitambaramyam āmandramanthadhvanidattatālaṃ"
+    },
+    {
+      "region_id": 1,
+      "bbox_xyxy": [
+        89,
+        528,
+        967,
+        818
+      ],
+      "conf": 0.93,
+      "devanagari": "विवृत्तपार्श्वं रुचिराङ्गहारं इति । अत्र विवृत्तपार्श्वं इत्युक्तम् । समुद्वहच्चारुनितम्बरम्यम् आमन्द्रमन्थध्वनिदत्ततालं चेति ॥",
+      "iast": "vivṛttapārśvaṃ rucirāṅgahāraṃ iti | atra vivṛttapārśvaṃ ity uktam | samudvahaccārunitambaramyam āmandramanthadhvanidattatālaṃ ceti ||",
+      "lemma": "vivṛttapārśvaṃ rucirāṅgahāraṃ iti samudvahaccārunitambaramyam āmandramanthadhvanidattatālaṃ"
+    },
+    {
+      "region_id": 2,
+      "bbox_xyxy": [
+        8,
+        980,
+        967,
+        1296
+      ],
+      "conf": 0.93,
+      "devanagari": "विचित्रमुच्चैः प्लवमानमारात् इति । अत्र विचित्रमुच्चैः इत्युक्तम् । कुतूहलं त्रस्नु चेति ॥",
+      "iast": "vicitramuccaiḥ plavamānamārāt iti | atra vicitramuccaiḥ ity uktam | kutūhalaṃ trasnu ceti ||",
+      "lemma": "vicitramuccaiḥ plavamānamārāt iti kutūhalaṃ trasnu"
+    }
+  ]
+}

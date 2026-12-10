@@ -1,0 +1,92 @@
+{
+  "source_image": "bhatti-kavya-of-bhatti-with-commentary-of-jayamangala_058.jpg",
+  "image_size": {
+    "width": 1000,
+    "height": 1633
+  },
+  "all_detections": [
+    {
+      "class": "header",
+      "bbox_xyxy": [
+        8,
+        46,
+        999,
+        56
+      ],
+      "conf": 0.9
+    },
+    {
+      "class": "tika",
+      "bbox_xyxy": [
+        0,
+        72,
+        999,
+        830
+      ],
+      "conf": 0.93
+    },
+    {
+      "class": "mula",
+      "bbox_xyxy": [
+        152,
+        837,
+        806,
+        989
+      ],
+      "conf": 0.96
+    },
+    {
+      "class": "tika",
+      "bbox_xyxy": [
+        0,
+        1000,
+        963,
+        1332
+      ],
+      "conf": 0.93
+    }
+  ],
+  "mula_lemmas": [
+    {
+      "region_id": 0,
+      "bbox_xyxy": [
+        152,
+        837,
+        806,
+        989
+      ],
+      "conf": 0.95,
+      "devanagari": "गिरेर् नितम्बे मरुता विभिन्नं तोयाऽवशेषेण हिमाऽभमभ्रम् सरिन्मुखाऽभ्युच्चयमादधानं शैलाऽधिपस्याऽनुचकार लक्ष्मीम्।",
+      "iast": "girer nitambe marutā vibhinnaṃ toyā'vaśeṣeṇa himā''bhamabhram sarinmukhā'bhyuccayamādadhānaṃ śailā'dhipasyā'nucakāra lakṣmīm.",
+      "lemma": "girer nitambe marutā vibhinnaṃ toyāvaśeṣeṇa himābhamabhram sarinmukhābhyuccayamādadhānaṃ śailādhipasyānucakāra"
+    }
+  ],
+  "tika_lemmas": [
+    {
+      "region_id": 0,
+      "bbox_xyxy": [
+        0,
+        72,
+        999,
+        830
+      ],
+      "conf": 0.93,
+      "devanagari": "गिरेर् नितम्बे इति । अत्र गिरेर् इत्युक्तम् । मरुता विभिन्नं चेति ॥",
+      "iast": "girer nitambe iti | atra girer ity uktam | marutā vibhinnaṃ ceti ||",
+      "lemma": "girer nitambe iti marutā vibhinnaṃ"
+    },
+    {
+      "region_id": 1,
+      "bbox_xyxy": [
+        0,
+        1000,
+        963,
+        1332
+      ],
+      "conf": 0.93,
+      "devanagari": "गिरेर् नितम्बे इति । अत्र गिरेर् इत्युक्तम् । मरुता विभिन्नं चेति ॥",
+      "iast": "girer nitambe iti | atra girer ity uktam | marutā vibhinnaṃ ceti ||",
+      "lemma": "girer nitambe iti marutā vibhinnaṃ"
+    }
+  ]
+}

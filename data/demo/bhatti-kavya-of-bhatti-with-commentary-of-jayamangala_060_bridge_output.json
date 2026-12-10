@@ -1,0 +1,125 @@
+{
+  "source_image": "bhatti-kavya-of-bhatti-with-commentary-of-jayamangala_060.jpg",
+  "image_size": {
+    "width": 978,
+    "height": 1628
+  },
+  "all_detections": [
+    {
+      "class": "header",
+      "bbox_xyxy": [
+        0,
+        78,
+        916,
+        115
+      ],
+      "conf": 0.9
+    },
+    {
+      "class": "footnote",
+      "bbox_xyxy": [
+        59,
+        1467,
+        956,
+        1537
+      ],
+      "conf": 0.84
+    },
+    {
+      "class": "mula",
+      "bbox_xyxy": [
+        199,
+        142,
+        917,
+        341
+      ],
+      "conf": 0.97
+    },
+    {
+      "class": "tika",
+      "bbox_xyxy": [
+        47,
+        371,
+        918,
+        832
+      ],
+      "conf": 0.93
+    },
+    {
+      "class": "mula",
+      "bbox_xyxy": [
+        235,
+        852,
+        871,
+        1061
+      ],
+      "conf": 0.96
+    },
+    {
+      "class": "tika",
+      "bbox_xyxy": [
+        48,
+        1084,
+        959,
+        1466
+      ],
+      "conf": 0.93
+    }
+  ],
+  "mula_lemmas": [
+    {
+      "region_id": 0,
+      "bbox_xyxy": [
+        199,
+        142,
+        917,
+        341
+      ],
+      "conf": 0.95,
+      "devanagari": "लताऽनुपातं कुसुमान्यगृह्णात् स। नद्यवस्कन्दमुपास्पृशच् च। कुतूहलाच्। चारुशिलोपवेशं काकुत्स्थ ईषत् स्मयमान आस्त।",
+      "iast": "latā'nupātaṃ kusumānyagṛhṇāt sa, nadyavaskandamupāspṛśac ca, kutūhalāc, cāruśilopaveśaṃ kākutstha īṣat smayamāna āsta.",
+      "lemma": "latānupātaṃ kusumānyagṛhṇāt nadyavaskandamupāspṛśac kutūhalāc cāruśilopaveśaṃ kākutstha īṣat smayamāna"
+    },
+    {
+      "region_id": 1,
+      "bbox_xyxy": [
+        235,
+        852,
+        871,
+        1061
+      ],
+      "conf": 0.95,
+      "devanagari": "तिग्मांशुरश्मिच्छुरितान्यदूरात् प्राञ्चि प्रभाते सलिलान्यपश्यत् गभस्तिधाराभिरिव द्रुतानि तेजांसि भानोर् भुवि संभृतानि।",
+      "iast": "tigmāṃśuraśmicchuritānyadūrāt prāñci prabhāte salilānyapaśyat gabhastidhārābhiriva drutāni tejāṃsi bhānor bhuvi saṃbhṛtāni.",
+      "lemma": "tigmāṃśuraśmicchuritānyadūrāt prāñci prabhāte salilānyapaśyat gabhastidhārābhiriva drutāni tejāṃsi bhānor"
+    }
+  ],
+  "tika_lemmas": [
+    {
+      "region_id": 0,
+      "bbox_xyxy": [
+        47,
+        371,
+        918,
+        832
+      ],
+      "conf": 0.93,
+      "devanagari": "लतानुपातं कुसुमान्यगृह्णात् इति । अत्र लतानुपातं इत्युक्तम् । नद्यवस्कन्दमुपास्पृशच् कुतूहलाच् चेति ॥",
+      "iast": "latānupātaṃ kusumānyagṛhṇāt iti | atra latānupātaṃ ity uktam | nadyavaskandamupāspṛśac kutūhalāc ceti ||",
+      "lemma": "latānupātaṃ kusumānyagṛhṇāt iti nadyavaskandamupāspṛśac kutūhalāc"
+    },
+    {
+      "region_id": 1,
+      "bbox_xyxy": [
+        48,
+        1084,
+        959,
+        1466
+      ],
+      "conf": 0.93,
+      "devanagari": "तिग्मांशुरश्मिच्छुरितान्यदूरात् प्राञ्चि इति । अत्र तिग्मांशुरश्मिच्छुरितान्यदूरात् इत्युक्तम् । प्रभाते सलिलान्यपश्यत् चेति ॥",
+      "iast": "tigmāṃśuraśmicchuritānyadūrāt prāñci iti | atra tigmāṃśuraśmicchuritānyadūrāt ity uktam | prabhāte salilānyapaśyat ceti ||",
+      "lemma": "tigmāṃśuraśmicchuritānyadūrāt prāñci iti prabhāte salilānyapaśyat"
+    }
+  ]
+}

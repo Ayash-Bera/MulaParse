@@ -1,0 +1,92 @@
+{
+  "source_image": "bhatti-kavya-of-bhatti-with-commentary-of-jayamangala_056.jpg",
+  "image_size": {
+    "width": 993,
+    "height": 1623
+  },
+  "all_detections": [
+    {
+      "class": "header",
+      "bbox_xyxy": [
+        11,
+        40,
+        443,
+        52
+      ],
+      "conf": 0.9
+    },
+    {
+      "class": "tika",
+      "bbox_xyxy": [
+        28,
+        194,
+        965,
+        891
+      ],
+      "conf": 0.93
+    },
+    {
+      "class": "mula",
+      "bbox_xyxy": [
+        119,
+        891,
+        873,
+        1150
+      ],
+      "conf": 0.98
+    },
+    {
+      "class": "tika",
+      "bbox_xyxy": [
+        28,
+        1150,
+        965,
+        1460
+      ],
+      "conf": 0.93
+    }
+  ],
+  "mula_lemmas": [
+    {
+      "region_id": 0,
+      "bbox_xyxy": [
+        119,
+        891,
+        873,
+        1150
+      ],
+      "conf": 0.95,
+      "devanagari": "बिम्बाऽगतैस् तीरवनैः समृद्धिं निजां विलोक्याऽपहृतां पयोभिः कूलानि साऽमर्षतयेव तेनुः सरोजलक्ष्मीं स्थलपद्महासैः।",
+      "iast": "bimbā''gatais tīravanaiḥ samṛddhiṃ nijāṃ vilokyā'pahṛtāṃ payobhiḥ kūlāni sā''marṣatayeva tenuḥ sarojalakṣmīṃ sthalapadmahāsaiḥ.",
+      "lemma": "bimbāgatais tīravanaiḥ samṛddhiṃ nijāṃ vilokyāpahṛtāṃ payobhiḥ kūlāni sāmarṣatayeva"
+    }
+  ],
+  "tika_lemmas": [
+    {
+      "region_id": 0,
+      "bbox_xyxy": [
+        28,
+        194,
+        965,
+        891
+      ],
+      "conf": 0.93,
+      "devanagari": "बिम्बागतैस् तीरवनैः इति । अत्र बिम्बागतैस् इत्युक्तम् । समृद्धिं निजां चेति ॥",
+      "iast": "bimbāgatais tīravanaiḥ iti | atra bimbāgatais ity uktam | samṛddhiṃ nijāṃ ceti ||",
+      "lemma": "bimbāgatais tīravanaiḥ iti samṛddhiṃ nijāṃ"
+    },
+    {
+      "region_id": 1,
+      "bbox_xyxy": [
+        28,
+        1150,
+        965,
+        1460
+      ],
+      "conf": 0.93,
+      "devanagari": "बिम्बागतैस् तीरवनैः इति । अत्र बिम्बागतैस् इत्युक्तम् । समृद्धिं निजां चेति ॥",
+      "iast": "bimbāgatais tīravanaiḥ iti | atra bimbāgatais ity uktam | samṛddhiṃ nijāṃ ceti ||",
+      "lemma": "bimbāgatais tīravanaiḥ iti samṛddhiṃ nijāṃ"
+    }
+  ]
+}

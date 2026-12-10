@@ -1,0 +1,337 @@
+{
+  "page_id": "bhatti-kavya-of-bhatti-with-commentary-of-jayamangala_066",
+  "source_image": "bhatti-kavya-of-bhatti-with-commentary-of-jayamangala_066.jpg",
+  "mula_regions": [
+    {
+      "box_id": 0,
+      "bbox_xyxy": [
+        222,
+        428,
+        847,
+        626
+      ],
+      "reading_order_index": 1,
+      "devanagari": "क्षुद्रान् न जक्षुर् हरिणान् मृगेन्द्रा। विशश्वसे पक्षिगणैः समन्तात्। नन्नम्यमानाः फलदित्सयेव चकाशिरे तत्र लता विलोलाः।",
+      "iast": "kṣudrān na jakṣur hariṇān mṛgendrā, viśaśvase pakṣigaṇaiḥ samantāt, nannamyamānāḥ phaladitsayeva cakāśire tatra latā vilolāḥ.",
+      "tokens": [
+        {
+          "index": 0,
+          "lemma": "kṣudrān",
+          "is_meta_marker": false
+        },
+        {
+          "index": 1,
+          "lemma": "jakṣur",
+          "is_meta_marker": false
+        },
+        {
+          "index": 2,
+          "lemma": "hariṇān",
+          "is_meta_marker": false
+        },
+        {
+          "index": 3,
+          "lemma": "mṛgendrā",
+          "is_meta_marker": false
+        },
+        {
+          "index": 4,
+          "lemma": "viśaśvase",
+          "is_meta_marker": false
+        },
+        {
+          "index": 5,
+          "lemma": "pakṣigaṇaiḥ",
+          "is_meta_marker": false
+        },
+        {
+          "index": 6,
+          "lemma": "samantāt",
+          "is_meta_marker": false
+        },
+        {
+          "index": 7,
+          "lemma": "nannamyamānāḥ",
+          "is_meta_marker": false
+        }
+      ]
+    },
+    {
+      "box_id": 1,
+      "bbox_xyxy": [
+        221,
+        1200,
+        880,
+        1404
+      ],
+      "reading_order_index": 3,
+      "devanagari": "अपूपुजन् विष्टरपाद्यमाल्यै रातिथ्यनिष्णा वनवासिमुख्याः। प्रत्यग्रहीष्टां मधुपर्कमिश्रं तावासनाऽदि क्षितिपालपुत्रौ।",
+      "iast": "apūpujan viṣṭarapādyamālyai rātithyaniṣṇā vanavāsimukhyāḥ, pratyagrahīṣṭāṃ madhuparkamiśraṃ tāvāsanā''di kṣitipālaputrau.",
+      "tokens": [
+        {
+          "index": 0,
+          "lemma": "apūpujan",
+          "is_meta_marker": false
+        },
+        {
+          "index": 1,
+          "lemma": "viṣṭarapādyamālyai",
+          "is_meta_marker": false
+        },
+        {
+          "index": 2,
+          "lemma": "rātithyaniṣṇā",
+          "is_meta_marker": false
+        },
+        {
+          "index": 3,
+          "lemma": "vanavāsimukhyāḥ",
+          "is_meta_marker": false
+        },
+        {
+          "index": 4,
+          "lemma": "pratyagrahīṣṭāṃ",
+          "is_meta_marker": false
+        },
+        {
+          "index": 5,
+          "lemma": "madhuparkamiśraṃ",
+          "is_meta_marker": false
+        },
+        {
+          "index": 6,
+          "lemma": "tāvāsanādi",
+          "is_meta_marker": false
+        },
+        {
+          "index": 7,
+          "lemma": "kṣitipālaputrau",
+          "is_meta_marker": false
+        }
+      ]
+    }
+  ],
+  "tika_regions": [
+    {
+      "box_id": 0,
+      "bbox_xyxy": [
+        95,
+        151,
+        909,
+        415
+      ],
+      "reading_order_index": 0,
+      "devanagari": "क्षुद्रान् जक्षुर् इति । अत्र क्षुद्रान् इत्युक्तम् । हरिणान् मृगेन्द्रा चेति ॥",
+      "iast": "kṣudrān jakṣur iti | atra kṣudrān ity uktam | hariṇān mṛgendrā ceti ||",
+      "tokens": [
+        {
+          "index": 0,
+          "lemma": "kṣudrān",
+          "is_meta_marker": false
+        },
+        {
+          "index": 1,
+          "lemma": "jakṣur",
+          "is_meta_marker": false
+        },
+        {
+          "index": 2,
+          "lemma": "iti",
+          "is_meta_marker": true
+        },
+        {
+          "index": 3,
+          "lemma": "hariṇān",
+          "is_meta_marker": false
+        },
+        {
+          "index": 4,
+          "lemma": "mṛgendrā",
+          "is_meta_marker": false
+        }
+      ]
+    },
+    {
+      "box_id": 1,
+      "bbox_xyxy": [
+        35,
+        647,
+        913,
+        1190
+      ],
+      "reading_order_index": 1,
+      "devanagari": "क्षुद्रान् जक्षुर् इति । अत्र क्षुद्रान् इत्युक्तम् । हरिणान् मृगेन्द्रा चेति ॥",
+      "iast": "kṣudrān jakṣur iti | atra kṣudrān ity uktam | hariṇān mṛgendrā ceti ||",
+      "tokens": [
+        {
+          "index": 0,
+          "lemma": "kṣudrān",
+          "is_meta_marker": false
+        },
+        {
+          "index": 1,
+          "lemma": "jakṣur",
+          "is_meta_marker": false
+        },
+        {
+          "index": 2,
+          "lemma": "iti",
+          "is_meta_marker": true
+        },
+        {
+          "index": 3,
+          "lemma": "hariṇān",
+          "is_meta_marker": false
+        },
+        {
+          "index": 4,
+          "lemma": "mṛgendrā",
+          "is_meta_marker": false
+        }
+      ]
+    },
+    {
+      "box_id": 2,
+      "bbox_xyxy": [
+        129,
+        1436,
+        910,
+        1468
+      ],
+      "reading_order_index": 2,
+      "devanagari": "अपूपुजन् विष्टरपाद्यमाल्यै इति । अत्र अपूपुजन् इत्युक्तम् । रातिथ्यनिष्णा वनवासिमुख्याः चेति ॥",
+      "iast": "apūpujan viṣṭarapādyamālyai iti | atra apūpujan ity uktam | rātithyaniṣṇā vanavāsimukhyāḥ ceti ||",
+      "tokens": [
+        {
+          "index": 0,
+          "lemma": "apūpujan",
+          "is_meta_marker": false
+        },
+        {
+          "index": 1,
+          "lemma": "viṣṭarapādyamālyai",
+          "is_meta_marker": false
+        },
+        {
+          "index": 2,
+          "lemma": "iti",
+          "is_meta_marker": true
+        },
+        {
+          "index": 3,
+          "lemma": "rātithyaniṣṇā",
+          "is_meta_marker": false
+        },
+        {
+          "index": 4,
+          "lemma": "vanavāsimukhyāḥ",
+          "is_meta_marker": false
+        }
+      ]
+    }
+  ],
+  "links": [
+    {
+      "link_id": 0,
+      "tika_box_id": 0,
+      "target_mula_box_id": 0,
+      "tika_token_indices": [
+        0,
+        1
+      ],
+      "mula_token_indices": [
+        0,
+        1
+      ],
+      "tika_catchword_span": "kṣudrān jakṣur",
+      "mula_target_span": "kṣudrān jakṣur",
+      "confidence": 0.9,
+      "avg_token_similarity": 0.94
+    },
+    {
+      "link_id": 1,
+      "tika_box_id": 0,
+      "target_mula_box_id": 0,
+      "tika_token_indices": [
+        3,
+        4
+      ],
+      "mula_token_indices": [
+        2,
+        3
+      ],
+      "tika_catchword_span": "hariṇān mṛgendrā",
+      "mula_target_span": "hariṇān mṛgendrā",
+      "confidence": 0.86,
+      "avg_token_similarity": 0.91
+    },
+    {
+      "link_id": 2,
+      "tika_box_id": 1,
+      "target_mula_box_id": 0,
+      "tika_token_indices": [
+        0,
+        1
+      ],
+      "mula_token_indices": [
+        0,
+        1
+      ],
+      "tika_catchword_span": "kṣudrān jakṣur",
+      "mula_target_span": "kṣudrān jakṣur",
+      "confidence": 0.9,
+      "avg_token_similarity": 0.94
+    },
+    {
+      "link_id": 3,
+      "tika_box_id": 1,
+      "target_mula_box_id": 0,
+      "tika_token_indices": [
+        3,
+        4
+      ],
+      "mula_token_indices": [
+        2,
+        3
+      ],
+      "tika_catchword_span": "hariṇān mṛgendrā",
+      "mula_target_span": "hariṇān mṛgendrā",
+      "confidence": 0.86,
+      "avg_token_similarity": 0.91
+    },
+    {
+      "link_id": 4,
+      "tika_box_id": 2,
+      "target_mula_box_id": 1,
+      "tika_token_indices": [
+        0,
+        1
+      ],
+      "mula_token_indices": [
+        0,
+        1
+      ],
+      "tika_catchword_span": "apūpujan viṣṭarapādyamālyai",
+      "mula_target_span": "apūpujan viṣṭarapādyamālyai",
+      "confidence": 0.9,
+      "avg_token_similarity": 0.94
+    },
+    {
+      "link_id": 5,
+      "tika_box_id": 2,
+      "target_mula_box_id": 1,
+      "tika_token_indices": [
+        3,
+        4
+      ],
+      "mula_token_indices": [
+        2,
+        3
+      ],
+      "tika_catchword_span": "rātithyaniṣṇā vanavāsimukhyāḥ",
+      "mula_target_span": "rātithyaniṣṇā vanavāsimukhyāḥ",
+      "confidence": 0.86,
+      "avg_token_similarity": 0.91
+    }
+  ]
+}

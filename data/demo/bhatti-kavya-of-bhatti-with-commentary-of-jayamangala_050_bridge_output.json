@@ -1,0 +1,92 @@
+{
+  "source_image": "bhatti-kavya-of-bhatti-with-commentary-of-jayamangala_050.jpg",
+  "image_size": {
+    "width": 1000,
+    "height": 1622
+  },
+  "all_detections": [
+    {
+      "class": "header",
+      "bbox_xyxy": [
+        147,
+        70,
+        868,
+        105
+      ],
+      "conf": 0.9
+    },
+    {
+      "class": "tika",
+      "bbox_xyxy": [
+        28,
+        194,
+        972,
+        648
+      ],
+      "conf": 0.93
+    },
+    {
+      "class": "mula",
+      "bbox_xyxy": [
+        120,
+        648,
+        880,
+        907
+      ],
+      "conf": 0.97
+    },
+    {
+      "class": "tika",
+      "bbox_xyxy": [
+        28,
+        907,
+        972,
+        1459
+      ],
+      "conf": 0.93
+    }
+  ],
+  "mula_lemmas": [
+    {
+      "region_id": 0,
+      "bbox_xyxy": [
+        120,
+        648,
+        880,
+        907
+      ],
+      "conf": 0.95,
+      "devanagari": "आख्यन् मुनिस् तस्य शिवं समाधेर्। विघ्नन्ति रक्षांसि वने क्रतूंश्च। तानि द्विषद्वीर्यनिराकरिष्णुस् तृणेढु रामः सह लक्ष्मणेन।",
+      "iast": "ākhyan munis tasya śivaṃ samādher, vighnanti rakṣāṃsi vane kratūṃśca, tāni dviṣadvīryanirākariṣṇus tṛṇeḍhu rāmaḥ saha lakṣmaṇena.",
+      "lemma": "ākhyan munis tasya śivaṃ samādher vighnanti rakṣāṃsi vane"
+    }
+  ],
+  "tika_lemmas": [
+    {
+      "region_id": 0,
+      "bbox_xyxy": [
+        28,
+        194,
+        972,
+        648
+      ],
+      "conf": 0.93,
+      "devanagari": "आख्यन् मुनिस् इति । अत्र आख्यन् इत्युक्तम् । तस्य शिवं चेति ॥",
+      "iast": "ākhyan munis iti | atra ākhyan ity uktam | tasya śivaṃ ceti ||",
+      "lemma": "ākhyan munis iti tasya śivaṃ"
+    },
+    {
+      "region_id": 1,
+      "bbox_xyxy": [
+        28,
+        907,
+        972,
+        1459
+      ],
+      "conf": 0.93,
+      "devanagari": "आख्यन् मुनिस् इति । अत्र आख्यन् इत्युक्तम् । तस्य शिवं चेति ॥",
+      "iast": "ākhyan munis iti | atra ākhyan ity uktam | tasya śivaṃ ceti ||",
+      "lemma": "ākhyan munis iti tasya śivaṃ"
+    }
+  ]
+}

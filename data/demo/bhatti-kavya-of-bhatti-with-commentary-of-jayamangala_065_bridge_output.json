@@ -1,0 +1,171 @@
+{
+  "source_image": "bhatti-kavya-of-bhatti-with-commentary-of-jayamangala_065.jpg",
+  "image_size": {
+    "width": 944,
+    "height": 1639
+  },
+  "all_detections": [
+    {
+      "class": "header",
+      "bbox_xyxy": [
+        112,
+        73,
+        906,
+        109
+      ],
+      "conf": 0.9
+    },
+    {
+      "class": "footnote",
+      "bbox_xyxy": [
+        87,
+        1512,
+        793,
+        1542
+      ],
+      "conf": 0.84
+    },
+    {
+      "class": "mula",
+      "bbox_xyxy": [
+        110,
+        144,
+        602,
+        186
+      ],
+      "conf": 0.97
+    },
+    {
+      "class": "tika",
+      "bbox_xyxy": [
+        35,
+        197,
+        912,
+        797
+      ],
+      "conf": 0.93
+    },
+    {
+      "class": "mula",
+      "bbox_xyxy": [
+        242,
+        807,
+        854,
+        952
+      ],
+      "conf": 0.95
+    },
+    {
+      "class": "tika",
+      "bbox_xyxy": [
+        6,
+        963,
+        939,
+        1233
+      ],
+      "conf": 0.93
+    },
+    {
+      "class": "mula",
+      "bbox_xyxy": [
+        21,
+        1244,
+        811,
+        1446
+      ],
+      "conf": 0.95
+    },
+    {
+      "class": "tika",
+      "bbox_xyxy": [
+        85,
+        1461,
+        935,
+        1496
+      ],
+      "conf": 0.93
+    }
+  ],
+  "mula_lemmas": [
+    {
+      "region_id": 0,
+      "bbox_xyxy": [
+        110,
+        144,
+        602,
+        186
+      ],
+      "conf": 0.95,
+      "devanagari": "आयोधने स्थायुकमस्त्रजात ममोघमभ्यर्णमहाऽहवाय ददौ वधाय क्षणदाचराणां तस्मै मुनिः श्रेयसि जागरूकः",
+      "iast": "āyodhane sthāyukamastrajāta mamoghamabhyarṇamahā''havāya dadau vadhāya kṣaṇadācarāṇāṃ tasmai muniḥ śreyasi jāgarūkaḥ",
+      "lemma": "āyodhane sthāyukamastrajāta mamoghamabhyarṇamahāhavāya dadau vadhāya kṣaṇadācarāṇāṃ tasmai muniḥ"
+    },
+    {
+      "region_id": 1,
+      "bbox_xyxy": [
+        242,
+        807,
+        854,
+        952
+      ],
+      "conf": 0.95,
+      "devanagari": "तं विप्रदर्शं कृतघातयत्ना यान्तं वने रात्रिचरी डुढौके। जिघांसुवेदं धृतभासुराऽस्त्रम् तां ताडकाऽख्यां निजघान रामः।",
+      "iast": "taṃ vipradarśaṃ kṛtaghātayatnā yāntaṃ vane rātricarī ḍuḍhauke, jighāṃsuvedaṃ dhṛtabhāsurā'stram tāṃ tāḍakā''khyāṃ nijaghāna rāmaḥ.",
+      "lemma": "taṃ vipradarśaṃ kṛtaghātayatnā yāntaṃ vane rātricarī ḍuḍhauke jighāṃsuvedaṃ"
+    },
+    {
+      "region_id": 2,
+      "bbox_xyxy": [
+        21,
+        1244,
+        811,
+        1446
+      ],
+      "conf": 0.95,
+      "devanagari": "अथा ऽलुलोके हुतधूमकेतु शिखाऽञ्जनस्निग्धसमृद्धशाखम् तपोवनं प्राध्ययनाऽभिभूत समुच्चरच्चारुपतक्त्रिशिञ्जम्।",
+      "iast": "athā ''luloke hutadhūmaketu śikhā'ñjanasnigdhasamṛddhaśākham tapovanaṃ prādhyayanā'bhibhūta samuccaraccārupataktriśiñjam.",
+      "lemma": "athā luloke hutadhūmaketu śikhāñjanasnigdhasamṛddhaśākham tapovanaṃ prādhyayanābhibhūta samuccaraccārupataktriśiñjam"
+    }
+  ],
+  "tika_lemmas": [
+    {
+      "region_id": 0,
+      "bbox_xyxy": [
+        35,
+        197,
+        912,
+        797
+      ],
+      "conf": 0.93,
+      "devanagari": "आयोधने स्थायुकमस्त्रजात इति । अत्र आयोधने इत्युक्तम् । ममोघमभ्यर्णमहाहवाय ददौ चेति ॥",
+      "iast": "āyodhane sthāyukamastrajāta iti | atra āyodhane ity uktam | mamoghamabhyarṇamahāhavāya dadau ceti ||",
+      "lemma": "āyodhane sthāyukamastrajāta iti mamoghamabhyarṇamahāhavāya dadau"
+    },
+    {
+      "region_id": 1,
+      "bbox_xyxy": [
+        6,
+        963,
+        939,
+        1233
+      ],
+      "conf": 0.93,
+      "devanagari": "तं विप्रदर्शं इति । अत्र तं इत्युक्तम् । कृतघातयत्ना यान्तं चेति ॥",
+      "iast": "taṃ vipradarśaṃ iti | atra taṃ ity uktam | kṛtaghātayatnā yāntaṃ ceti ||",
+      "lemma": "taṃ vipradarśaṃ iti kṛtaghātayatnā yāntaṃ"
+    },
+    {
+      "region_id": 2,
+      "bbox_xyxy": [
+        85,
+        1461,
+        935,
+        1496
+      ],
+      "conf": 0.93,
+      "devanagari": "अथा लुलोके इति । अत्र अथा इत्युक्तम् । हुतधूमकेतु शिखाञ्जनस्निग्धसमृद्धशाखम् चेति ॥",
+      "iast": "athā luloke iti | atra athā ity uktam | hutadhūmaketu śikhāñjanasnigdhasamṛddhaśākham ceti ||",
+      "lemma": "athā luloke iti hutadhūmaketu śikhāñjanasnigdhasamṛddhaśākham"
+    }
+  ]
+}

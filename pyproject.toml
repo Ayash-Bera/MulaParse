@@ -11,9 +11,12 @@ dependencies = [
     "accelerate>=1.16.0",
     "beautifulsoup4>=4.15.0",
     "doclayout-yolo>=0.0.4",
+    "fastapi>=0.115.0",
+    "httpx>=0.27.0",
     "indic-transliteration>=2.3.82",
     "opencv-python>=5.1.0.95",
     "pillow>=13.0.0",
+    "python-multipart>=0.0.9",
     "requests>=2.34.2",
     "sarvamai>=0.1.46",
     "sentencepiece>=0.2.3",
@@ -21,11 +24,8 @@ dependencies = [
     "torchvision>=0.29.2",
     "transformers>=5.23.0",
     "ultralytics>=8.4.223",
+    "uvicorn>=0.32.0",
 ]
 
-[project.scripts]
-fy-project = "fy_project:main"
-
-[build-system]
-requires = ["uv_build>=0.13.9,<0.14.0"]
-build-backend = "uv_build"
+[tool.uv]
+package = false
