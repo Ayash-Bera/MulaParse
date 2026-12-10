@@ -22,7 +22,7 @@ uv run python -m src.web_app
 
 Open http://localhost:8000. That process serves both the API and the production bundle in `frontend/dist`.
 
-Cached mode reads `outputs/bridge/<page>_bridge_output.json` when that file already exists. A page without one needs `SARVAM_API_KEY` in `.env` and cached mode turned off. For UI work, leave the server running and use `npm run dev` in `frontend/` (it proxies `/api` to port 8000).
+Run uses `outputs/bridge/<page>_bridge_output.json` when that file already exists. Otherwise it runs OCR, which needs `SARVAM_API_KEY` in `.env` and the layout weights. For UI work, leave the server running and use `npm run dev` in `frontend/` (it proxies `/api` to port 8000).
 
 ## Command-Line Usage
 

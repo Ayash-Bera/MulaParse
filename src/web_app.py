@@ -14,6 +14,7 @@ from __future__ import annotations
 import asyncio
 import json
 import logging
+import os
 import re
 import sys
 from pathlib import Path
@@ -37,6 +38,20 @@ MAX_UPLOAD_BYTES = 25 * 1024 * 1024
 PAGE_ID_RE = re.compile(r"^[A-Za-z0-9][A-Za-z0-9._-]{0,180}$")
 
 logger = logging.getLogger("mulaparse.web")
+
+
+def _load_dotenv(path: Path) -> None:
+    if not path.is_file():
+        return
+    for line in path.read_text(encoding="utf-8").splitlines():
+        line = line.strip()
+        if not line or line.startswith("#") or "=" not in line:
+            continue
+        key, _, val = line.partition("=")
+        os.environ.setdefault(key.strip(), val.strip().strip('"').strip("'"))
+
+
+_load_dotenv(PROJECT_ROOT / ".env")
 
 app = FastAPI(title="MulaParse", version="0.1.0")
 app.add_middleware(
@@ -96,6 +111,15 @@ def _frontend_response(path: Path) -> FileResponse:
     hashed_asset = path.parent.name == "assets"
     cache = "public, max-age=31536000, immutable" if hashed_asset else "no-cache"
     return FileResponse(path, headers={"Cache-Control": cache})
+
+
+def _read_json(path: Path) -> Any:
+    try:
+        return json.loads(path.read_text(encoding="utf-8"))
+    except json.JSONDecodeError as exc:
+        raise HTTPException(status_code=500, detail=f"{path.name} is not valid JSON") from exc
+    except OSError as exc:
+        raise HTTPException(status_code=500, detail=f"Could not read {path.name}") from exc
 
 
 def _missing_bundle() -> JSONResponse:
@@ -178,8 +202,8 @@ async def get_results(page_id: str) -> dict[str, Any]:
     return {
         "page_id": page_id,
         "source": "cache",
-        "bridge_data": json.loads(bridge_path.read_text(encoding="utf-8")),
-        "linked_data": json.loads(linked_path.read_text(encoding="utf-8")) if linked_path.is_file() else None,
+        "bridge_data": _read_json(bridge_path),
+        "linked_data": _read_json(linked_path) if linked_path.is_file() else None,
         "report": None,
     }
 
@@ -188,22 +212,41 @@ async def get_results(page_id: str) -> dict[str, Any]:
 async def run_pipeline(body: RunRequest) -> dict[str, Any]:
     image_path = _find_image(body.image_id)
     cached = BRIDGE_DIR / f"{image_path.stem}_bridge_output.json"
-    if body.use_cached and not cached.is_file():
-        raise HTTPException(
-            status_code=404,
-            detail=(
-                "No cached bridge output for this page. "
-                "Uncheck cached mode to run OCR (needs SARVAM_API_KEY), "
-                "or place outputs/bridge/<page>_bridge_output.json first."
-            ),
-        )
+    use_cache = body.use_cached and cached.is_file()
 
-    from src.run_pipeline import DEFAULT_DATA_YAML, DEFAULT_WEIGHTS, run_master_pipeline
-    import argparse
+    try:
+        from src.run_pipeline import (
+            DEFAULT_DATA_YAML,
+            DEFAULT_WEIGHTS,
+            _resolve_weights,
+            run_master_pipeline,
+        )
+        import argparse
+    except Exception as exc:
+        logger.exception("Could not import the pipeline")
+        raise HTTPException(status_code=500, detail=f"Could not load the pipeline: {exc}") from exc
+
+    weights = _resolve_weights(DEFAULT_WEIGHTS)
+    if not use_cache:
+        if not Path(weights).is_file():
+            raise HTTPException(
+                status_code=400,
+                detail=(
+                    "Layout weights were not found under outputs/cv_runs. "
+                    "Add best.pt before running a page that has no saved bridge file."
+                ),
+            )
+        if not os.environ.get("SARVAM_API_KEY"):
+            raise HTTPException(
+                status_code=400,
+                detail=(
+                    "No saved bridge file for this page, and SARVAM_API_KEY is not set. "
+                    "Add it to .env in the project root."
+                ),
+            )
 
     args = argparse.Namespace(
         image=image_path,
-        weights=DEFAULT_WEIGHTS,
         data_yaml=DEFAULT_DATA_YAML,
         eval_split="test",
         imgsz=1024,
@@ -213,7 +256,8 @@ async def run_pipeline(body: RunRequest) -> dict[str, Any]:
         epochs=100,
         batch=4,
         skip_cv_eval=True,
-        use_cached_bridge=body.use_cached,
+        use_cached_bridge=use_cache,
+        weights=Path(weights),
         eval_all_linked=False,
         sim_threshold=0.82,
         gap_penalty=-1.0,
@@ -242,8 +286,8 @@ async def run_pipeline(body: RunRequest) -> dict[str, Any]:
         "image_id": image_path.stem,
         "source": "pipeline",
         "report": report,
-        "bridge_data": json.loads(bridge_path.read_text(encoding="utf-8")),
-        "linked_data": json.loads(linked_path.read_text(encoding="utf-8")),
+        "bridge_data": _read_json(bridge_path),
+        "linked_data": _read_json(linked_path),
     }
 
 
