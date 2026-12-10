@@ -1,4 +1,4 @@
-import { useState, useEffect } from 'react';
+import { useEffect, useRef, useState } from 'react';
 
 const LINK_COLORS = [
   { bg: '#ffe082', border: '#f57f17' },
@@ -11,375 +11,224 @@ const LINK_COLORS = [
   { bg: '#e6ee9c', border: '#9e9d24' },
 ];
 
+const LAYOUT_LEGEND = [
+  ['mula', 'Mūla'],
+  ['tika', 'Ṭīkā'],
+  ['header', 'Header'],
+  ['page_number', 'Page number'],
+  ['footnote', 'Footnote'],
+];
+
+async function api(path, options) {
+  const response = await fetch(path, options);
+  let body = null;
+  try {
+    body = await response.json();
+  } catch {
+    body = null;
+  }
+  if (!response.ok) {
+    const detail = body?.detail || body?.error || response.statusText || 'Request failed';
+    const error = new Error(typeof detail === 'string' ? detail : 'Request failed');
+    error.status = response.status;
+    throw error;
+  }
+  return body;
+}
+
+function linkColor(linkId) {
+  return LINK_COLORS[(linkId || 0) % LINK_COLORS.length];
+}
+
+function regionsFor(results, type) {
+  const linked = results?.linked_data?.[`${type}_regions`];
+  if (linked?.length) return linked;
+  const lemmas = results?.bridge_data?.[`${type}_lemmas`] || [];
+  return lemmas.map((entry) => ({
+    box_id: entry.region_id,
+    bbox_xyxy: entry.bbox_xyxy || [],
+    devanagari: entry.devanagari || '',
+    iast: entry.iast || '',
+    tokens: String(entry.lemma || '')
+      .split(/\s+/)
+      .filter(Boolean)
+      .map((lemma, index) => ({ index, lemma, is_meta_marker: false })),
+  }));
+}
+
+function summarize(results) {
+  const report = results?.report;
+  if (report?.phases) {
+    const { ocr, alignment_stats } = report.phases;
+    return [
+      ['OCR regions', `${ocr.regions_non_empty}/${ocr.regions_ocr_attempted}`],
+      ['Mūla regions', alignment_stats.mula_regions],
+      ['Ṭīkā regions', alignment_stats.tika_regions],
+      ['Pratīka links', alignment_stats.total_links],
+      ['Avg confidence', Number(alignment_stats.mean_confidence || 0).toFixed(3)],
+      ['Total time', `${Number(report.timings_sec?.total || 0).toFixed(1)}s`],
+    ];
+  }
+  const links = results?.linked_data?.links || [];
+  const conf = links.length
+    ? links.reduce((sum, link) => sum + Number(link.confidence || 0), 0) / links.length
+    : 0;
+  return [
+    ['Mūla regions', regionsFor(results, 'mula').length],
+    ['Ṭīkā regions', regionsFor(results, 'tika').length],
+    ['Pratīka links', links.length],
+    ['Avg confidence', conf.toFixed(3)],
+    ['Source', results?.source === 'pipeline' ? 'This run' : 'Cached'],
+  ];
+}
+
 function App() {
   const [images, setImages] = useState([]);
   const [selectedImage, setSelectedImage] = useState('');
   const [useCached, setUseCached] = useState(true);
-  const [loading, setLoading] = useState(false);
+  const [running, setRunning] = useState(false);
+  const [checking, setChecking] = useState(false);
   const [error, setError] = useState(null);
   const [results, setResults] = useState(null);
-  const [hoveredLink, setHoveredLink] = useState(null);
+  const [hoverLink, setHoverLink] = useState(null);
+  const [pinnedLink, setPinnedLink] = useState(null);
   const [imageScale, setImageScale] = useState(1);
+  const loadSeq = useRef(0);
+
+  const activeLink = hoverLink ?? pinnedLink;
 
   useEffect(() => {
-    fetchImages();
+    api('/api/images')
+      .then((data) => {
+        setImages(data.images || []);
+        if (data.images?.length) {
+          setSelectedImage((current) => current || data.images[0].id);
+        }
+      })
+      .catch((err) => setError(err.message));
   }, []);
 
-  const fetchImages = async () => {
-    try {
-      const response = await fetch('/api/images');
-      const data = await response.json();
-      setImages(data.images);
-      if (data.images.length > 0 && !selectedImage) {
-        setSelectedImage(data.images[0].id);
-      }
-    } catch (err) {
-      console.error('Failed to fetch images:', err);
-    }
+  useEffect(() => {
+    if (!selectedImage) return undefined;
+    const seq = ++loadSeq.current;
+    setChecking(true);
+    setError(null);
+    setPinnedLink(null);
+    setHoverLink(null);
+    api(`/api/results/${encodeURIComponent(selectedImage)}`)
+      .then((data) => {
+        if (loadSeq.current === seq) setResults(data);
+      })
+      .catch((err) => {
+        if (loadSeq.current !== seq) return;
+        setResults(null);
+        if (err.status !== 404) setError(err.message);
+      })
+      .finally(() => {
+        if (loadSeq.current === seq) setChecking(false);
+      });
+    return undefined;
+  }, [selectedImage]);
+
+  const refreshImages = async (preferId) => {
+    const data = await api('/api/images');
+    setImages(data.images || []);
+    if (preferId) setSelectedImage(preferId);
   };
 
-  const handleUpload = async (e) => {
-    const file = e.target.files[0];
+  const handleUpload = async (event) => {
+    const file = event.target.files?.[0];
+    event.target.value = '';
     if (!file) return;
-
     const formData = new FormData();
     formData.append('file', file);
-
     try {
-      setLoading(true);
+      setRunning(true);
       setError(null);
-      const response = await fetch('/api/upload', {
-        method: 'POST',
-        body: formData,
-      });
-      const data = await response.json();
-      await fetchImages();
-      setSelectedImage(data.id);
+      const data = await api('/api/upload', { method: 'POST', body: formData });
+      await refreshImages(data.id);
     } catch (err) {
-      setError(`Upload failed: ${err.message}`);
+      setError(err.message);
     } finally {
-      setLoading(false);
+      setRunning(false);
     }
   };
 
   const runPipeline = async () => {
     if (!selectedImage) return;
-
-    setLoading(true);
+    const seq = ++loadSeq.current;
+    const pageId = selectedImage;
+    setRunning(true);
     setError(null);
-    setResults(null);
-
     try {
-      const response = await fetch('/api/run-pipeline', {
+      const data = await api('/api/run-pipeline', {
         method: 'POST',
         headers: { 'Content-Type': 'application/json' },
-        body: JSON.stringify({
-          image_id: selectedImage,
-          use_cached: useCached,
-        }),
+        body: JSON.stringify({ image_id: pageId, use_cached: useCached }),
       });
-
-      const data = await response.json();
-
-      if (data.status === 'error') {
-        setError(data.error);
-      } else {
-        setResults(data);
-      }
+      if (loadSeq.current !== seq) return;
+      setResults(data);
+      setPinnedLink(null);
+      await refreshImages(pageId);
     } catch (err) {
-      setError(`Pipeline failed: ${err.message}`);
+      setError(err.message);
     } finally {
-      setLoading(false);
+      setRunning(false);
     }
   };
 
-  const getLinkColor = (linkId) => {
-    return LINK_COLORS[linkId % LINK_COLORS.length];
+  const togglePin = (linkId) => {
+    setPinnedLink((current) => (current === linkId ? null : linkId));
   };
 
-  const isTokenLinked = (regionType, boxId, tokenIndex) => {
-    if (!results?.linked_data?.links) return null;
-    
-    for (const link of results.linked_data.links) {
-      if (regionType === 'mula' && 
-          link.target_mula_box_id === boxId && 
-          link.mula_token_indices.includes(tokenIndex)) {
-        return link;
+  const linkForToken = (regionType, boxId, tokenIndex) => {
+    const links = results?.linked_data?.links || [];
+    return links.find((link) => {
+      if (regionType === 'mula') {
+        return link.target_mula_box_id === boxId && (link.mula_token_indices || []).includes(tokenIndex);
       }
-      if (regionType === 'tika' && 
-          link.tika_box_id === boxId && 
-          link.tika_token_indices.includes(tokenIndex)) {
-        return link;
-      }
-    }
-    return null;
+      return link.tika_box_id === boxId && (link.tika_token_indices || []).includes(tokenIndex);
+    }) || null;
   };
 
-  const renderImageWithBoxes = () => {
-    if (!results?.bridge_data) return null;
-
-    const { image_size, all_detections } = results.bridge_data;
-    const imgSrc = `/api/image/${selectedImage}`;
-
-    return (
-      <div className="card">
-        <h2>📷 Layout Detection</h2>
-        <div className="image-viewer">
-          <div className="image-wrapper">
-            <img 
-              src={imgSrc} 
-              alt="Page" 
-              onLoad={(e) => {
-                const scale = e.target.clientWidth / image_size.width;
-                setImageScale(scale);
-              }}
-            />
-            {all_detections.map((det, idx) => {
-              const [x1, y1, x2, y2] = det.bbox_xyxy;
-              const width = x2 - x1;
-              const height = y2 - y1;
-              
-              return (
-                <div
-                  key={idx}
-                  className={`bbox ${det.class}`}
-                  style={{
-                    left: `${x1 * imageScale}px`,
-                    top: `${y1 * imageScale}px`,
-                    width: `${width * imageScale}px`,
-                    height: `${height * imageScale}px`,
-                  }}
-                >
-                  <div className="bbox-label">{det.class}</div>
-                </div>
-              );
-            })}
-          </div>
-        </div>
-      </div>
-    );
-  };
-
-  const renderToken = (token, regionType, boxId) => {
-    const link = isTokenLinked(regionType, boxId, token.index);
-    
-    if (!link) {
-      return (
-        <span key={token.index} className="token">
-          {token.lemma}
-        </span>
-      );
-    }
-
-    const colors = getLinkColor(link.link_id);
-    const isHovered = hoveredLink === link.link_id;
-
-    return (
-      <span
-        key={token.index}
-        className={`token linked ${isHovered ? 'active' : ''}`}
-        style={{
-          '--link-bg': colors.bg,
-          '--link-border': colors.border,
-        }}
-        onMouseEnter={() => setHoveredLink(link.link_id)}
-        onMouseLeave={() => setHoveredLink(null)}
-        title={`Link #${link.link_id} • conf: ${link.confidence.toFixed(3)}`}
-      >
-        {token.lemma}
-        <span className="link-id">#{link.link_id}</span>
-      </span>
-    );
-  };
-
-  const renderRegion = (region, type) => {
-    return (
-      <div key={region.box_id} className={`region-block ${type}`}>
-        <div className="region-header">
-          <span className={`region-badge ${type}`}>
-            {type.toUpperCase()} #{region.box_id}
-          </span>
-          <span className="region-meta">
-            bbox: [{region.bbox_xyxy.join(', ')}]
-          </span>
-        </div>
-        <div className="region-text devanagari">
-          {region.devanagari || '(empty)'}
-        </div>
-        <div className="region-text iast">
-          {region.iast || '(empty)'}
-        </div>
-        <div className="lemma-tokens">
-          {region.tokens.map(token => renderToken(token, type, region.box_id))}
-        </div>
-      </div>
-    );
-  };
-
-  const renderTextColumns = () => {
-    if (!results?.linked_data) return null;
-
-    const { mula_regions, tika_regions } = results.linked_data;
-
-    return (
-      <div className="card">
-        <h2>📖 Extracted Text with Pratīka Links</h2>
-        <div className="text-columns">
-          <div className="text-column">
-            <h3>Mūla (Root Verse)</h3>
-            {mula_regions?.length > 0 ? (
-              mula_regions.map(r => renderRegion(r, 'mula'))
-            ) : (
-              <p style={{ color: 'var(--muted)' }}>No mūla regions detected</p>
-            )}
-          </div>
-          <div className="text-column">
-            <h3>Ṭīkā (Commentary)</h3>
-            {tika_regions?.length > 0 ? (
-              tika_regions.map(r => renderRegion(r, 'tika'))
-            ) : (
-              <p style={{ color: 'var(--muted)' }}>No ṭīkā regions detected</p>
-            )}
-          </div>
-        </div>
-      </div>
-    );
-  };
-
-  const renderLinksTable = () => {
-    if (!results?.linked_data?.links?.length) return null;
-
-    return (
-      <div className="card">
-        <h2>🔗 Pratīka Alignment Links</h2>
-        <table className="links-table">
-          <thead>
-            <tr>
-              <th>Link</th>
-              <th>Regions</th>
-              <th>Ṭīkā Catchword</th>
-              <th>Mūla Target</th>
-              <th>Confidence</th>
-              <th>Similarity</th>
-            </tr>
-          </thead>
-          <tbody>
-            {results.linked_data.links.map(link => {
-              const colors = getLinkColor(link.link_id);
-              return (
-                <tr 
-                  key={link.link_id}
-                  onMouseEnter={() => setHoveredLink(link.link_id)}
-                  onMouseLeave={() => setHoveredLink(null)}
-                  style={{ 
-                    background: hoveredLink === link.link_id ? '#fafafa' : 'transparent' 
-                  }}
-                >
-                  <td>
-                    <span 
-                      className="link-pill"
-                      style={{
-                        background: colors.bg,
-                        borderColor: colors.border,
-                      }}
-                    >
-                      #{link.link_id}
-                    </span>
-                  </td>
-                  <td>
-                    ṭīkā[{link.tika_box_id}] → mūla[{link.target_mula_box_id}]
-                  </td>
-                  <td><code>{link.tika_catchword_span}</code></td>
-                  <td><code>{link.mula_target_span}</code></td>
-                  <td><strong>{link.confidence.toFixed(3)}</strong></td>
-                  <td>{link.avg_token_similarity.toFixed(3)}</td>
-                </tr>
-              );
-            })}
-          </tbody>
-        </table>
-      </div>
-    );
-  };
-
-  const renderMetrics = () => {
-    if (!results?.report) return null;
-
-    const { phases, timings_sec } = results.report;
-    const { ocr, alignment_stats } = phases;
-
-    return (
-      <div className="metrics-bar">
-        <div className="metric">
-          <span className="metric-label">OCR Regions</span>
-          <span className="metric-value">
-            {ocr.regions_non_empty}/{ocr.regions_ocr_attempted}
-          </span>
-        </div>
-        <div className="metric">
-          <span className="metric-label">Mūla Regions</span>
-          <span className="metric-value">{alignment_stats.mula_regions}</span>
-        </div>
-        <div className="metric">
-          <span className="metric-label">Ṭīkā Regions</span>
-          <span className="metric-value">{alignment_stats.tika_regions}</span>
-        </div>
-        <div className="metric">
-          <span className="metric-label">Pratīka Links</span>
-          <span className="metric-value">{alignment_stats.total_links}</span>
-        </div>
-        <div className="metric">
-          <span className="metric-label">Avg Confidence</span>
-          <span className="metric-value">
-            {alignment_stats.mean_confidence.toFixed(3)}
-          </span>
-        </div>
-        <div className="metric">
-          <span className="metric-label">Total Time</span>
-          <span className="metric-value">{timings_sec.total.toFixed(1)}s</span>
-        </div>
-      </div>
-    );
-  };
+  const selected = images.find((image) => image.id === selectedImage);
 
   return (
     <div className="app">
       <header>
         <h1>MulaParse</h1>
         <p className="subtitle">
-          Sanskrit Commentary Parser — Layout Detection • OCR • ByT5 Lemmatization • Pratīka Linking
+          Layout detection, OCR, lemmatization, and pratīka links for a commentary page.
         </p>
       </header>
 
-      <div className="card">
-        <h2>⚙️ Pipeline Configuration</h2>
-        
+      <section className="card">
+        <h2>Page</h2>
         <div className="form-row">
           <div className="form-group">
-            <label htmlFor="image-select">Select Page Image</label>
+            <label htmlFor="image-select">Image</label>
             <select
               id="image-select"
               value={selectedImage}
-              onChange={(e) => setSelectedImage(e.target.value)}
-              disabled={loading}
+              onChange={(event) => setSelectedImage(event.target.value)}
+              disabled={running}
             >
-              <option value="">-- Select an image --</option>
-              {images.map(img => (
-                <option key={img.id} value={img.id}>
-                  {img.filename}
+              <option value="">Select an image</option>
+              {images.map((image) => (
+                <option key={image.id} value={image.id}>
+                  {image.filename}{image.cached ? ' (cached)' : ''}
                 </option>
               ))}
             </select>
           </div>
-
           <div className="form-group">
-            <label htmlFor="file-upload">Or Upload New Image</label>
+            <label htmlFor="file-upload">Upload JPEG</label>
             <input
               id="file-upload"
               type="file"
-              accept=".jpg,.jpeg"
+              accept="image/jpeg,.jpg,.jpeg"
               onChange={handleUpload}
-              disabled={loading}
+              disabled={running}
             />
           </div>
         </div>
@@ -389,67 +238,254 @@ function App() {
             type="checkbox"
             id="use-cached"
             checked={useCached}
-            onChange={(e) => setUseCached(e.target.checked)}
-            disabled={loading}
+            onChange={(event) => setUseCached(event.target.checked)}
+            disabled={running}
           />
           <label htmlFor="use-cached">
-            Use cached bridge output (skip OCR/ByT5 for faster results)
+            Use cached bridge output when this page already has one
           </label>
         </div>
 
         <button
           className="btn btn-primary"
+          type="button"
           onClick={runPipeline}
-          disabled={!selectedImage || loading}
+          disabled={!selectedImage || running}
         >
-          {loading ? (
-            <>
-              <span className="spinner" />
-              Processing...
-            </>
-          ) : (
-            <>
-              ▶️ Run Pipeline
-            </>
-          )}
+          {running ? <span className="spinner" /> : null}
+          {running ? 'Working…' : selected?.cached ? 'Run again' : 'Run pipeline'}
         </button>
 
         {error && (
-          <div className="alert alert-error">
-            <strong>Error:</strong> {error}
+          <div className="alert alert-error" role="alert">
+            {error}
           </div>
         )}
-
-        {useCached && (
-          <div className="alert alert-info" style={{ marginTop: '12px' }}>
-            💡 <strong>Cached mode:</strong> Will reuse existing bridge output if available.
-            Uncheck to run full OCR + ByT5 (requires SARVAM_API_KEY).
+        {useCached && !selected?.cached && selectedImage && !error && (
+          <div className="alert alert-info">
+            No cached output for this page. Uncheck the box to run OCR, which needs SARVAM_API_KEY.
           </div>
         )}
-      </div>
+      </section>
 
       {results && (
         <>
-          {renderMetrics()}
-          <div className="results-grid">
-            {renderImageWithBoxes()}
-            <div>
-              {renderLinksTable()}
-            </div>
+          <div className="metrics-bar">
+            {summarize(results).map(([label, value]) => (
+              <div className="metric" key={label}>
+                <span className="metric-label">{label}</span>
+                <span className="metric-value">{value}</span>
+              </div>
+            ))}
           </div>
-          {renderTextColumns()}
+
+          <div className="results-grid">
+            <section className="card">
+              <h2>Layout</h2>
+              <div className="legend">
+                {LAYOUT_LEGEND.map(([key, label]) => (
+                  <span key={key} className={`legend-item ${key}`}>{label}</span>
+                ))}
+              </div>
+              <LayoutView
+                imageId={selectedImage}
+                bridge={results.bridge_data}
+                scale={imageScale}
+                onScale={setImageScale}
+              />
+            </section>
+            <section className="card">
+              <h2>Pratīka links</h2>
+              <p className="hint">Click a highlighted word or a row to keep that link marked.</p>
+              <LinksTable
+                links={results.linked_data?.links || []}
+                activeLink={activeLink}
+                pinnedLink={pinnedLink}
+                onHover={setHoverLink}
+                onToggle={togglePin}
+              />
+            </section>
+          </div>
+
+          <section className="card">
+            <h2>Mūla and ṭīkā</h2>
+            <div className="text-columns">
+              <TextColumn
+                title="Mūla"
+                type="mula"
+                regions={regionsFor(results, 'mula')}
+                linkForToken={linkForToken}
+                activeLink={activeLink}
+                onHover={setHoverLink}
+                onToggle={togglePin}
+              />
+              <TextColumn
+                title="Ṭīkā"
+                type="tika"
+                regions={regionsFor(results, 'tika')}
+                linkForToken={linkForToken}
+                activeLink={activeLink}
+                onHover={setHoverLink}
+                onToggle={togglePin}
+              />
+            </div>
+          </section>
         </>
       )}
 
-      {!results && !loading && (
+      {!results && !running && !checking && (
         <div className="empty-state">
-          <svg fill="none" stroke="currentColor" viewBox="0 0 24 24">
-            <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} 
-                  d="M9 12h6m-6 4h6m2 5H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z" />
-          </svg>
-          <p>Select a page image and run the pipeline to see results</p>
+          <p>Select a page. Saved results open immediately; otherwise run the pipeline.</p>
         </div>
       )}
+    </div>
+  );
+}
+
+function LayoutView({ imageId, bridge, scale, onScale }) {
+  const detections = bridge?.all_detections || [];
+  const naturalWidth = bridge?.image_size?.width;
+  const imageRef = useRef(null);
+
+  useEffect(() => {
+    const image = imageRef.current;
+    if (!image) return undefined;
+    const update = () => {
+      const width = naturalWidth || image.naturalWidth;
+      if (width && image.clientWidth) onScale(image.clientWidth / width);
+    };
+    update();
+    const observer = new ResizeObserver(update);
+    observer.observe(image);
+    return () => observer.disconnect();
+  }, [naturalWidth, onScale, imageId]);
+
+  return (
+    <div className="image-viewer">
+      <div className="image-wrapper">
+        <img
+          ref={imageRef}
+          src={`/api/image/${encodeURIComponent(imageId)}`}
+          alt="Commentary page"
+          onLoad={(event) => {
+            const width = naturalWidth || event.currentTarget.naturalWidth;
+            if (width) onScale(event.currentTarget.clientWidth / width);
+          }}
+        />
+        {detections.map((det, index) => {
+          const [x1, y1, x2, y2] = det.bbox_xyxy || [0, 0, 0, 0];
+          return (
+            <div
+              key={`${det.class}-${index}`}
+              className={`bbox ${det.class}`}
+              style={{
+                left: x1 * scale,
+                top: y1 * scale,
+                width: Math.max(0, x2 - x1) * scale,
+                height: Math.max(0, y2 - y1) * scale,
+              }}
+            >
+              <div className="bbox-label">{det.class}</div>
+            </div>
+          );
+        })}
+      </div>
+    </div>
+  );
+}
+
+function TextColumn({ title, type, regions, linkForToken, activeLink, onHover, onToggle }) {
+  return (
+    <div className="text-column">
+      <h3>{title}</h3>
+      {regions.length === 0 && <p className="hint">No {title.toLowerCase()} regions.</p>}
+      {regions.map((region) => (
+        <article key={region.box_id} className={`region-block ${type}`}>
+          <div className="region-header">
+            <span className={`region-badge ${type}`}>{title} #{region.box_id}</span>
+            <span className="region-meta">
+              {region.bbox_xyxy?.length ? `[${region.bbox_xyxy.join(', ')}]` : ''}
+            </span>
+          </div>
+          <div className="region-text devanagari">{region.devanagari || '(empty)'}</div>
+          <div className="region-text iast">{region.iast || ''}</div>
+          <div className="lemma-tokens">
+            {(region.tokens || []).map((token) => {
+              const link = linkForToken(type, region.box_id, token.index);
+              if (!link) {
+                return (
+                  <span key={token.index} className={token.is_meta_marker ? 'token meta' : 'token'}>
+                    {token.lemma}
+                  </span>
+                );
+              }
+              const colors = linkColor(link.link_id);
+              const active = activeLink === link.link_id;
+              return (
+                <button
+                  key={token.index}
+                  type="button"
+                  className={`token linked${active ? ' active' : ''}${token.is_meta_marker ? ' meta' : ''}`}
+                  style={{ '--link-bg': colors.bg, '--link-border': colors.border }}
+                  onMouseEnter={() => onHover(link.link_id)}
+                  onMouseLeave={() => onHover(null)}
+                  onClick={() => onToggle(link.link_id)}
+                  title={`Link #${link.link_id}, confidence ${Number(link.confidence || 0).toFixed(3)}`}
+                >
+                  {token.lemma}
+                  <span className="link-id">#{link.link_id}</span>
+                </button>
+              );
+            })}
+          </div>
+        </article>
+      ))}
+    </div>
+  );
+}
+
+function LinksTable({ links, activeLink, pinnedLink, onHover, onToggle }) {
+  if (!links.length) {
+    return <p className="hint">No pratīka links in this result.</p>;
+  }
+  return (
+    <div className="table-wrap">
+      <table className="links-table">
+        <thead>
+          <tr>
+            <th>Link</th>
+            <th>Regions</th>
+            <th>Ṭīkā</th>
+            <th>Mūla</th>
+            <th>Conf.</th>
+          </tr>
+        </thead>
+        <tbody>
+          {links.map((link) => {
+            const colors = linkColor(link.link_id);
+            const active = activeLink === link.link_id;
+            return (
+              <tr
+                key={link.link_id}
+                className={active ? 'active-row' : ''}
+                onMouseEnter={() => onHover(link.link_id)}
+                onMouseLeave={() => onHover(null)}
+                onClick={() => onToggle(link.link_id)}
+              >
+                <td>
+                  <span className="link-pill" style={{ background: colors.bg, borderColor: colors.border }}>
+                    #{link.link_id}{pinnedLink === link.link_id ? ' pinned' : ''}
+                  </span>
+                </td>
+                <td>ṭīkā {link.tika_box_id} → mūla {link.target_mula_box_id}</td>
+                <td><code>{link.tika_catchword_span}</code></td>
+                <td><code>{link.mula_target_span}</code></td>
+                <td>{Number(link.confidence || 0).toFixed(3)}</td>
+              </tr>
+            );
+          })}
+        </tbody>
+      </table>
     </div>
   );
 }

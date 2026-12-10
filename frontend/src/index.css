@@ -35,8 +35,13 @@ button {
   font-family: inherit;
   cursor: pointer;
   border: none;
-  outline: none;
-  transition: all 0.2s;
+  background: none;
+  transition: background 0.15s, box-shadow 0.15s;
+}
+
+button:focus-visible {
+  outline: 2px solid var(--primary);
+  outline-offset: 2px;
 }
 
 button:disabled {
@@ -240,12 +245,56 @@ select:focus, input[type="file"]:focus {
   position: absolute;
   top: -1px;
   left: -1px;
-  background: inherit;
   color: white;
   padding: 2px 6px;
   font-size: 0.7rem;
   font-weight: 600;
   border-bottom-right-radius: 4px;
+}
+
+.bbox.mula .bbox-label { background: var(--mula); }
+.bbox.tika .bbox-label { background: var(--tika); }
+.bbox.header .bbox-label { background: var(--header); }
+.bbox.page_number .bbox-label { background: var(--page-num); }
+.bbox.footnote .bbox-label { background: var(--footnote); }
+
+.legend {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px 14px;
+  margin-bottom: 12px;
+  color: var(--muted);
+  font-size: 0.82rem;
+}
+
+.legend-item::before {
+  content: "";
+  display: inline-block;
+  width: 10px;
+  height: 10px;
+  margin-right: 6px;
+  border-radius: 2px;
+  vertical-align: -1px;
+}
+
+.legend-item.mula::before { background: var(--mula); }
+.legend-item.tika::before { background: var(--tika); }
+.legend-item.header::before { background: var(--header); }
+.legend-item.page_number::before { background: var(--page-num); }
+.legend-item.footnote::before { background: var(--footnote); }
+
+.hint {
+  color: var(--muted);
+  font-size: 0.88rem;
+  margin-bottom: 10px;
+}
+
+.table-wrap {
+  overflow-x: auto;
+}
+
+.active-row {
+  background: #fafafa;
 }
 
 .text-columns {
@@ -337,7 +386,15 @@ select:focus, input[type="file"]:focus {
   padding: 3px 7px;
   border-radius: 4px;
   background: #e2e8f0;
-  transition: all 0.2s;
+  color: inherit;
+  font: inherit;
+  line-height: 1.4;
+}
+
+.token.meta {
+  background: transparent;
+  color: #94a3b8;
+  border: 1px dotted #cbd5e1;
 }
 
 .token.linked {

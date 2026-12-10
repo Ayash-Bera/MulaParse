@@ -15,17 +15,14 @@ Sanskrit Commentary Parser — End-to-end pipeline for Bhattikavya commentary pa
 **Prerequisites:** Python 3.11+, Node.js 18+, [uv](https://github.com/astral-sh/uv) package manager
 
 ```bash
-# Install dependencies
 uv sync
 cd frontend && npm install && npm run build && cd ..
-
-# Start the web app
 uv run python -m src.web_app
 ```
 
-Open http://localhost:8000 and select a page image to process.
+Open http://localhost:8000. That process serves both the API and the production bundle in `frontend/dist`.
 
-**Note:** First run requires running the pipeline at least once to generate cached bridge output, or provide a `SARVAM_API_KEY` in `.env` for live OCR.
+Cached mode reads `outputs/bridge/<page>_bridge_output.json` when that file already exists. A page without one needs `SARVAM_API_KEY` in `.env` and cached mode turned off. For UI work, leave the server running and use `npm run dev` in `frontend/` (it proxies `/api` to port 8000).
 
 ## Command-Line Usage
 
