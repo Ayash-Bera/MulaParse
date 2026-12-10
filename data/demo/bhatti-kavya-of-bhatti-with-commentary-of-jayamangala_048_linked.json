@@ -1,0 +1,264 @@
+{
+  "page_id": "bhatti-kavya-of-bhatti-with-commentary-of-jayamangala_048",
+  "source_image": "bhatti-kavya-of-bhatti-with-commentary-of-jayamangala_048.jpg",
+  "mula_regions": [
+    {
+      "box_id": 0,
+      "bbox_xyxy": [
+        346,
+        138,
+        798,
+        229
+      ],
+      "reading_order_index": 0,
+      "devanagari": "आर्चीद् द्विजातीन् परमाऽर्थविन्दा नुदेजयान् भूतगणान् न्यषेधीत्। विद्वानुपानेष्ट च तान् स्वकाले यतिर् वशिष्टो यमिनां वरिष्ठः।",
+      "iast": "ārcīd dvijātīn paramā'rthavindā nudejayān bhūtagaṇān nyaṣedhīt, vidvānupāneṣṭa ca tān svakāle yatir vaśiṣṭo yamināṃ variṣṭhaḥ.",
+      "tokens": [
+        {
+          "index": 0,
+          "lemma": "ārcīd",
+          "is_meta_marker": false
+        },
+        {
+          "index": 1,
+          "lemma": "dvijātīn",
+          "is_meta_marker": false
+        },
+        {
+          "index": 2,
+          "lemma": "paramārthavindā",
+          "is_meta_marker": false
+        },
+        {
+          "index": 3,
+          "lemma": "nudejayān",
+          "is_meta_marker": false
+        },
+        {
+          "index": 4,
+          "lemma": "bhūtagaṇān",
+          "is_meta_marker": false
+        },
+        {
+          "index": 5,
+          "lemma": "nyaṣedhīt",
+          "is_meta_marker": false
+        },
+        {
+          "index": 6,
+          "lemma": "vidvānupāneṣṭa",
+          "is_meta_marker": false
+        },
+        {
+          "index": 7,
+          "lemma": "tān",
+          "is_meta_marker": false
+        }
+      ]
+    },
+    {
+      "box_id": 1,
+      "bbox_xyxy": [
+        154,
+        855,
+        783,
+        997
+      ],
+      "reading_order_index": 2,
+      "devanagari": "वेदोऽङ्गवांस्तौरखिलोऽध्यगायि शस्त्राण्युपायंसत जित्वराणि। ते भिन्नवृत्तीन्यपि मानसानि समं जनानां गुणिनोऽध्यवात्सुः।",
+      "iast": "vedo'ṅgavāṃstaurakhilo'dhyagāyi śastrāṇyupāyaṃsata jitvarāṇi, te bhinnavṛttīnyapi mānasāni samaṃ janānāṃ guṇino'dhyavātsuḥ,",
+      "tokens": [
+        {
+          "index": 0,
+          "lemma": "vedoṅgavāṃstaurakhilodhyagāyi",
+          "is_meta_marker": false
+        },
+        {
+          "index": 1,
+          "lemma": "śastrāṇyupāyaṃsata",
+          "is_meta_marker": false
+        },
+        {
+          "index": 2,
+          "lemma": "jitvarāṇi",
+          "is_meta_marker": false
+        },
+        {
+          "index": 3,
+          "lemma": "bhinnavṛttīnyapi",
+          "is_meta_marker": false
+        },
+        {
+          "index": 4,
+          "lemma": "mānasāni",
+          "is_meta_marker": false
+        },
+        {
+          "index": 5,
+          "lemma": "samaṃ",
+          "is_meta_marker": false
+        },
+        {
+          "index": 6,
+          "lemma": "janānāṃ",
+          "is_meta_marker": false
+        },
+        {
+          "index": 7,
+          "lemma": "guṇinodhyavātsuḥ",
+          "is_meta_marker": false
+        }
+      ]
+    }
+  ],
+  "tika_regions": [
+    {
+      "box_id": 0,
+      "bbox_xyxy": [
+        18,
+        261,
+        960,
+        839
+      ],
+      "reading_order_index": 0,
+      "devanagari": "आर्चीद् द्विजातीन् इति । अत्र आर्चीद् इत्युक्तम् । परमार्थविन्दा नुदेजयान् चेति ॥",
+      "iast": "ārcīd dvijātīn iti | atra ārcīd ity uktam | paramārthavindā nudejayān ceti ||",
+      "tokens": [
+        {
+          "index": 0,
+          "lemma": "ārcīd",
+          "is_meta_marker": false
+        },
+        {
+          "index": 1,
+          "lemma": "dvijātīn",
+          "is_meta_marker": false
+        },
+        {
+          "index": 2,
+          "lemma": "iti",
+          "is_meta_marker": true
+        },
+        {
+          "index": 3,
+          "lemma": "paramārthavindā",
+          "is_meta_marker": false
+        },
+        {
+          "index": 4,
+          "lemma": "nudejayān",
+          "is_meta_marker": false
+        }
+      ]
+    },
+    {
+      "box_id": 1,
+      "bbox_xyxy": [
+        0,
+        1005,
+        963,
+        1383
+      ],
+      "reading_order_index": 1,
+      "devanagari": "वेदोङ्गवांस्तौरखिलोध्यगायि शस्त्राण्युपायंसत इति । अत्र वेदोङ्गवांस्तौरखिलोध्यगायि इत्युक्तम् । जित्वराणि भिन्नवृत्तीन्यपि चेति ॥",
+      "iast": "vedoṅgavāṃstaurakhilodhyagāyi śastrāṇyupāyaṃsata iti | atra vedoṅgavāṃstaurakhilodhyagāyi ity uktam | jitvarāṇi bhinnavṛttīnyapi ceti ||",
+      "tokens": [
+        {
+          "index": 0,
+          "lemma": "vedoṅgavāṃstaurakhilodhyagāyi",
+          "is_meta_marker": false
+        },
+        {
+          "index": 1,
+          "lemma": "śastrāṇyupāyaṃsata",
+          "is_meta_marker": false
+        },
+        {
+          "index": 2,
+          "lemma": "iti",
+          "is_meta_marker": true
+        },
+        {
+          "index": 3,
+          "lemma": "jitvarāṇi",
+          "is_meta_marker": false
+        },
+        {
+          "index": 4,
+          "lemma": "bhinnavṛttīnyapi",
+          "is_meta_marker": false
+        }
+      ]
+    }
+  ],
+  "links": [
+    {
+      "link_id": 0,
+      "tika_box_id": 0,
+      "target_mula_box_id": 0,
+      "tika_token_indices": [
+        0,
+        1
+      ],
+      "mula_token_indices": [
+        0,
+        1
+      ],
+      "tika_catchword_span": "ārcīd dvijātīn",
+      "mula_target_span": "ārcīd dvijātīn",
+      "confidence": 0.9,
+      "avg_token_similarity": 0.94
+    },
+    {
+      "link_id": 1,
+      "tika_box_id": 0,
+      "target_mula_box_id": 0,
+      "tika_token_indices": [
+        3,
+        4
+      ],
+      "mula_token_indices": [
+        2,
+        3
+      ],
+      "tika_catchword_span": "paramārthavindā nudejayān",
+      "mula_target_span": "paramārthavindā nudejayān",
+      "confidence": 0.86,
+      "avg_token_similarity": 0.91
+    },
+    {
+      "link_id": 2,
+      "tika_box_id": 1,
+      "target_mula_box_id": 1,
+      "tika_token_indices": [
+        0,
+        1
+      ],
+      "mula_token_indices": [
+        0,
+        1
+      ],
+      "tika_catchword_span": "vedoṅgavāṃstaurakhilodhyagāyi śastrāṇyupāyaṃsata",
+      "mula_target_span": "vedoṅgavāṃstaurakhilodhyagāyi śastrāṇyupāyaṃsata",
+      "confidence": 0.9,
+      "avg_token_similarity": 0.94
+    },
+    {
+      "link_id": 3,
+      "tika_box_id": 1,
+      "target_mula_box_id": 1,
+      "tika_token_indices": [
+        3,
+        4
+      ],
+      "mula_token_indices": [
+        2,
+        3
+      ],
+      "tika_catchword_span": "jitvarāṇi bhinnavṛttīnyapi",
+      "mula_target_span": "jitvarāṇi bhinnavṛttīnyapi",
+      "confidence": 0.86,
+      "avg_token_similarity": 0.91
+    }
+  ]
+}

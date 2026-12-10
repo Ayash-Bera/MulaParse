@@ -1,0 +1,148 @@
+{
+  "source_image": "bhatti-kavya-of-bhatti-with-commentary-of-jayamangala_049.jpg",
+  "image_size": {
+    "width": 952,
+    "height": 1643
+  },
+  "all_detections": [
+    {
+      "class": "header",
+      "bbox_xyxy": [
+        112,
+        71,
+        856,
+        109
+      ],
+      "conf": 0.9
+    },
+    {
+      "class": "footnote",
+      "bbox_xyxy": [
+        50,
+        1505,
+        822,
+        1537
+      ],
+      "conf": 0.84
+    },
+    {
+      "class": "tika",
+      "bbox_xyxy": [
+        36,
+        140,
+        886,
+        486
+      ],
+      "conf": 0.93
+    },
+    {
+      "class": "mula",
+      "bbox_xyxy": [
+        164,
+        493,
+        848,
+        694
+      ],
+      "conf": 0.98
+    },
+    {
+      "class": "tika",
+      "bbox_xyxy": [
+        42,
+        700,
+        860,
+        1230
+      ],
+      "conf": 0.93
+    },
+    {
+      "class": "mula",
+      "bbox_xyxy": [
+        175,
+        1241,
+        843,
+        1443
+      ],
+      "conf": 0.98
+    },
+    {
+      "class": "tika",
+      "bbox_xyxy": [
+        46,
+        1454,
+        943,
+        1497
+      ],
+      "conf": 0.93
+    }
+  ],
+  "mula_lemmas": [
+    {
+      "region_id": 0,
+      "bbox_xyxy": [
+        164,
+        493,
+        848,
+        694
+      ],
+      "conf": 0.95,
+      "devanagari": "ततोभ्यगाद् गाधिसुतः क्षितीन्द्रं रक्षोभिरभ्याहतकर्मवृत्तिः रामं वरीतुं परिरक्षणार्थं। राजाऽजिहत् तं मधुपर्कपाणिः।",
+      "iast": "tatobhyagād gādhisutaḥ kṣitīndraṃ rakṣobhirabhyāhatakarmavṛttiḥ rāmaṃ varītuṃ parirakṣaṇārthaṃ, rājā''jihat taṃ madhuparkapāṇiḥ.",
+      "lemma": "tatobhyagād gādhisutaḥ kṣitīndraṃ rakṣobhirabhyāhatakarmavṛttiḥ rāmaṃ varītuṃ parirakṣaṇārthaṃ rājājihat"
+    },
+    {
+      "region_id": 1,
+      "bbox_xyxy": [
+        175,
+        1241,
+        843,
+        1443
+      ],
+      "conf": 0.95,
+      "devanagari": "ऐषीः पुनर्जन्मजयाय यत् त्वं। रूपाऽदिबोधान् न्यवृतच् च यत् ते। तत्त्वान्यबुद्धाः प्रतिनूनि येन। ध्यानं नृपस् तच्छिवमित्यवादीत्।",
+      "iast": "aiṣīḥ punarjanmajayāya yat tvaṃ, rūpā''dibodhān nyavṛtac ca yat te, tattvānyabuddhāḥ pratinūni yena, dhyānaṃ nṛpas tacchivamityavādīt.",
+      "lemma": "aiṣīḥ punarjanmajayāya yat tvaṃ rūpādibodhān nyavṛtac tattvānyabuddhāḥ pratinūni"
+    }
+  ],
+  "tika_lemmas": [
+    {
+      "region_id": 0,
+      "bbox_xyxy": [
+        36,
+        140,
+        886,
+        486
+      ],
+      "conf": 0.93,
+      "devanagari": "ततोभ्यगाद् गाधिसुतः इति । अत्र ततोभ्यगाद् इत्युक्तम् । क्षितीन्द्रं रक्षोभिरभ्याहतकर्मवृत्तिः चेति ॥",
+      "iast": "tatobhyagād gādhisutaḥ iti | atra tatobhyagād ity uktam | kṣitīndraṃ rakṣobhirabhyāhatakarmavṛttiḥ ceti ||",
+      "lemma": "tatobhyagād gādhisutaḥ iti kṣitīndraṃ rakṣobhirabhyāhatakarmavṛttiḥ"
+    },
+    {
+      "region_id": 1,
+      "bbox_xyxy": [
+        42,
+        700,
+        860,
+        1230
+      ],
+      "conf": 0.93,
+      "devanagari": "ततोभ्यगाद् गाधिसुतः इति । अत्र ततोभ्यगाद् इत्युक्तम् । क्षितीन्द्रं रक्षोभिरभ्याहतकर्मवृत्तिः चेति ॥",
+      "iast": "tatobhyagād gādhisutaḥ iti | atra tatobhyagād ity uktam | kṣitīndraṃ rakṣobhirabhyāhatakarmavṛttiḥ ceti ||",
+      "lemma": "tatobhyagād gādhisutaḥ iti kṣitīndraṃ rakṣobhirabhyāhatakarmavṛttiḥ"
+    },
+    {
+      "region_id": 2,
+      "bbox_xyxy": [
+        46,
+        1454,
+        943,
+        1497
+      ],
+      "conf": 0.93,
+      "devanagari": "ऐषीः पुनर्जन्मजयाय इति । अत्र ऐषीः इत्युक्तम् । यत् त्वं चेति ॥",
+      "iast": "aiṣīḥ punarjanmajayāya iti | atra aiṣīḥ ity uktam | yat tvaṃ ceti ||",
+      "lemma": "aiṣīḥ punarjanmajayāya iti yat tvaṃ"
+    }
+  ]
+}

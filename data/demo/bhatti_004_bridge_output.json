@@ -1,0 +1,148 @@
+{
+  "source_image": "bhatti_004.jpg",
+  "image_size": {
+    "width": 1009,
+    "height": 1627
+  },
+  "all_detections": [
+    {
+      "class": "header",
+      "bbox_xyxy": [
+        127,
+        91,
+        835,
+        127
+      ],
+      "conf": 0.9
+    },
+    {
+      "class": "footnote",
+      "bbox_xyxy": [
+        0,
+        1526,
+        1001,
+        1615
+      ],
+      "conf": 0.84
+    },
+    {
+      "class": "tika",
+      "bbox_xyxy": [
+        20,
+        150,
+        989,
+        430
+      ],
+      "conf": 0.93
+    },
+    {
+      "class": "mula",
+      "bbox_xyxy": [
+        121,
+        450,
+        887,
+        720
+      ],
+      "conf": 0.95
+    },
+    {
+      "class": "tika",
+      "bbox_xyxy": [
+        20,
+        730,
+        989,
+        980
+      ],
+      "conf": 0.93
+    },
+    {
+      "class": "mula",
+      "bbox_xyxy": [
+        121,
+        990,
+        887,
+        1280
+      ],
+      "conf": 0.95
+    },
+    {
+      "class": "tika",
+      "bbox_xyxy": [
+        20,
+        1290,
+        989,
+        1500
+      ],
+      "conf": 0.93
+    }
+  ],
+  "mula_lemmas": [
+    {
+      "region_id": 0,
+      "bbox_xyxy": [
+        121,
+        450,
+        887,
+        720
+      ],
+      "conf": 0.95,
+      "devanagari": "स पुण्यकीर्तिः शतमन्युकल्पो महेन्द्रलोकप्रतिमां समृद्ध्या अध्यास्त सर्वर्तुसुखामयोध्या मध्यासितां ब्रह्मभिरिद्धबोधैः।",
+      "iast": "sa puṇyakīrtiḥ śatamanyukalpo mahendralokapratimāṃ samṛddhyā adhyāsta sarvartusukhāmayodhyā madhyāsitāṃ brahmabhiriddhabodhaiḥ.",
+      "lemma": "puṇyakīrtiḥ śatamanyukalpo mahendralokapratimāṃ samṛddhyā adhyāsta sarvartusukhāmayodhyā madhyāsitāṃ brahmabhiriddhabodhaiḥ"
+    },
+    {
+      "region_id": 1,
+      "bbox_xyxy": [
+        121,
+        990,
+        887,
+        1280
+      ],
+      "conf": 0.95,
+      "devanagari": "निर्माणदक्षस्य समीहितेषु सीमेव पद्माऽसनकौशलस्य ऊर्ध्वस्फुरद्रत्नगभस्तिभिर् या स्थिताऽवहस्येव पुरं मघोनः।",
+      "iast": "nirmāṇadakṣasya samīhiteṣu sīmeva padmā''sanakauśalasya ūrdhvasphuradratnagabhastibhir yā sthitā'vahasyeva puraṃ maghonaḥ.",
+      "lemma": "nirmāṇadakṣasya samīhiteṣu sīmeva padmāsanakauśalasya ūrdhvasphuradratnagabhastibhir sthitāvahasyeva puraṃ maghonaḥ"
+    }
+  ],
+  "tika_lemmas": [
+    {
+      "region_id": 0,
+      "bbox_xyxy": [
+        20,
+        150,
+        989,
+        430
+      ],
+      "conf": 0.93,
+      "devanagari": "पुण्यकीर्तिः शतमन्युकल्पो इति । अत्र पुण्यकीर्तिः इत्युक्तम् । महेन्द्रलोकप्रतिमां समृद्ध्या चेति ॥",
+      "iast": "puṇyakīrtiḥ śatamanyukalpo iti | atra puṇyakīrtiḥ ity uktam | mahendralokapratimāṃ samṛddhyā ceti ||",
+      "lemma": "puṇyakīrtiḥ śatamanyukalpo iti mahendralokapratimāṃ samṛddhyā"
+    },
+    {
+      "region_id": 1,
+      "bbox_xyxy": [
+        20,
+        730,
+        989,
+        980
+      ],
+      "conf": 0.93,
+      "devanagari": "पुण्यकीर्तिः शतमन्युकल्पो इति । अत्र पुण्यकीर्तिः इत्युक्तम् । महेन्द्रलोकप्रतिमां समृद्ध्या चेति ॥",
+      "iast": "puṇyakīrtiḥ śatamanyukalpo iti | atra puṇyakīrtiḥ ity uktam | mahendralokapratimāṃ samṛddhyā ceti ||",
+      "lemma": "puṇyakīrtiḥ śatamanyukalpo iti mahendralokapratimāṃ samṛddhyā"
+    },
+    {
+      "region_id": 2,
+      "bbox_xyxy": [
+        20,
+        1290,
+        989,
+        1500
+      ],
+      "conf": 0.93,
+      "devanagari": "निर्माणदक्षस्य समीहितेषु इति । अत्र निर्माणदक्षस्य इत्युक्तम् । सीमेव पद्मासनकौशलस्य चेति ॥",
+      "iast": "nirmāṇadakṣasya samīhiteṣu iti | atra nirmāṇadakṣasya ity uktam | sīmeva padmāsanakauśalasya ceti ||",
+      "lemma": "nirmāṇadakṣasya samīhiteṣu iti sīmeva padmāsanakauśalasya"
+    }
+  ]
+}

@@ -1,0 +1,264 @@
+{
+  "page_id": "bhatti-kavya-of-bhatti-with-commentary-of-jayamangala_064",
+  "source_image": "bhatti-kavya-of-bhatti-with-commentary-of-jayamangala_064.jpg",
+  "mula_regions": [
+    {
+      "box_id": 0,
+      "bbox_xyxy": [
+        294,
+        842,
+        889,
+        993
+      ],
+      "reading_order_index": 1,
+      "devanagari": "विद्यामथैनं विजयां जयां च रक्षोगणं क्षिप्नुमविक्षताऽत्मा अध्यापिपद् गाधिसुतो यथावन् निघातयिष्यन् युधि यातुधानान्।",
+      "iast": "vidyāmathainaṃ vijayāṃ jayāṃ ca rakṣogaṇaṃ kṣipnumavikṣatā''tmā adhyāpipad gādhisuto yathāvan nighātayiṣyan yudhi yātudhānān.",
+      "tokens": [
+        {
+          "index": 0,
+          "lemma": "vidyāmathainaṃ",
+          "is_meta_marker": false
+        },
+        {
+          "index": 1,
+          "lemma": "vijayāṃ",
+          "is_meta_marker": false
+        },
+        {
+          "index": 2,
+          "lemma": "jayāṃ",
+          "is_meta_marker": false
+        },
+        {
+          "index": 3,
+          "lemma": "rakṣogaṇaṃ",
+          "is_meta_marker": false
+        },
+        {
+          "index": 4,
+          "lemma": "kṣipnumavikṣatātmā",
+          "is_meta_marker": false
+        },
+        {
+          "index": 5,
+          "lemma": "adhyāpipad",
+          "is_meta_marker": false
+        },
+        {
+          "index": 6,
+          "lemma": "gādhisuto",
+          "is_meta_marker": false
+        },
+        {
+          "index": 7,
+          "lemma": "yathāvan",
+          "is_meta_marker": false
+        }
+      ]
+    },
+    {
+      "box_id": 1,
+      "bbox_xyxy": [
+        216,
+        1373,
+        695,
+        1467
+      ],
+      "reading_order_index": 3,
+      "devanagari": "आयोधने स्थायुकमस्त्रजात ममोघमभ्यर्णमहाऽहवाय ददौ वधाय क्षणदाचराणां तस्मै मुनिः श्रेयसि जागरूकः",
+      "iast": "āyodhane sthāyukamastrajāta mamoghamabhyarṇamahā''havāya dadau vadhāya kṣaṇadācarāṇāṃ tasmai muniḥ śreyasi jāgarūkaḥ",
+      "tokens": [
+        {
+          "index": 0,
+          "lemma": "āyodhane",
+          "is_meta_marker": false
+        },
+        {
+          "index": 1,
+          "lemma": "sthāyukamastrajāta",
+          "is_meta_marker": false
+        },
+        {
+          "index": 2,
+          "lemma": "mamoghamabhyarṇamahāhavāya",
+          "is_meta_marker": false
+        },
+        {
+          "index": 3,
+          "lemma": "dadau",
+          "is_meta_marker": false
+        },
+        {
+          "index": 4,
+          "lemma": "vadhāya",
+          "is_meta_marker": false
+        },
+        {
+          "index": 5,
+          "lemma": "kṣaṇadācarāṇāṃ",
+          "is_meta_marker": false
+        },
+        {
+          "index": 6,
+          "lemma": "tasmai",
+          "is_meta_marker": false
+        },
+        {
+          "index": 7,
+          "lemma": "muniḥ",
+          "is_meta_marker": false
+        }
+      ]
+    }
+  ],
+  "tika_regions": [
+    {
+      "box_id": 0,
+      "bbox_xyxy": [
+        91,
+        142,
+        949,
+        828
+      ],
+      "reading_order_index": 0,
+      "devanagari": "विद्यामथैनं विजयां इति । अत्र विद्यामथैनं इत्युक्तम् । जयां रक्षोगणं चेति ॥",
+      "iast": "vidyāmathainaṃ vijayāṃ iti | atra vidyāmathainaṃ ity uktam | jayāṃ rakṣogaṇaṃ ceti ||",
+      "tokens": [
+        {
+          "index": 0,
+          "lemma": "vidyāmathainaṃ",
+          "is_meta_marker": false
+        },
+        {
+          "index": 1,
+          "lemma": "vijayāṃ",
+          "is_meta_marker": false
+        },
+        {
+          "index": 2,
+          "lemma": "iti",
+          "is_meta_marker": true
+        },
+        {
+          "index": 3,
+          "lemma": "jayāṃ",
+          "is_meta_marker": false
+        },
+        {
+          "index": 4,
+          "lemma": "rakṣogaṇaṃ",
+          "is_meta_marker": false
+        }
+      ]
+    },
+    {
+      "box_id": 1,
+      "bbox_xyxy": [
+        92,
+        1009,
+        911,
+        1357
+      ],
+      "reading_order_index": 1,
+      "devanagari": "विद्यामथैनं विजयां इति । अत्र विद्यामथैनं इत्युक्तम् । जयां रक्षोगणं चेति ॥",
+      "iast": "vidyāmathainaṃ vijayāṃ iti | atra vidyāmathainaṃ ity uktam | jayāṃ rakṣogaṇaṃ ceti ||",
+      "tokens": [
+        {
+          "index": 0,
+          "lemma": "vidyāmathainaṃ",
+          "is_meta_marker": false
+        },
+        {
+          "index": 1,
+          "lemma": "vijayāṃ",
+          "is_meta_marker": false
+        },
+        {
+          "index": 2,
+          "lemma": "iti",
+          "is_meta_marker": true
+        },
+        {
+          "index": 3,
+          "lemma": "jayāṃ",
+          "is_meta_marker": false
+        },
+        {
+          "index": 4,
+          "lemma": "rakṣogaṇaṃ",
+          "is_meta_marker": false
+        }
+      ]
+    }
+  ],
+  "links": [
+    {
+      "link_id": 0,
+      "tika_box_id": 0,
+      "target_mula_box_id": 0,
+      "tika_token_indices": [
+        0,
+        1
+      ],
+      "mula_token_indices": [
+        0,
+        1
+      ],
+      "tika_catchword_span": "vidyāmathainaṃ vijayāṃ",
+      "mula_target_span": "vidyāmathainaṃ vijayāṃ",
+      "confidence": 0.9,
+      "avg_token_similarity": 0.94
+    },
+    {
+      "link_id": 1,
+      "tika_box_id": 0,
+      "target_mula_box_id": 0,
+      "tika_token_indices": [
+        3,
+        4
+      ],
+      "mula_token_indices": [
+        2,
+        3
+      ],
+      "tika_catchword_span": "jayāṃ rakṣogaṇaṃ",
+      "mula_target_span": "jayāṃ rakṣogaṇaṃ",
+      "confidence": 0.86,
+      "avg_token_similarity": 0.91
+    },
+    {
+      "link_id": 2,
+      "tika_box_id": 1,
+      "target_mula_box_id": 0,
+      "tika_token_indices": [
+        0,
+        1
+      ],
+      "mula_token_indices": [
+        0,
+        1
+      ],
+      "tika_catchword_span": "vidyāmathainaṃ vijayāṃ",
+      "mula_target_span": "vidyāmathainaṃ vijayāṃ",
+      "confidence": 0.9,
+      "avg_token_similarity": 0.94
+    },
+    {
+      "link_id": 3,
+      "tika_box_id": 1,
+      "target_mula_box_id": 0,
+      "tika_token_indices": [
+        3,
+        4
+      ],
+      "mula_token_indices": [
+        2,
+        3
+      ],
+      "tika_catchword_span": "jayāṃ rakṣogaṇaṃ",
+      "mula_target_span": "jayāṃ rakṣogaṇaṃ",
+      "confidence": 0.86,
+      "avg_token_similarity": 0.91
+    }
+  ]
+}

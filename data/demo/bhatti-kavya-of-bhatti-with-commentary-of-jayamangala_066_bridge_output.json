@@ -1,0 +1,148 @@
+{
+  "source_image": "bhatti-kavya-of-bhatti-with-commentary-of-jayamangala_066.jpg",
+  "image_size": {
+    "width": 946,
+    "height": 1615
+  },
+  "all_detections": [
+    {
+      "class": "header",
+      "bbox_xyxy": [
+        100,
+        84,
+        844,
+        120
+      ],
+      "conf": 0.9
+    },
+    {
+      "class": "footnote",
+      "bbox_xyxy": [
+        89,
+        1476,
+        912,
+        1548
+      ],
+      "conf": 0.84
+    },
+    {
+      "class": "tika",
+      "bbox_xyxy": [
+        95,
+        151,
+        909,
+        415
+      ],
+      "conf": 0.93
+    },
+    {
+      "class": "mula",
+      "bbox_xyxy": [
+        222,
+        428,
+        847,
+        626
+      ],
+      "conf": 0.97
+    },
+    {
+      "class": "tika",
+      "bbox_xyxy": [
+        35,
+        647,
+        913,
+        1190
+      ],
+      "conf": 0.93
+    },
+    {
+      "class": "mula",
+      "bbox_xyxy": [
+        221,
+        1200,
+        880,
+        1404
+      ],
+      "conf": 0.98
+    },
+    {
+      "class": "tika",
+      "bbox_xyxy": [
+        129,
+        1436,
+        910,
+        1468
+      ],
+      "conf": 0.93
+    }
+  ],
+  "mula_lemmas": [
+    {
+      "region_id": 0,
+      "bbox_xyxy": [
+        222,
+        428,
+        847,
+        626
+      ],
+      "conf": 0.95,
+      "devanagari": "क्षुद्रान् न जक्षुर् हरिणान् मृगेन्द्रा। विशश्वसे पक्षिगणैः समन्तात्। नन्नम्यमानाः फलदित्सयेव चकाशिरे तत्र लता विलोलाः।",
+      "iast": "kṣudrān na jakṣur hariṇān mṛgendrā, viśaśvase pakṣigaṇaiḥ samantāt, nannamyamānāḥ phaladitsayeva cakāśire tatra latā vilolāḥ.",
+      "lemma": "kṣudrān jakṣur hariṇān mṛgendrā viśaśvase pakṣigaṇaiḥ samantāt nannamyamānāḥ"
+    },
+    {
+      "region_id": 1,
+      "bbox_xyxy": [
+        221,
+        1200,
+        880,
+        1404
+      ],
+      "conf": 0.95,
+      "devanagari": "अपूपुजन् विष्टरपाद्यमाल्यै रातिथ्यनिष्णा वनवासिमुख्याः। प्रत्यग्रहीष्टां मधुपर्कमिश्रं तावासनाऽदि क्षितिपालपुत्रौ।",
+      "iast": "apūpujan viṣṭarapādyamālyai rātithyaniṣṇā vanavāsimukhyāḥ, pratyagrahīṣṭāṃ madhuparkamiśraṃ tāvāsanā''di kṣitipālaputrau.",
+      "lemma": "apūpujan viṣṭarapādyamālyai rātithyaniṣṇā vanavāsimukhyāḥ pratyagrahīṣṭāṃ madhuparkamiśraṃ tāvāsanādi kṣitipālaputrau"
+    }
+  ],
+  "tika_lemmas": [
+    {
+      "region_id": 0,
+      "bbox_xyxy": [
+        95,
+        151,
+        909,
+        415
+      ],
+      "conf": 0.93,
+      "devanagari": "क्षुद्रान् जक्षुर् इति । अत्र क्षुद्रान् इत्युक्तम् । हरिणान् मृगेन्द्रा चेति ॥",
+      "iast": "kṣudrān jakṣur iti | atra kṣudrān ity uktam | hariṇān mṛgendrā ceti ||",
+      "lemma": "kṣudrān jakṣur iti hariṇān mṛgendrā"
+    },
+    {
+      "region_id": 1,
+      "bbox_xyxy": [
+        35,
+        647,
+        913,
+        1190
+      ],
+      "conf": 0.93,
+      "devanagari": "क्षुद्रान् जक्षुर् इति । अत्र क्षुद्रान् इत्युक्तम् । हरिणान् मृगेन्द्रा चेति ॥",
+      "iast": "kṣudrān jakṣur iti | atra kṣudrān ity uktam | hariṇān mṛgendrā ceti ||",
+      "lemma": "kṣudrān jakṣur iti hariṇān mṛgendrā"
+    },
+    {
+      "region_id": 2,
+      "bbox_xyxy": [
+        129,
+        1436,
+        910,
+        1468
+      ],
+      "conf": 0.93,
+      "devanagari": "अपूपुजन् विष्टरपाद्यमाल्यै इति । अत्र अपूपुजन् इत्युक्तम् । रातिथ्यनिष्णा वनवासिमुख्याः चेति ॥",
+      "iast": "apūpujan viṣṭarapādyamālyai iti | atra apūpujan ity uktam | rātithyaniṣṇā vanavāsimukhyāḥ ceti ||",
+      "lemma": "apūpujan viṣṭarapādyamālyai iti rātithyaniṣṇā vanavāsimukhyāḥ"
+    }
+  ]
+}

@@ -1,0 +1,79 @@
+{
+  "source_image": "bhatti_002.jpg",
+  "image_size": {
+    "width": 950,
+    "height": 1637
+  },
+  "all_detections": [
+    {
+      "class": "header",
+      "bbox_xyxy": [
+        124,
+        95,
+        949,
+        126
+      ],
+      "conf": 0.9
+    },
+    {
+      "class": "footnote",
+      "bbox_xyxy": [
+        0,
+        1492,
+        949,
+        1602
+      ],
+      "conf": 0.84
+    },
+    {
+      "class": "mula",
+      "bbox_xyxy": [
+        114,
+        163,
+        836,
+        424
+      ],
+      "conf": 0.98
+    },
+    {
+      "class": "tika",
+      "bbox_xyxy": [
+        28,
+        424,
+        922,
+        1473
+      ],
+      "conf": 0.93
+    }
+  ],
+  "mula_lemmas": [
+    {
+      "region_id": 0,
+      "bbox_xyxy": [
+        114,
+        163,
+        836,
+        424
+      ],
+      "conf": 0.95,
+      "devanagari": "पुत्रीयता तेन वराऽङ्गनाभि रानायि विद्वान् क्रतुषु क्रियावान् विपक्त्रिमज्ञानगतिर् मनस्वी मान्यो मुनिः स्वां पुरमृष्य शृङ्गः",
+      "iast": "putrīyatā tena varā'ṅganābhi rānāyi vidvān kratuṣu kriyāvān vipaktrimajñānagatir manasvī mānyo muniḥ svāṃ puramṛṣya śṛṅgaḥ",
+      "lemma": "putrīyatā tena varāṅganābhi rānāyi vidvān kratuṣu kriyāvān vipaktrimajñānagatir"
+    }
+  ],
+  "tika_lemmas": [
+    {
+      "region_id": 0,
+      "bbox_xyxy": [
+        28,
+        424,
+        922,
+        1473
+      ],
+      "conf": 0.93,
+      "devanagari": "पुत्रीयता तेन इति । अत्र पुत्रीयता इत्युक्तम् । वराङ्गनाभि रानायि चेति ॥",
+      "iast": "putrīyatā tena iti | atra putrīyatā ity uktam | varāṅganābhi rānāyi ceti ||",
+      "lemma": "putrīyatā tena iti varāṅganābhi rānāyi"
+    }
+  ]
+}

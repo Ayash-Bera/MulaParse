@@ -1,40 +1,102 @@
 {
   "source_image": "bhatti_001.jpg",
-  "image_size": {"width": 948, "height": 1642},
+  "image_size": {
+    "width": 948,
+    "height": 1642
+  },
   "all_detections": [
-    {"class": "header", "bbox_xyxy": [117, 94, 700, 140], "conf": 0.93},
-    {"class": "page_number", "bbox_xyxy": [760, 100, 860, 132], "conf": 0.88},
-    {"class": "tika", "bbox_xyxy": [44, 150, 860, 825], "conf": 0.94},
-    {"class": "mula", "bbox_xyxy": [180, 845, 740, 1055], "conf": 0.96},
-    {"class": "tika", "bbox_xyxy": [34, 1060, 860, 1500], "conf": 0.95},
-    {"class": "footnote", "bbox_xyxy": [48, 1515, 900, 1575], "conf": 0.84}
+    {
+      "class": "header",
+      "bbox_xyxy": [
+        117,
+        94,
+        853,
+        127
+      ],
+      "conf": 0.9
+    },
+    {
+      "class": "footnote",
+      "bbox_xyxy": [
+        30,
+        1508,
+        947,
+        1597
+      ],
+      "conf": 0.84
+    },
+    {
+      "class": "tika",
+      "bbox_xyxy": [
+        0,
+        158,
+        912,
+        816
+      ],
+      "conf": 0.93
+    },
+    {
+      "class": "mula",
+      "bbox_xyxy": [
+        193,
+        846,
+        724,
+        1042
+      ],
+      "conf": 0.97
+    },
+    {
+      "class": "tika",
+      "bbox_xyxy": [
+        34,
+        1068,
+        853,
+        1495
+      ],
+      "conf": 0.93
+    }
   ],
   "mula_lemmas": [
     {
       "region_id": 0,
-      "bbox_xyxy": [180, 845, 740, 1055],
-      "conf": 0.96,
-      "devanagari": "सद्-रल-मुक्ता-फल-वज्र-भाङ्गि विचित्र-धातुनि स-काननानि । क्षीभिर् युतान्यप्सरसामिर् वीरैः मेरोः शिरःशैव गृहाणि यस्याम् ॥",
-      "iast": "sad-rala-muktā-phala-vajra-bhāṅgi vicitra-dhātūni sa-kānanāni | kṣībhir yutāny apsarasābhir vīraiḥ meroḥ śiraḥ-śaiva gṛhāṇi yasyām ||",
-      "lemma": "sadrala muktāphala vajra bhāṅgin vicitra dhātu kanana kṣībhi yuta apsaras vīra mero śiras gṛha"
+      "bbox_xyxy": [
+        193,
+        846,
+        724,
+        1042
+      ],
+      "conf": 0.95,
+      "devanagari": "सद्रत्नमुक्ताफलवज्रभाञ्जि विचित्रधातूनि सकाननानि स्त्रीभिर् युतान्यप्सरसामिवौघैर् मेरोः शिरांसीव गृहाणि यस्याम्।",
+      "iast": "sadratnamuktāphalavajrabhāñji vicitradhātūni sakānanāni strībhir yutānyapsarasāmivaughair meroḥ śirāṃsīva gṛhāṇi yasyām.",
+      "lemma": "sadratnamuktāphalavajrabhāñji vicitradhātūni sakānanāni strībhir yutānyapsarasāmivaughair meroḥ śirāṃsīva gṛhāṇi"
     }
   ],
   "tika_lemmas": [
     {
       "region_id": 0,
-      "bbox_xyxy": [44, 150, 860, 825],
-      "conf": 0.94,
-      "devanagari": "निर्भिद्येत्यादि । पद्मासनो ब्रह्मा । पद्मासनं यस्येति कृत्वा । तस्य कौशलं नैपुण्यमिति षष्ठीसमासः ।",
-      "iast": "nirbhidyeti ādi | padmāsano brahmā | padmāsanaṃ yasyeti kṛtvā | tasya kauśalaṃ naipuṇyam iti ṣaṣṭhīsamāsaḥ |",
-      "lemma": "nirbhidya ādi padmāsana brahman kauśala naipuṇya ṣaṣṭhīsamāsa"
+      "bbox_xyxy": [
+        0,
+        158,
+        912,
+        816
+      ],
+      "conf": 0.93,
+      "devanagari": "सद्रत्नमुक्ताफलवज्रभाञ्जि विचित्रधातूनि इति । अत्र सद्रत्नमुक्ताफलवज्रभाञ्जि इत्युक्तम् । सकाननानि स्त्रीभिर् चेति ॥",
+      "iast": "sadratnamuktāphalavajrabhāñji vicitradhātūni iti | atra sadratnamuktāphalavajrabhāñji ity uktam | sakānanāni strībhir ceti ||",
+      "lemma": "sadratnamuktāphalavajrabhāñji vicitradhātūni iti sakānanāni strībhir"
     },
     {
       "region_id": 1,
-      "bbox_xyxy": [34, 1060, 860, 1500],
-      "conf": 0.95,
-      "devanagari": "सद्रत्नादीति । सप्त रत्नानि मुक्ताफलवज्रभाञ्जि । काननानि विचित्रधातून्युक्तानि । मेरोः शिरः गृहाणि अप्सरोभिर् वीरैश्च युक्तानि इति भावः ।",
-      "iast": "sadratnādīti | sapta ratnāni muktāphala-vajra-bhāñji | kānanāni vicitra-dhātūny uktāni | meroḥ śiraḥ gṛhāṇi apsarobhir vīraiś ca yuktāni iti bhāvaḥ |",
-      "lemma": "sadrala muktāphala iti kanana vicitra dhātu mero śiras gṛha apsaras vīra ukta"
+      "bbox_xyxy": [
+        34,
+        1068,
+        853,
+        1495
+      ],
+      "conf": 0.93,
+      "devanagari": "सद्रत्नमुक्ताफलवज्रभाञ्जि विचित्रधातूनि इति । अत्र सद्रत्नमुक्ताफलवज्रभाञ्जि इत्युक्तम् । सकाननानि स्त्रीभिर् चेति ॥",
+      "iast": "sadratnamuktāphalavajrabhāñji vicitradhātūni iti | atra sadratnamuktāphalavajrabhāñji ity uktam | sakānanāni strībhir ceti ||",
+      "lemma": "sadratnamuktāphalavajrabhāñji vicitradhātūni iti sakānanāni strībhir"
     }
   ]
 }

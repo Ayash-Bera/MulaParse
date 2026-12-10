@@ -1,0 +1,69 @@
+{
+  "source_image": "bhatti_003.jpg",
+  "image_size": {
+    "width": 993,
+    "height": 1622
+  },
+  "all_detections": [
+    {
+      "class": "header",
+      "bbox_xyxy": [
+        23,
+        79,
+        826,
+        118
+      ],
+      "conf": 0.9
+    },
+    {
+      "class": "mula",
+      "bbox_xyxy": [
+        81,
+        149,
+        771,
+        297
+      ],
+      "conf": 0.95
+    },
+    {
+      "class": "tika",
+      "bbox_xyxy": [
+        20,
+        304,
+        973,
+        1246
+      ],
+      "conf": 0.93
+    }
+  ],
+  "mula_lemmas": [
+    {
+      "region_id": 0,
+      "bbox_xyxy": [
+        81,
+        149,
+        771,
+        297
+      ],
+      "conf": 0.95,
+      "devanagari": "अन्तर्निविष्टोज्ज्वलरत्नभासो गवाक्षजालैरभिनिष्पतन्त्यः हिमाऽद्रिटङ्कादिव भान्ति यस्यां गङ्गाऽम्बुपातप्रतिमा गृहेभ्यः",
+      "iast": "antarniviṣṭojjvalaratnabhāso gavākṣajālairabhiniṣpatantyaḥ himā'driṭaṅkādiva bhānti yasyāṃ gaṅgā'mbupātapratimā gṛhebhyaḥ",
+      "lemma": "antarniviṣṭojjvalaratnabhāso gavākṣajālairabhiniṣpatantyaḥ himādriṭaṅkādiva bhānti yasyāṃ gaṅgāmbupātapratimā gṛhebhyaḥ"
+    }
+  ],
+  "tika_lemmas": [
+    {
+      "region_id": 0,
+      "bbox_xyxy": [
+        20,
+        304,
+        973,
+        1246
+      ],
+      "conf": 0.93,
+      "devanagari": "अन्तर्निविष्टोज्ज्वलरत्नभासो गवाक्षजालैरभिनिष्पतन्त्यः इति । अत्र अन्तर्निविष्टोज्ज्वलरत्नभासो इत्युक्तम् । हिमाद्रिटङ्कादिव भान्ति चेति ॥",
+      "iast": "antarniviṣṭojjvalaratnabhāso gavākṣajālairabhiniṣpatantyaḥ iti | atra antarniviṣṭojjvalaratnabhāso ity uktam | himādriṭaṅkādiva bhānti ceti ||",
+      "lemma": "antarniviṣṭojjvalaratnabhāso gavākṣajālairabhiniṣpatantyaḥ iti himādriṭaṅkādiva bhānti"
+    }
+  ]
+}

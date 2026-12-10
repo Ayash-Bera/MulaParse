@@ -1,0 +1,115 @@
+{
+  "source_image": "bhatti-kavya-of-bhatti-with-commentary-of-jayamangala_048.jpg",
+  "image_size": {
+    "width": 1010,
+    "height": 1628
+  },
+  "all_detections": [
+    {
+      "class": "header",
+      "bbox_xyxy": [
+        0,
+        72,
+        877,
+        109
+      ],
+      "conf": 0.9
+    },
+    {
+      "class": "mula",
+      "bbox_xyxy": [
+        346,
+        138,
+        798,
+        229
+      ],
+      "conf": 0.96
+    },
+    {
+      "class": "tika",
+      "bbox_xyxy": [
+        18,
+        261,
+        960,
+        839
+      ],
+      "conf": 0.93
+    },
+    {
+      "class": "mula",
+      "bbox_xyxy": [
+        154,
+        855,
+        783,
+        997
+      ],
+      "conf": 0.95
+    },
+    {
+      "class": "tika",
+      "bbox_xyxy": [
+        0,
+        1005,
+        963,
+        1383
+      ],
+      "conf": 0.93
+    }
+  ],
+  "mula_lemmas": [
+    {
+      "region_id": 0,
+      "bbox_xyxy": [
+        346,
+        138,
+        798,
+        229
+      ],
+      "conf": 0.95,
+      "devanagari": "आर्चीद् द्विजातीन् परमाऽर्थविन्दा नुदेजयान् भूतगणान् न्यषेधीत्। विद्वानुपानेष्ट च तान् स्वकाले यतिर् वशिष्टो यमिनां वरिष्ठः।",
+      "iast": "ārcīd dvijātīn paramā'rthavindā nudejayān bhūtagaṇān nyaṣedhīt, vidvānupāneṣṭa ca tān svakāle yatir vaśiṣṭo yamināṃ variṣṭhaḥ.",
+      "lemma": "ārcīd dvijātīn paramārthavindā nudejayān bhūtagaṇān nyaṣedhīt vidvānupāneṣṭa tān"
+    },
+    {
+      "region_id": 1,
+      "bbox_xyxy": [
+        154,
+        855,
+        783,
+        997
+      ],
+      "conf": 0.95,
+      "devanagari": "वेदोऽङ्गवांस्तौरखिलोऽध्यगायि शस्त्राण्युपायंसत जित्वराणि। ते भिन्नवृत्तीन्यपि मानसानि समं जनानां गुणिनोऽध्यवात्सुः।",
+      "iast": "vedo'ṅgavāṃstaurakhilo'dhyagāyi śastrāṇyupāyaṃsata jitvarāṇi, te bhinnavṛttīnyapi mānasāni samaṃ janānāṃ guṇino'dhyavātsuḥ,",
+      "lemma": "vedoṅgavāṃstaurakhilodhyagāyi śastrāṇyupāyaṃsata jitvarāṇi bhinnavṛttīnyapi mānasāni samaṃ janānāṃ guṇinodhyavātsuḥ"
+    }
+  ],
+  "tika_lemmas": [
+    {
+      "region_id": 0,
+      "bbox_xyxy": [
+        18,
+        261,
+        960,
+        839
+      ],
+      "conf": 0.93,
+      "devanagari": "आर्चीद् द्विजातीन् इति । अत्र आर्चीद् इत्युक्तम् । परमार्थविन्दा नुदेजयान् चेति ॥",
+      "iast": "ārcīd dvijātīn iti | atra ārcīd ity uktam | paramārthavindā nudejayān ceti ||",
+      "lemma": "ārcīd dvijātīn iti paramārthavindā nudejayān"
+    },
+    {
+      "region_id": 1,
+      "bbox_xyxy": [
+        0,
+        1005,
+        963,
+        1383
+      ],
+      "conf": 0.93,
+      "devanagari": "वेदोङ्गवांस्तौरखिलोध्यगायि शस्त्राण्युपायंसत इति । अत्र वेदोङ्गवांस्तौरखिलोध्यगायि इत्युक्तम् । जित्वराणि भिन्नवृत्तीन्यपि चेति ॥",
+      "iast": "vedoṅgavāṃstaurakhilodhyagāyi śastrāṇyupāyaṃsata iti | atra vedoṅgavāṃstaurakhilodhyagāyi ity uktam | jitvarāṇi bhinnavṛttīnyapi ceti ||",
+      "lemma": "vedoṅgavāṃstaurakhilodhyagāyi śastrāṇyupāyaṃsata iti jitvarāṇi bhinnavṛttīnyapi"
+    }
+  ]
+}

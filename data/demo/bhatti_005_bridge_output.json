@@ -1,0 +1,92 @@
+{
+  "source_image": "bhatti_005.jpg",
+  "image_size": {
+    "width": 995,
+    "height": 1628
+  },
+  "all_detections": [
+    {
+      "class": "header",
+      "bbox_xyxy": [
+        28,
+        87,
+        870,
+        124
+      ],
+      "conf": 0.9
+    },
+    {
+      "class": "tika",
+      "bbox_xyxy": [
+        20,
+        154,
+        994,
+        457
+      ],
+      "conf": 0.93
+    },
+    {
+      "class": "mula",
+      "bbox_xyxy": [
+        22,
+        469,
+        751,
+        615
+      ],
+      "conf": 0.97
+    },
+    {
+      "class": "tika",
+      "bbox_xyxy": [
+        1,
+        624,
+        958,
+        1420
+      ],
+      "conf": 0.93
+    }
+  ],
+  "mula_lemmas": [
+    {
+      "region_id": 0,
+      "bbox_xyxy": [
+        22,
+        469,
+        751,
+        615
+      ],
+      "conf": 0.95,
+      "devanagari": "रक्षांसि वेदीं परितो निरास्थ दङ्गान्ययाक्षीद्भितः प्रधानम्। शेषाण्यहौषीत् सुतसंपदे च। वरं वरेण्यो नृपतेरमार्गीत्।",
+      "iast": "rakṣāṃsi vedīṃ parito nirāstha daṅgānyayākṣīdbhitaḥ pradhānam, śeṣāṇyahauṣīt sutasaṃpade ca, varaṃ vareṇyo nṛpateramārgīt.",
+      "lemma": "rakṣāṃsi vedīṃ parito nirāstha daṅgānyayākṣīdbhitaḥ pradhānam śeṣāṇyahauṣīt sutasaṃpade"
+    }
+  ],
+  "tika_lemmas": [
+    {
+      "region_id": 0,
+      "bbox_xyxy": [
+        20,
+        154,
+        994,
+        457
+      ],
+      "conf": 0.93,
+      "devanagari": "रक्षांसि वेदीं इति । अत्र रक्षांसि इत्युक्तम् । परितो निरास्थ चेति ॥",
+      "iast": "rakṣāṃsi vedīṃ iti | atra rakṣāṃsi ity uktam | parito nirāstha ceti ||",
+      "lemma": "rakṣāṃsi vedīṃ iti parito nirāstha"
+    },
+    {
+      "region_id": 1,
+      "bbox_xyxy": [
+        1,
+        624,
+        958,
+        1420
+      ],
+      "conf": 0.93,
+      "devanagari": "रक्षांसि वेदीं इति । अत्र रक्षांसि इत्युक्तम् । परितो निरास्थ चेति ॥",
+      "iast": "rakṣāṃsi vedīṃ iti | atra rakṣāṃsi ity uktam | parito nirāstha ceti ||",
+      "lemma": "rakṣāṃsi vedīṃ iti parito nirāstha"
+    }
+  ]
+}

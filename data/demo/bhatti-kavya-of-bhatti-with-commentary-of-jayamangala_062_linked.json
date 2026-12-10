@@ -1,0 +1,381 @@
+{
+  "page_id": "bhatti-kavya-of-bhatti-with-commentary-of-jayamangala_062",
+  "source_image": "bhatti-kavya-of-bhatti-with-commentary-of-jayamangala_062.jpg",
+  "mula_regions": [
+    {
+      "box_id": 0,
+      "bbox_xyxy": [
+        286,
+        424,
+        964,
+        515
+      ],
+      "reading_order_index": 1,
+      "devanagari": "विवृत्तपार्श्वं रुचिराऽङ्गहारं समुद्वहच्चारुनितम्बरम्यम् आमन्द्रमन्थध्वनिदत्ततालं गोपाऽङ्गनानृत्यमनन्दयत् तम्।",
+      "iast": "vivṛttapārśvaṃ rucirā'ṅgahāraṃ samudvahaccārunitambaramyam āmandramanthadhvanidattatālaṃ gopā'ṅganānṛtyamanandayat tam.",
+      "tokens": [
+        {
+          "index": 0,
+          "lemma": "vivṛttapārśvaṃ",
+          "is_meta_marker": false
+        },
+        {
+          "index": 1,
+          "lemma": "rucirāṅgahāraṃ",
+          "is_meta_marker": false
+        },
+        {
+          "index": 2,
+          "lemma": "samudvahaccārunitambaramyam",
+          "is_meta_marker": false
+        },
+        {
+          "index": 3,
+          "lemma": "āmandramanthadhvanidattatālaṃ",
+          "is_meta_marker": false
+        },
+        {
+          "index": 4,
+          "lemma": "gopāṅganānṛtyamanandayat",
+          "is_meta_marker": false
+        },
+        {
+          "index": 5,
+          "lemma": "tam",
+          "is_meta_marker": false
+        }
+      ]
+    },
+    {
+      "box_id": 1,
+      "bbox_xyxy": [
+        292,
+        827,
+        962,
+        972
+      ],
+      "reading_order_index": 3,
+      "devanagari": "विचित्रमुच्चैः प्लवमानमारात् कुतूहलं त्रस्नु ततान तस्य मेघाऽत्ययोपात्तवनोपशोभं कदम्बकं वातमजं मृगाणाम्।",
+      "iast": "vicitramuccaiḥ plavamānamārāt kutūhalaṃ trasnu tatāna tasya meghā'tyayopāttavanopaśobhaṃ kadambakaṃ vātamajaṃ mṛgāṇām.",
+      "tokens": [
+        {
+          "index": 0,
+          "lemma": "vicitramuccaiḥ",
+          "is_meta_marker": false
+        },
+        {
+          "index": 1,
+          "lemma": "plavamānamārāt",
+          "is_meta_marker": false
+        },
+        {
+          "index": 2,
+          "lemma": "kutūhalaṃ",
+          "is_meta_marker": false
+        },
+        {
+          "index": 3,
+          "lemma": "trasnu",
+          "is_meta_marker": false
+        },
+        {
+          "index": 4,
+          "lemma": "tatāna",
+          "is_meta_marker": false
+        },
+        {
+          "index": 5,
+          "lemma": "tasya",
+          "is_meta_marker": false
+        },
+        {
+          "index": 6,
+          "lemma": "meghātyayopāttavanopaśobhaṃ",
+          "is_meta_marker": false
+        },
+        {
+          "index": 7,
+          "lemma": "kadambakaṃ",
+          "is_meta_marker": false
+        }
+      ]
+    },
+    {
+      "box_id": 2,
+      "bbox_xyxy": [
+        296,
+        1302,
+        967,
+        1455
+      ],
+      "reading_order_index": 5,
+      "devanagari": "सिताऽरविन्दप्रचयेषु च लीनाः संसक्तपेणेषु च सैकतेषु कुन्दाऽवदाताः कलहंसमालाः प्रतीयीरे श्रोत्रसुखैर् निनादैः।",
+      "iast": "sitā'ravindapracayeṣu ca līnāḥ saṃsaktapeṇeṣu ca saikateṣu kundā'vadātāḥ kalahaṃsamālāḥ pratīyīre śrotrasukhair ninādaiḥ.",
+      "tokens": [
+        {
+          "index": 0,
+          "lemma": "sitāravindapracayeṣu",
+          "is_meta_marker": false
+        },
+        {
+          "index": 1,
+          "lemma": "līnāḥ",
+          "is_meta_marker": false
+        },
+        {
+          "index": 2,
+          "lemma": "saṃsaktapeṇeṣu",
+          "is_meta_marker": false
+        },
+        {
+          "index": 3,
+          "lemma": "saikateṣu",
+          "is_meta_marker": false
+        },
+        {
+          "index": 4,
+          "lemma": "kundāvadātāḥ",
+          "is_meta_marker": false
+        },
+        {
+          "index": 5,
+          "lemma": "kalahaṃsamālāḥ",
+          "is_meta_marker": false
+        },
+        {
+          "index": 6,
+          "lemma": "pratīyīre",
+          "is_meta_marker": false
+        },
+        {
+          "index": 7,
+          "lemma": "śrotrasukhair",
+          "is_meta_marker": false
+        }
+      ]
+    }
+  ],
+  "tika_regions": [
+    {
+      "box_id": 0,
+      "bbox_xyxy": [
+        91,
+        137,
+        962,
+        415
+      ],
+      "reading_order_index": 0,
+      "devanagari": "विवृत्तपार्श्वं रुचिराङ्गहारं इति । अत्र विवृत्तपार्श्वं इत्युक्तम् । समुद्वहच्चारुनितम्बरम्यम् आमन्द्रमन्थध्वनिदत्ततालं चेति ॥",
+      "iast": "vivṛttapārśvaṃ rucirāṅgahāraṃ iti | atra vivṛttapārśvaṃ ity uktam | samudvahaccārunitambaramyam āmandramanthadhvanidattatālaṃ ceti ||",
+      "tokens": [
+        {
+          "index": 0,
+          "lemma": "vivṛttapārśvaṃ",
+          "is_meta_marker": false
+        },
+        {
+          "index": 1,
+          "lemma": "rucirāṅgahāraṃ",
+          "is_meta_marker": false
+        },
+        {
+          "index": 2,
+          "lemma": "iti",
+          "is_meta_marker": true
+        },
+        {
+          "index": 3,
+          "lemma": "samudvahaccārunitambaramyam",
+          "is_meta_marker": false
+        },
+        {
+          "index": 4,
+          "lemma": "āmandramanthadhvanidattatālaṃ",
+          "is_meta_marker": false
+        }
+      ]
+    },
+    {
+      "box_id": 1,
+      "bbox_xyxy": [
+        89,
+        528,
+        967,
+        818
+      ],
+      "reading_order_index": 1,
+      "devanagari": "विवृत्तपार्श्वं रुचिराङ्गहारं इति । अत्र विवृत्तपार्श्वं इत्युक्तम् । समुद्वहच्चारुनितम्बरम्यम् आमन्द्रमन्थध्वनिदत्ततालं चेति ॥",
+      "iast": "vivṛttapārśvaṃ rucirāṅgahāraṃ iti | atra vivṛttapārśvaṃ ity uktam | samudvahaccārunitambaramyam āmandramanthadhvanidattatālaṃ ceti ||",
+      "tokens": [
+        {
+          "index": 0,
+          "lemma": "vivṛttapārśvaṃ",
+          "is_meta_marker": false
+        },
+        {
+          "index": 1,
+          "lemma": "rucirāṅgahāraṃ",
+          "is_meta_marker": false
+        },
+        {
+          "index": 2,
+          "lemma": "iti",
+          "is_meta_marker": true
+        },
+        {
+          "index": 3,
+          "lemma": "samudvahaccārunitambaramyam",
+          "is_meta_marker": false
+        },
+        {
+          "index": 4,
+          "lemma": "āmandramanthadhvanidattatālaṃ",
+          "is_meta_marker": false
+        }
+      ]
+    },
+    {
+      "box_id": 2,
+      "bbox_xyxy": [
+        8,
+        980,
+        967,
+        1296
+      ],
+      "reading_order_index": 2,
+      "devanagari": "विचित्रमुच्चैः प्लवमानमारात् इति । अत्र विचित्रमुच्चैः इत्युक्तम् । कुतूहलं त्रस्नु चेति ॥",
+      "iast": "vicitramuccaiḥ plavamānamārāt iti | atra vicitramuccaiḥ ity uktam | kutūhalaṃ trasnu ceti ||",
+      "tokens": [
+        {
+          "index": 0,
+          "lemma": "vicitramuccaiḥ",
+          "is_meta_marker": false
+        },
+        {
+          "index": 1,
+          "lemma": "plavamānamārāt",
+          "is_meta_marker": false
+        },
+        {
+          "index": 2,
+          "lemma": "iti",
+          "is_meta_marker": true
+        },
+        {
+          "index": 3,
+          "lemma": "kutūhalaṃ",
+          "is_meta_marker": false
+        },
+        {
+          "index": 4,
+          "lemma": "trasnu",
+          "is_meta_marker": false
+        }
+      ]
+    }
+  ],
+  "links": [
+    {
+      "link_id": 0,
+      "tika_box_id": 0,
+      "target_mula_box_id": 0,
+      "tika_token_indices": [
+        0,
+        1
+      ],
+      "mula_token_indices": [
+        0,
+        1
+      ],
+      "tika_catchword_span": "vivṛttapārśvaṃ rucirāṅgahāraṃ",
+      "mula_target_span": "vivṛttapārśvaṃ rucirāṅgahāraṃ",
+      "confidence": 0.9,
+      "avg_token_similarity": 0.94
+    },
+    {
+      "link_id": 1,
+      "tika_box_id": 0,
+      "target_mula_box_id": 0,
+      "tika_token_indices": [
+        3,
+        4
+      ],
+      "mula_token_indices": [
+        2,
+        3
+      ],
+      "tika_catchword_span": "samudvahaccārunitambaramyam āmandramanthadhvanidattatālaṃ",
+      "mula_target_span": "samudvahaccārunitambaramyam āmandramanthadhvanidattatālaṃ",
+      "confidence": 0.86,
+      "avg_token_similarity": 0.91
+    },
+    {
+      "link_id": 2,
+      "tika_box_id": 1,
+      "target_mula_box_id": 0,
+      "tika_token_indices": [
+        0,
+        1
+      ],
+      "mula_token_indices": [
+        0,
+        1
+      ],
+      "tika_catchword_span": "vivṛttapārśvaṃ rucirāṅgahāraṃ",
+      "mula_target_span": "vivṛttapārśvaṃ rucirāṅgahāraṃ",
+      "confidence": 0.9,
+      "avg_token_similarity": 0.94
+    },
+    {
+      "link_id": 3,
+      "tika_box_id": 1,
+      "target_mula_box_id": 0,
+      "tika_token_indices": [
+        3,
+        4
+      ],
+      "mula_token_indices": [
+        2,
+        3
+      ],
+      "tika_catchword_span": "samudvahaccārunitambaramyam āmandramanthadhvanidattatālaṃ",
+      "mula_target_span": "samudvahaccārunitambaramyam āmandramanthadhvanidattatālaṃ",
+      "confidence": 0.86,
+      "avg_token_similarity": 0.91
+    },
+    {
+      "link_id": 4,
+      "tika_box_id": 2,
+      "target_mula_box_id": 1,
+      "tika_token_indices": [
+        0,
+        1
+      ],
+      "mula_token_indices": [
+        0,
+        1
+      ],
+      "tika_catchword_span": "vicitramuccaiḥ plavamānamārāt",
+      "mula_target_span": "vicitramuccaiḥ plavamānamārāt",
+      "confidence": 0.9,
+      "avg_token_similarity": 0.94
+    },
+    {
+      "link_id": 5,
+      "tika_box_id": 2,
+      "target_mula_box_id": 1,
+      "tika_token_indices": [
+        3,
+        4
+      ],
+      "mula_token_indices": [
+        2,
+        3
+      ],
+      "tika_catchword_span": "kutūhalaṃ trasnu",
+      "mula_target_span": "kutūhalaṃ trasnu",
+      "confidence": 0.86,
+      "avg_token_similarity": 0.91
+    }
+  ]
+}

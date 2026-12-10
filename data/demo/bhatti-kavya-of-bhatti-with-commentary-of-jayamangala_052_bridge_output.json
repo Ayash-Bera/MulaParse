@@ -1,0 +1,92 @@
+{
+  "source_image": "bhatti-kavya-of-bhatti-with-commentary-of-jayamangala_052.jpg",
+  "image_size": {
+    "width": 995,
+    "height": 1626
+  },
+  "all_detections": [
+    {
+      "class": "header",
+      "bbox_xyxy": [
+        147,
+        70,
+        871,
+        107
+      ],
+      "conf": 0.9
+    },
+    {
+      "class": "tika",
+      "bbox_xyxy": [
+        0,
+        137,
+        948,
+        870
+      ],
+      "conf": 0.93
+    },
+    {
+      "class": "mula",
+      "bbox_xyxy": [
+        141,
+        885,
+        797,
+        979
+      ],
+      "conf": 0.96
+    },
+    {
+      "class": "tika",
+      "bbox_xyxy": [
+        3,
+        986,
+        994,
+        1228
+      ],
+      "conf": 0.93
+    }
+  ],
+  "mula_lemmas": [
+    {
+      "region_id": 0,
+      "bbox_xyxy": [
+        141,
+        885,
+        797,
+        979
+      ],
+      "conf": 0.95,
+      "devanagari": "क्रुध्यन् कुलं धक्ष्यति विप्रवह्निर्। यास्यन् सुतस् तप्स्यति मां समन्युम्। इत्थं नृपः पूर्वमवालुलोचे। ततोऽनुजज्ञे गमनं सुतस्य।",
+      "iast": "krudhyan kulaṃ dhakṣyati vipravahnir, yāsyan sutas tapsyati māṃ samanyum, itthaṃ nṛpaḥ pūrvamavāluloce, tato'nujajñe gamanaṃ sutasya.",
+      "lemma": "krudhyan kulaṃ dhakṣyati vipravahnir yāsyan sutas tapsyati māṃ"
+    }
+  ],
+  "tika_lemmas": [
+    {
+      "region_id": 0,
+      "bbox_xyxy": [
+        0,
+        137,
+        948,
+        870
+      ],
+      "conf": 0.93,
+      "devanagari": "क्रुध्यन् कुलं इति । अत्र क्रुध्यन् इत्युक्तम् । धक्ष्यति विप्रवह्निर् चेति ॥",
+      "iast": "krudhyan kulaṃ iti | atra krudhyan ity uktam | dhakṣyati vipravahnir ceti ||",
+      "lemma": "krudhyan kulaṃ iti dhakṣyati vipravahnir"
+    },
+    {
+      "region_id": 1,
+      "bbox_xyxy": [
+        3,
+        986,
+        994,
+        1228
+      ],
+      "conf": 0.93,
+      "devanagari": "क्रुध्यन् कुलं इति । अत्र क्रुध्यन् इत्युक्तम् । धक्ष्यति विप्रवह्निर् चेति ॥",
+      "iast": "krudhyan kulaṃ iti | atra krudhyan ity uktam | dhakṣyati vipravahnir ceti ||",
+      "lemma": "krudhyan kulaṃ iti dhakṣyati vipravahnir"
+    }
+  ]
+}

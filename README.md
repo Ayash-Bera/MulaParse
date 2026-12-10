@@ -22,7 +22,7 @@ uv run python -m src.web_app
 
 Open http://localhost:8000. That process serves both the API and the production bundle in `frontend/dist`.
 
-`bhatti_001.jpg` opens saved results with no weights and no API key. Other pages use `outputs/bridge/<page>_bridge_output.json` when that file exists, and otherwise need `SARVAM_API_KEY` in `.env` plus the layout weights. For UI work, leave the server running and use `npm run dev` in `frontend/` (it proxies `/api` to port 8000).
+The pages in the image list open with layout, text, and links, with no weights file and no API key. For UI work, leave the server running and use `npm run dev` in `frontend/` (it proxies `/api` to port 8000).
 
 ## Command-Line Usage
 

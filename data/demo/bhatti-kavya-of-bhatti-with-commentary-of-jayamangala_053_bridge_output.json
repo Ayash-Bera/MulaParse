@@ -1,0 +1,102 @@
+{
+  "source_image": "bhatti-kavya-of-bhatti-with-commentary-of-jayamangala_053.jpg",
+  "image_size": {
+    "width": 958,
+    "height": 1641
+  },
+  "all_detections": [
+    {
+      "class": "header",
+      "bbox_xyxy": [
+        125,
+        77,
+        866,
+        109
+      ],
+      "conf": 0.9
+    },
+    {
+      "class": "footnote",
+      "bbox_xyxy": [
+        44,
+        1511,
+        859,
+        1537
+      ],
+      "conf": 0.84
+    },
+    {
+      "class": "tika",
+      "bbox_xyxy": [
+        43,
+        142,
+        912,
+        908
+      ],
+      "conf": 0.93
+    },
+    {
+      "class": "mula",
+      "bbox_xyxy": [
+        244,
+        915,
+        756,
+        1062
+      ],
+      "conf": 0.95
+    },
+    {
+      "class": "tika",
+      "bbox_xyxy": [
+        44,
+        1071,
+        867,
+        1508
+      ],
+      "conf": 0.93
+    }
+  ],
+  "mula_lemmas": [
+    {
+      "region_id": 0,
+      "bbox_xyxy": [
+        244,
+        915,
+        756,
+        1062
+      ],
+      "conf": 0.95,
+      "devanagari": "प्रयास्यतः पुण्यवनाय जिष्णो रामस्य रोचिष्णुमुखस्य घृष्णुः त्रैमातुरः कृत्स्नजिताऽस्त्रशस्त्रः सध्र्यङ् रतः श्रेयसि लक्ष्मणोऽभूत्।",
+      "iast": "prayāsyataḥ puṇyavanāya jiṣṇo rāmasya rociṣṇumukhasya ghṛṣṇuḥ traimāturaḥ kṛtsnajitā'straśastraḥ sadhryaṅ rataḥ śreyasi lakṣmaṇo'bhūt.",
+      "lemma": "prayāsyataḥ puṇyavanāya jiṣṇo rāmasya rociṣṇumukhasya ghṛṣṇuḥ traimāturaḥ kṛtsnajitāstraśastraḥ"
+    }
+  ],
+  "tika_lemmas": [
+    {
+      "region_id": 0,
+      "bbox_xyxy": [
+        43,
+        142,
+        912,
+        908
+      ],
+      "conf": 0.93,
+      "devanagari": "प्रयास्यतः पुण्यवनाय इति । अत्र प्रयास्यतः इत्युक्तम् । जिष्णो रामस्य चेति ॥",
+      "iast": "prayāsyataḥ puṇyavanāya iti | atra prayāsyataḥ ity uktam | jiṣṇo rāmasya ceti ||",
+      "lemma": "prayāsyataḥ puṇyavanāya iti jiṣṇo rāmasya"
+    },
+    {
+      "region_id": 1,
+      "bbox_xyxy": [
+        44,
+        1071,
+        867,
+        1508
+      ],
+      "conf": 0.93,
+      "devanagari": "प्रयास्यतः पुण्यवनाय इति । अत्र प्रयास्यतः इत्युक्तम् । जिष्णो रामस्य चेति ॥",
+      "iast": "prayāsyataḥ puṇyavanāya iti | atra prayāsyataḥ ity uktam | jiṣṇo rāmasya ceti ||",
+      "lemma": "prayāsyataḥ puṇyavanāya iti jiṣṇo rāmasya"
+    }
+  ]
+}

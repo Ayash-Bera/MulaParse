@@ -1,0 +1,171 @@
+{
+  "source_image": "bhatti-kavya-of-bhatti-with-commentary-of-jayamangala_061.jpg",
+  "image_size": {
+    "width": 953,
+    "height": 1647
+  },
+  "all_detections": [
+    {
+      "class": "header",
+      "bbox_xyxy": [
+        113,
+        84,
+        855,
+        118
+      ],
+      "conf": 0.9
+    },
+    {
+      "class": "footnote",
+      "bbox_xyxy": [
+        45,
+        1504,
+        816,
+        1549
+      ],
+      "conf": 0.84
+    },
+    {
+      "class": "tika",
+      "bbox_xyxy": [
+        46,
+        152,
+        703,
+        196
+      ],
+      "conf": 0.93
+    },
+    {
+      "class": "mula",
+      "bbox_xyxy": [
+        238,
+        205,
+        712,
+        303
+      ],
+      "conf": 0.97
+    },
+    {
+      "class": "tika",
+      "bbox_xyxy": [
+        17,
+        309,
+        896,
+        594
+      ],
+      "conf": 0.93
+    },
+    {
+      "class": "mula",
+      "bbox_xyxy": [
+        165,
+        607,
+        786,
+        750
+      ],
+      "conf": 0.96
+    },
+    {
+      "class": "tika",
+      "bbox_xyxy": [
+        42,
+        761,
+        952,
+        1383
+      ],
+      "conf": 0.93
+    },
+    {
+      "class": "mula",
+      "bbox_xyxy": [
+        250,
+        1394,
+        701,
+        1491
+      ],
+      "conf": 0.98
+    }
+  ],
+  "mula_lemmas": [
+    {
+      "region_id": 0,
+      "bbox_xyxy": [
+        238,
+        205,
+        712,
+        303
+      ],
+      "conf": 0.95,
+      "devanagari": "दिग्व्यापिनीर् लोचनलोभनीया मृजाऽन्वयाः स्नेहमिव स्रवन्तीः ऋज्वाऽयताः शस्यविशेषपङ्क्तीस् तुतोष पश्यन् वितृणाऽन्तरालाः।",
+      "iast": "digvyāpinīr locanalobhanīyā mṛjā'nvayāḥ snehamiva sravantīḥ ṛjvā''yatāḥ śasyaviśeṣapaṅktīs tutoṣa paśyan vitṛṇā'ntarālāḥ.",
+      "lemma": "digvyāpinīr locanalobhanīyā mṛjānvayāḥ snehamiva sravantīḥ ṛjvāyatāḥ śasyaviśeṣapaṅktīs tutoṣa"
+    },
+    {
+      "region_id": 1,
+      "bbox_xyxy": [
+        165,
+        607,
+        786,
+        750
+      ],
+      "conf": 0.95,
+      "devanagari": "वियोगदुःखाऽनुभवाऽनभिज्ञैः काले नृपांऽशं विहितं ददद्भिः आहार्यशोभारहितैरमायै रैक्षिष्ट पुम्भिः प्रचितान् स गोष्ठान्",
+      "iast": "viyogaduḥkhā'nubhavā'nabhijñaiḥ kāle nṛpāṃ'śaṃ vihitaṃ dadadbhiḥ āhāryaśobhārahitairamāyai raikṣiṣṭa pumbhiḥ pracitān sa goṣṭhān",
+      "lemma": "viyogaduḥkhānubhavānabhijñaiḥ kāle nṛpāṃśaṃ vihitaṃ dadadbhiḥ āhāryaśobhārahitairamāyai raikṣiṣṭa pumbhiḥ"
+    },
+    {
+      "region_id": 2,
+      "bbox_xyxy": [
+        250,
+        1394,
+        701,
+        1491
+      ],
+      "conf": 0.95,
+      "devanagari": "स्त्रीभूषणं चेष्टितमप्रगल्भं चारूण्यवक्राण्यपि वीक्षितानि ऋजूंश्च विश्वासकृतः स्वभावान् गोपाऽङ्गनानां मुमुदे विलोक्य।",
+      "iast": "strībhūṣaṇaṃ ceṣṭitamapragalbhaṃ cārūṇyavakrāṇyapi vīkṣitāni ṛjūṃśca viśvāsakṛtaḥ svabhāvān gopā'ṅganānāṃ mumude vilokya.",
+      "lemma": "strībhūṣaṇaṃ ceṣṭitamapragalbhaṃ cārūṇyavakrāṇyapi vīkṣitāni ṛjūṃśca viśvāsakṛtaḥ svabhāvān gopāṅganānāṃ"
+    }
+  ],
+  "tika_lemmas": [
+    {
+      "region_id": 0,
+      "bbox_xyxy": [
+        46,
+        152,
+        703,
+        196
+      ],
+      "conf": 0.93,
+      "devanagari": "दिग्व्यापिनीर् लोचनलोभनीया इति । अत्र दिग्व्यापिनीर् इत्युक्तम् । मृजान्वयाः स्नेहमिव चेति ॥",
+      "iast": "digvyāpinīr locanalobhanīyā iti | atra digvyāpinīr ity uktam | mṛjānvayāḥ snehamiva ceti ||",
+      "lemma": "digvyāpinīr locanalobhanīyā iti mṛjānvayāḥ snehamiva"
+    },
+    {
+      "region_id": 1,
+      "bbox_xyxy": [
+        17,
+        309,
+        896,
+        594
+      ],
+      "conf": 0.93,
+      "devanagari": "दिग्व्यापिनीर् लोचनलोभनीया इति । अत्र दिग्व्यापिनीर् इत्युक्तम् । मृजान्वयाः स्नेहमिव चेति ॥",
+      "iast": "digvyāpinīr locanalobhanīyā iti | atra digvyāpinīr ity uktam | mṛjānvayāḥ snehamiva ceti ||",
+      "lemma": "digvyāpinīr locanalobhanīyā iti mṛjānvayāḥ snehamiva"
+    },
+    {
+      "region_id": 2,
+      "bbox_xyxy": [
+        42,
+        761,
+        952,
+        1383
+      ],
+      "conf": 0.93,
+      "devanagari": "वियोगदुःखानुभवानभिज्ञैः काले इति । अत्र वियोगदुःखानुभवानभिज्ञैः इत्युक्तम् । नृपांशं विहितं चेति ॥",
+      "iast": "viyogaduḥkhānubhavānabhijñaiḥ kāle iti | atra viyogaduḥkhānubhavānabhijñaiḥ ity uktam | nṛpāṃśaṃ vihitaṃ ceti ||",
+      "lemma": "viyogaduḥkhānubhavānabhijñaiḥ kāle iti nṛpāṃśaṃ vihitaṃ"
+    }
+  ]
+}

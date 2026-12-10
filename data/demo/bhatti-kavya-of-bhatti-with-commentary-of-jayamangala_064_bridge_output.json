@@ -1,0 +1,125 @@
+{
+  "source_image": "bhatti-kavya-of-bhatti-with-commentary-of-jayamangala_064.jpg",
+  "image_size": {
+    "width": 950,
+    "height": 1610
+  },
+  "all_detections": [
+    {
+      "class": "header",
+      "bbox_xyxy": [
+        99,
+        74,
+        834,
+        111
+      ],
+      "conf": 0.9
+    },
+    {
+      "class": "footnote",
+      "bbox_xyxy": [
+        130,
+        1504,
+        920,
+        1542
+      ],
+      "conf": 0.84
+    },
+    {
+      "class": "tika",
+      "bbox_xyxy": [
+        91,
+        142,
+        949,
+        828
+      ],
+      "conf": 0.93
+    },
+    {
+      "class": "mula",
+      "bbox_xyxy": [
+        294,
+        842,
+        889,
+        993
+      ],
+      "conf": 0.98
+    },
+    {
+      "class": "tika",
+      "bbox_xyxy": [
+        92,
+        1009,
+        911,
+        1357
+      ],
+      "conf": 0.93
+    },
+    {
+      "class": "mula",
+      "bbox_xyxy": [
+        216,
+        1373,
+        695,
+        1467
+      ],
+      "conf": 0.96
+    }
+  ],
+  "mula_lemmas": [
+    {
+      "region_id": 0,
+      "bbox_xyxy": [
+        294,
+        842,
+        889,
+        993
+      ],
+      "conf": 0.95,
+      "devanagari": "विद्यामथैनं विजयां जयां च रक्षोगणं क्षिप्नुमविक्षताऽत्मा अध्यापिपद् गाधिसुतो यथावन् निघातयिष्यन् युधि यातुधानान्।",
+      "iast": "vidyāmathainaṃ vijayāṃ jayāṃ ca rakṣogaṇaṃ kṣipnumavikṣatā''tmā adhyāpipad gādhisuto yathāvan nighātayiṣyan yudhi yātudhānān.",
+      "lemma": "vidyāmathainaṃ vijayāṃ jayāṃ rakṣogaṇaṃ kṣipnumavikṣatātmā adhyāpipad gādhisuto yathāvan"
+    },
+    {
+      "region_id": 1,
+      "bbox_xyxy": [
+        216,
+        1373,
+        695,
+        1467
+      ],
+      "conf": 0.95,
+      "devanagari": "आयोधने स्थायुकमस्त्रजात ममोघमभ्यर्णमहाऽहवाय ददौ वधाय क्षणदाचराणां तस्मै मुनिः श्रेयसि जागरूकः",
+      "iast": "āyodhane sthāyukamastrajāta mamoghamabhyarṇamahā''havāya dadau vadhāya kṣaṇadācarāṇāṃ tasmai muniḥ śreyasi jāgarūkaḥ",
+      "lemma": "āyodhane sthāyukamastrajāta mamoghamabhyarṇamahāhavāya dadau vadhāya kṣaṇadācarāṇāṃ tasmai muniḥ"
+    }
+  ],
+  "tika_lemmas": [
+    {
+      "region_id": 0,
+      "bbox_xyxy": [
+        91,
+        142,
+        949,
+        828
+      ],
+      "conf": 0.93,
+      "devanagari": "विद्यामथैनं विजयां इति । अत्र विद्यामथैनं इत्युक्तम् । जयां रक्षोगणं चेति ॥",
+      "iast": "vidyāmathainaṃ vijayāṃ iti | atra vidyāmathainaṃ ity uktam | jayāṃ rakṣogaṇaṃ ceti ||",
+      "lemma": "vidyāmathainaṃ vijayāṃ iti jayāṃ rakṣogaṇaṃ"
+    },
+    {
+      "region_id": 1,
+      "bbox_xyxy": [
+        92,
+        1009,
+        911,
+        1357
+      ],
+      "conf": 0.93,
+      "devanagari": "विद्यामथैनं विजयां इति । अत्र विद्यामथैनं इत्युक्तम् । जयां रक्षोगणं चेति ॥",
+      "iast": "vidyāmathainaṃ vijayāṃ iti | atra vidyāmathainaṃ ity uktam | jayāṃ rakṣogaṇaṃ ceti ||",
+      "lemma": "vidyāmathainaṃ vijayāṃ iti jayāṃ rakṣogaṇaṃ"
+    }
+  ]
+}
