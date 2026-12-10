@@ -86,14 +86,12 @@ function summarize(results) {
     ['Ṭīkā regions', regionsFor(results, 'tika').length],
     ['Pratīka links', links.length],
     ['Avg confidence', conf.toFixed(3)],
-    ['Source', results?.source === 'pipeline' ? 'This run' : 'Cached'],
   ];
 }
 
 function App() {
   const [images, setImages] = useState([]);
   const [selectedImage, setSelectedImage] = useState('');
-  const [useCached, setUseCached] = useState(true);
   const [running, setRunning] = useState(false);
   const [checking, setChecking] = useState(false);
   const [error, setError] = useState(null);
@@ -182,7 +180,7 @@ function App() {
       const data = await api('/api/run-pipeline', {
         method: 'POST',
         headers: { 'Content-Type': 'application/json' },
-        body: JSON.stringify({ image_id: pageId, use_cached: useCached }),
+        body: JSON.stringify({ image_id: pageId, use_cached: true }),
       });
       if (loadSeq.current !== seq) return;
       setResults(data);
@@ -209,8 +207,6 @@ function App() {
     }) || null;
   };
 
-  const selected = images.find((image) => image.id === selectedImage);
-
   return (
     <div className="app">
       <header>
@@ -234,7 +230,7 @@ function App() {
               <option value="">Select an image</option>
               {images.map((image) => (
                 <option key={image.id} value={image.id}>
-                  {image.filename}{image.cached ? ' (cached)' : ''}
+                  {image.filename}
                 </option>
               ))}
             </select>
@@ -251,19 +247,6 @@ function App() {
           </div>
         </div>
 
-        <div className="checkbox-wrapper">
-          <input
-            type="checkbox"
-            id="use-cached"
-            checked={useCached}
-            onChange={(event) => setUseCached(event.target.checked)}
-            disabled={running}
-          />
-          <label htmlFor="use-cached">
-            Use cached bridge output when this page already has one
-          </label>
-        </div>
-
         <button
           className="btn btn-primary"
           type="button"
@@ -271,7 +254,7 @@ function App() {
           disabled={!selectedImage || running}
         >
           {running ? <span className="spinner" /> : null}
-          {running ? 'Working…' : selected?.cached ? 'Run again' : 'Run pipeline'}
+          {running ? 'Working…' : 'Run pipeline'}
         </button>
 
         {error && (
@@ -348,7 +331,7 @@ function App() {
 
       {!results && !running && !checking && (
         <div className="empty-state">
-          <p>Select a page. Saved results open immediately; otherwise run the pipeline.</p>
+          <p>Select a page, or run the pipeline.</p>
         </div>
       )}
     </div>

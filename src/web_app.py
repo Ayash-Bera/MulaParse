@@ -251,7 +251,7 @@ async def get_results(page_id: str) -> dict[str, Any]:
     page_id = _page_id(page_id)
     bridge_path = _saved_bridge(page_id)
     if bridge_path is None:
-        raise HTTPException(status_code=404, detail="No cached results for this page")
+        raise HTTPException(status_code=404, detail="No results for this page yet")
     return _result_payload(page_id, bridge_path, _saved_linked(page_id))
 
 
